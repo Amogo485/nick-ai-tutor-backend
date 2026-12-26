@@ -16,6 +16,12 @@ const upload = multer({
   limits: { fileSize: 10 * 1024 * 1024 }
 });
 
+const MODELS = [
+  'gemini-3.8-flash',
+  'gemini-2.5-flash',
+  'gemini-2.5-flash-lite'
+];
+
 app.get('/api/health', (_req, res) => {
   res.json({
     ok: true,
@@ -43,37 +49,42 @@ app.post('/api/solve', upload.single('file'), async (req, res) => {
     });
   }
 
-  try {
-    const genAI = new GoogleGenerativeAI(apiKey);
-    const model = genAI.getGenerativeModel({ model: 'gemini-3.8-flash' });
+  const genAI = new GoogleGenerativeAI(apiKey);
+  const systemRole =
+    mode === 'learn'
+      ? `You are Nick AI Tutor, a patient, expert personal teacher. Teach clearly at the student's level (${level || 'general'})${country ? ` in ${country}` : ''}. Match the response style to the actual question (definitions with examples, comparisons with tables, math with formulas/substitutions/verification, essays with structure). Never force a math template onto non-math questions.`
+      : `You are Nick AI Tutor in Quick Answer Mode. Give the direct, accurate answer first, followed by concise working or explanation.`;
 
-    const systemRole =
-      mode === 'learn'
-        ? `You are Nick AI Tutor, a patient, expert personal teacher. Teach clearly at the student's level (${level || 'general'})${country ? ` in ${country}` : ''}. Match the response style to the actual question (definitions with examples, comparisons with tables, math with formulas/substitutions/verification, essays with structure). Never force a math template onto non-math questions.`
-        : `You are Nick AI Tutor in Quick Answer Mode. Give the direct, accurate answer first, followed by concise working or explanation.`;
+  const parts = [
+    { text: `${systemRole}\nSubject context: ${subject || 'Auto-detect'}\n\nStudent question:\n${question || 'Please solve the attached homework.'}` }
+  ];
 
-    const parts = [
-      { text: `${systemRole}\nSubject context: ${subject || 'Auto-detect'}\n\nStudent question:\n${question || 'Please solve the attached homework.'}` }
-    ];
-
-    if (req.file) {
-      parts.push({
-        inlineData: {
-          mimeType: req.file.mimetype,
-          data: req.file.buffer.toString('base64')
-        }
-      });
-    }
-
-    const result = await model.generateContent(parts);
-    const answer = result.response.text();
-    res.json({ answer, mode });
-  } catch (err) {
-    console.error('Gemini API error:', err);
-    res.status(500).json({
-      error: 'Nick AI Tutor could not process the request. Please retry.'
+  if (req.file) {
+    parts.push({
+      inlineData: {
+        mimeType: req.file.mimetype,
+        data: req.file.buffer.toString('base64')
+      }
     });
   }
+
+  let lastErr;
+  for (const modelName of MODELS) {
+    try {
+      const model = genAI.getGenerativeModel({ model: modelName });
+      const result = await model.generateContent(parts);
+      const answer = result.response.text();
+      return res.json({ answer, mode, model: modelName });
+    } catch (err) {
+      lastErr = err;
+      console.warn(`Model ${modelName} failed (${err?.status || 'err'}), trying next...`);
+    }
+  }
+
+  console.error('All Gemini models failed:', lastErr);
+  return res.status(503).json({
+    error: 'Google Gemini is temporarily busy. Please try again in a few seconds.'
+  });
 });
 
 app.listen(PORT, () => {
