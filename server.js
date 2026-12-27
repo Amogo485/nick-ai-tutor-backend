@@ -16,17 +16,48 @@ const upload = multer({
   limits: { fileSize: 10 * 1024 * 1024 }
 });
 
-const MODELS = [
-  'gemini-3.8-flash',
-  'gemini-2.5-flash',
-  'gemini-2.5-flash-lite'
-];
+const PRIMARY_MODEL = (process.env.GEMINI_PRIMARY_MODEL || 'gemini-2.5-flash').trim();
+const BACKUP_MODELS = (process.env.GEMINI_BACKUP_MODELS || 'gemini-3.8-flash,gemini-2.5-flash-lite')
+  .split(',')
+  .map((m) => m.trim())
+  .filter(Boolean);
+const MODEL_LIST = [...new Set([PRIMARY_MODEL, ...BACKUP_MODELS])];
+
+const RETRYABLE_STATUS = new Set([429, 500, 502, 503, 504]);
+const MAX_ATTEMPTS = 3;
+const REQUEST_TIMEOUT_MS = Number(process.env.GEMINI_TIMEOUT_MS || 45000);
+
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+
+function getStatus(err) {
+  return Number(err?.status || err?.response?.status || err?.error?.code || 0);
+}
+
+async function generateWithTimeout(model, parts, timeoutMs) {
+  let timer;
+  try {
+    return await Promise.race([
+      model.generateContent(parts),
+      new Promise((_, reject) => {
+        timer = setTimeout(() => {
+          const e = new Error(`Model request timed out after ${timeoutMs}ms`);
+          e.status = 504;
+          reject(e);
+        }, timeoutMs);
+      })
+    ]);
+  } finally {
+    clearTimeout(timer);
+  }
+}
 
 app.get('/api/health', (_req, res) => {
   res.json({
     ok: true,
     service: 'Nick AI Tutor Backend',
-    geminiConfigured: Boolean(apiKey)
+    geminiConfigured: Boolean(apiKey),
+    primaryModel: PRIMARY_MODEL,
+    backupModels: BACKUP_MODELS
   });
 });
 
@@ -56,7 +87,9 @@ app.post('/api/solve', upload.single('file'), async (req, res) => {
       : `You are Nick AI Tutor in Quick Answer Mode. Give the direct, accurate answer first, followed by concise working or explanation.`;
 
   const parts = [
-    { text: `${systemRole}\nSubject context: ${subject || 'Auto-detect'}\n\nStudent question:\n${question || 'Please solve the attached homework.'}` }
+    {
+      text: `${systemRole}\nSubject context: ${subject || 'Auto-detect'}\n\nStudent question:\n${question || 'Please solve the attached homework.'}`
+    }
   ];
 
   if (req.file) {
@@ -68,25 +101,61 @@ app.post('/api/solve', upload.single('file'), async (req, res) => {
     });
   }
 
-  let lastErr;
-  for (const modelName of MODELS) {
-    try {
-      const model = genAI.getGenerativeModel({ model: modelName });
-      const result = await model.generateContent(parts);
-      const answer = result.response.text();
-      return res.json({ answer, mode, model: modelName });
-    } catch (err) {
-      lastErr = err;
-      console.warn(`Model ${modelName} failed (${err?.status || 'err'}), trying next...`);
+  const attemptsLog = [];
+
+  for (const modelName of MODEL_LIST) {
+    const model = genAI.getGenerativeModel({ model: modelName });
+
+    for (let attempt = 1; attempt <= MAX_ATTEMPTS; attempt++) {
+      try {
+        const result = await generateWithTimeout(model, parts, REQUEST_TIMEOUT_MS);
+        const answer = result.response.text();
+        return res.json({
+          answer,
+          mode,
+          model: modelName,
+          attempts: attempt
+        });
+      } catch (err) {
+        const status = getStatus(err);
+        const msg = err?.message || 'Unknown Gemini API error';
+        attemptsLog.push({ model: modelName, attempt, status, msg });
+        console.warn(`[${modelName}] attempt ${attempt}/${MAX_ATTEMPTS} failed (status=${status}): ${msg}`);
+
+        // Do NOT retry permanent auth/bad-request errors
+        if (status === 400 || status === 401 || status === 403) {
+          return res.status(status === 400 ? 400 : 502).json({
+            error:
+              status === 400
+                ? 'The request could not be processed. Please rephrase your question and try again.'
+                : 'Gemini API authentication failed on the server. Please check GEMINI_API_KEY on Render.'
+          });
+        }
+
+        // Model retired / not found -> skip retries and move immediately to backup model
+        if (status === 404) {
+          break;
+        }
+
+        // Retryable temporary errors -> exponential backoff with jitter
+        if (RETRYABLE_STATUS.has(status) && attempt < MAX_ATTEMPTS) {
+          const base = Math.min(4000, 600 * 2 ** (attempt - 1));
+          const jitter = Math.floor(Math.random() * 400);
+          await sleep(base + jitter);
+          continue;
+        }
+
+        break;
+      }
     }
   }
 
-  console.error('All Gemini models failed:', lastErr);
+  console.error('All Gemini models failed:', attemptsLog);
   return res.status(503).json({
-    error: 'Google Gemini is temporarily busy. Please try again in a few seconds.'
+    error: 'All configured Gemini models are temporarily unavailable. Please click Retry in a few seconds.'
   });
 });
 
 app.listen(PORT, () => {
-  console.log(`Nick AI Tutor backend running on port ${PORT}`);
+  console.log(`Nick AI Tutor backend running on port ${PORT} | Primary: ${PRIMARY_MODEL} | Backups: ${BACKUP_MODELS.join(', ')}`);
 });
