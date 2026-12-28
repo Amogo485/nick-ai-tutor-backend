@@ -8,7 +8,7 @@ import {
   searchKnowledgeBatches,
   getBatchCoverageSummary,
   buildBatchRagPrompt
-} from '../knowledgeEngineService.js';
+} from './knowledgeEngineService.js';
 
 const app = express();
 const PORT = process.env.PORT || 3000;
