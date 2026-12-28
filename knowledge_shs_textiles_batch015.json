@@ -1,0 +1,151 @@
+{
+  "batch_id": "batch015",
+  "title": "SHS 1–3 Textiles (Visual Arts Group A Elective) — Complete Online-Verified Notes",
+  "subject": "Textiles",
+  "level": "SHS 1-3",
+  "country": "Ghana",
+  "curriculum_reference": "NaCCA / GES Teaching Syllabus for Textiles (SHS 1–3) & WAEC WASSCE Textiles Syllabus",
+  "online_verified": true,
+  "sources": [
+    "https://ghstudents.com/wp-content/uploads/2019/03/textiles-final-syllabus.pdf",
+    "https://waecsyllabus.com/textiles/",
+    "https://ghanatravelandtour.com/blog/kente-and-textiles-guide/"
+  ],
+  "prepared_for": "SMART TEACHER AND STUDENT ASSISTANCE (Nick AI Tutor Knowledge Base)",
+  "visual_references": [
+    {
+      "title": "Kente Strip Weaving Loom (Bonwire)",
+      "ref": "image_agent_tag_326876618807505770"
+    },
+    {
+      "title": "Adinkra Stamping (Ntonso, Ghana)",
+      "ref": "image_agent_tag_326876618807505422"
+    },
+    {
+      "title": "Batik Wax-Resist Technique",
+      "ref": "image_agent_tag_326876618807505451"
+    },
+    {
+      "title": "Plain, Twill & Satin Weave Structures",
+      "ref": "image_agent_tag_326876618807505654"
+    }
+  ],
+  "exam_scheme": {
+    "Paper_1": "40 multiple-choice objective questions (50 minutes, 40 marks).",
+    "Paper_2": "6 essay-type questions.",
+    "Paper_3": "2 practical projects — execute 1 over 5 days (6 hours per day)."
+  },
+  "topic_checklist": [
+    "1. Introduction to Textiles, Careers & Ghanaian Textile Artists",
+    "2. Textile Fibres & Yarns (Classification, Properties, Processing & Spinning)",
+    "3. Fabric Construction: Looms, Accessories & Loom Motions",
+    "4. Point-Paper Designing & Basic Weaves (Plain, Twill, Satin/Sateen)",
+    "5. Traditional Ghanaian Weaving (Kente & Fugu/Batakari) & Other Construction Methods",
+    "6. Fabric Decoration & Dyeing (Batik, Tie-Dye, Screen Printing & Adinkra Stamping)",
+    "7. Fabric Finishing, Care, Maintenance & Healthy Studio Practices",
+    "8. Textile Calculations, Portfolio Building, Exhibition & Entrepreneurship"
+  ],
+  "topics": [
+    {
+      "number": 1,
+      "title": "Introduction to Textiles, Careers & Cultural Values",
+      "summary": "Textiles encompasses the study, design, construction, decoration, finishing, and care of fibres, yarns, and fabrics. Careers include weaver, textile designer, fashion entrepreneur, dye-house technologist, quality control officer, museum curator, and textile educator. In Ghana, textiles communicate identity, status, history, and spiritual beliefs."
+    },
+    {
+      "number": 2,
+      "title": "Textile Fibres & Yarns",
+      "natural_fibres": {
+        "Cellulosic_Plant": "Cotton (seed hair; breathable, absorbent, strong when wet, wrinkles easily), Linen/Flax (bast; crisp, durable), Jute, Sisal, Raffia.",
+        "Protein_Animal": "Wool (fleece; warm, elastic, felts easily), Silk (cocoon filament; lustrous, smooth, weak when wet)."
+      },
+      "man_made_fibres": {
+        "Regenerated": "Viscose Rayon, Acetate (derived from natural cellulose chemically processed).",
+        "Synthetic": "Nylon, Polyester, Acrylic (petroleum-based polymers; strong, hydrophobic, thermoplastic, crease-resistant)."
+      },
+      "processing_and_yarns": "Steps include ginning (removing cotton seeds), carding (aligning fibres), combing (removing short fibres for smooth yarns), drawing, roving, and spinning. Yarns are classified as single, ply, cord, and novelty yarns. Blends (e.g., polyester-cotton) combine the comfort of natural fibres with the durability of synthetics."
+    },
+    {
+      "number": 3,
+      "title": "Fabric Construction: Looms, Accessories & Motions",
+      "looms": [
+        "Traditional narrow strip loom (Ghanaian Kente & Fugu)",
+        "Broadloom / Foot-treadle loom",
+        "Power looms (Shuttle and Shuttleless: rapier, air-jet, water-jet)"
+      ],
+      "accessories": "Reed, heddles/healds, harness/shaft, shuttle, bobbin, pirn, warp beam, cloth beam, treadles, beater/batten.",
+      "loom_motions": {
+        "Primary": "Shedding (raising/lowering warp threads), Picking (passing weft through the shed), Beating-up (pushing weft tight against the fell of the cloth).",
+        "Secondary": "Letting-off (releasing warp from warp beam), Taking-up (winding woven cloth onto cloth beam).",
+        "Auxiliary": "Warp stop motion, weft stop motion, temple."
+      }
+    },
+    {
+      "number": 4,
+      "title": "Point-Paper Designing & Basic Weaves",
+      "plain_weave": "1/1 interlacing; strongest, firmest, reversible, no diagonal line (e.g., calico, poplin, muslin).",
+      "twill_weave": "Stepped interlacing (e.g., 2/1 or 2/2) creating a distinct diagonal rib/wale; durable and drapes well (e.g., denim, gabardine, khaki).",
+      "satin_sateen": "Long floats of warp (satin) or weft (sateen) on the surface (e.g., 4/1); smooth, lustrous, prone to snagging."
+    },
+    {
+      "number": 5,
+      "title": "Traditional Ghanaian Weaving & Other Construction",
+      "ghanaian_traditions": {
+        "Asante_Kente": "Centred at Bonwire, Adanwomase, and Wonoo (Ashanti Region). Strip-woven on narrow horizontal double-heddle looms; rich symbolic colours (gold/yellow = royalty, green = renewal, black = mourning/maturity, blue = peace).",
+        "Ewe_Kente": "Centred at Agotime-Kpetoe and Agbozume (Volta Region). Known for figurative motifs and varied weft inlays.",
+        "Fugu_Batakari": "Northern Ghana (Daboya, Tamale, Upper East). Narrower strips in indigo, white, and earth tones sewn into smocks."
+      },
+      "other_methods": "Knitting (interlooping yarns: weft and warp knitting), Crocheting (hooked loops), Tapestry (discontinuous weft), Non-woven fabrics (felting, bonding — e.g., interfacing, felt)."
+    },
+    {
+      "number": 6,
+      "title": "Fabric Decoration: Dyeing, Batik, Screen Printing & Adinkra",
+      "tie_dye": "Mechanical resist-dyeing using folding, twisting, knotting, tying, or stitching with raffia/twine before immersion.",
+      "batik": "Wax resist-dyeing using hot paraffin/beeswax applied with a tjanting tool, brush, or foam/stamp to block dye penetration, producing crackle effects.",
+      "screen_printing": "Stencil process forcing printing paste/ink through mesh onto fabric using a squeegee; ideal for repeat commercial patterns.",
+      "adinkra_stamping": "Centred at Ntonso (Ashanti Region). Carved calabash stamps dipped in dark dye boiled from badie tree bark are stamped into grid-lined panels (e.g., Gye Nyame, Sankofa, Dwennimmen)."
+    },
+    {
+      "number": 7,
+      "title": "Finishing, Care & Healthy Studio Practices",
+      "finishes": "Mechanical (calendering, brushing, embossing, sanforizing) and Chemical (mercerizing, bleaching, waterproofing, flame-retardant, anti-crease).",
+      "care_and_safety": "Sort by colour/fibre, follow care symbols, remove stains promptly. Studio safety: wear gloves, nose masks, and aprons when handling reactive dyes, caustic soda, and hot wax; ensure proper ventilation."
+    },
+    {
+      "number": 8,
+      "title": "Textile Calculations, Portfolio & Entrepreneurship",
+      "formula_example": "Total Cost = Direct Materials (fabric, dye, wax, thread) + Direct Labour + Overheads (utilities, wear & tear). Selling Price = Total Cost + Profit Margin.",
+      "worked_example": "A student spends GHS 120 on fabric, GHS 45 on dyes/wax, GHS 35 on labour, and GHS 20 on overheads. Total Cost = 120 + 45 + 35 + 20 = GHS 220. With a 25% markup: Profit = 0.25 × 220 = GHS 55. Selling Price = GHS 275."
+    }
+  ],
+  "exam_questions_and_marking_guide": [
+    {
+      "type": "MCQ",
+      "question": "Which three motions make up the PRIMARY motions of a loom?",
+      "options": [
+        "A. Warping, beaming, reeding",
+        "B. Shedding, picking, beating-up",
+        "C. Letting-off, taking-up, temple",
+        "D. Ginning, carding, combing"
+      ],
+      "answer": "B",
+      "explanation": "Shedding opens the warp, picking inserts the weft, and beating-up packs the weft into place."
+    },
+    {
+      "type": "MCQ",
+      "question": "Authentic hand-woven Ghanaian Kente is most easily distinguished from printed imitation by:",
+      "options": [
+        "A. Its glossy surface",
+        "B. Stitched seams joining narrow woven strips on the reverse side",
+        "C. Use of polyester dye only",
+        "D. Absence of geometric motifs"
+      ],
+      "answer": "B",
+      "explanation": "Hand-woven Kente is built from narrow strips sewn together lengthwise."
+    },
+    {
+      "type": "Structured Essay",
+      "question": "Distinguish between plain, twill, and satin weaves in terms of (a) interlacing pattern, (b) surface appearance, and (c) one example of fabric for each. (9 marks)",
+      "marking_guide": "Plain (3 marks): 1/1 interlacing, flat reversible surface, calico/poplin. Twill (3 marks): stepped diagonal interlacing (e.g. 2/1 or 2/2), diagonal rib/wale, denim/gabardine. Satin (3 marks): long surface floats (e.g. 4/1), smooth & lustrous, bridal satin."
+    }
+  ]
+}

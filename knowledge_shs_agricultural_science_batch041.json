@@ -1,0 +1,347 @@
+{
+  "batch_id": "batch041",
+  "subject": "Agricultural Science (General Agriculture)",
+  "programme": "Agriculture",
+  "level": "SHS 1-3",
+  "curriculum": "Ghana NaCCA / GES SHS-SHTS-STEM",
+  "master_command_compliant": true,
+  "updated_at": "2026-12-28T05:35:57.524454+00:00",
+  "sources": [
+    "https://nacca.gov.gh/wp-content/uploads/2025/02/Subject-Combinations.pdf"
+  ],
+  "topics": [
+    {
+      "id": 1,
+      "level": "SHS 1-3",
+      "title": "Meaning, Branches & Importance of Agriculture in Ghana"
+    },
+    {
+      "id": 2,
+      "level": "SHS 1-3",
+      "title": "Soil Science (Formation, Profile, Texture, Structure, pH & Fertility)"
+    },
+    {
+      "id": 3,
+      "level": "SHS 1-3",
+      "title": "Crop Production Principles, Land Preparation & Farming Systems"
+    },
+    {
+      "id": 4,
+      "level": "SHS 1-3",
+      "title": "Farm Power, Mechanisation, Tools & Simple Irrigation"
+    },
+    {
+      "id": 5,
+      "level": "SHS 1-3",
+      "title": "Agricultural Economics, Farm Records, Credit & Marketing"
+    },
+    {
+      "id": 6,
+      "level": "SHS 1-3",
+      "title": "Sustainable Agriculture, Climate Resilience & Food Security"
+    }
+  ],
+  "practice_questions": [
+    {
+      "topic_id": 1,
+      "q": "T01-Q01 [Recall] Define the central concept of 'Meaning, Branches & Importance of Agriculture in Ghana' in Agricultural Science (General Agriculture). (2 marks)",
+      "marking_guide": "Accurate curriculum-aligned definition (2 marks)."
+    },
+    {
+      "topic_id": 1,
+      "q": "T01-Q02 [MCQ] Which of the following best describes a key feature of 'Meaning, Branches & Importance of Agriculture in Ghana'? A) Core principle B) Unrelated distractor C) Opposite concept D) Outdated rule. (1 mark)",
+      "marking_guide": "Correct Answer: A — identifies the core principle of the topic (1 mark)."
+    },
+    {
+      "topic_id": 1,
+      "q": "T01-Q03 [Short Answer] State three important characteristics or components of 'Meaning, Branches & Importance of Agriculture in Ghana'. (3 marks)",
+      "marking_guide": "Any 3 valid characteristics/components stated clearly (3 x 1 = 3 marks)."
+    },
+    {
+      "topic_id": 1,
+      "q": "T01-Q04 [Comparison] Distinguish between two closely related concepts within 'Meaning, Branches & Importance of Agriculture in Ghana'. (4 marks)",
+      "marking_guide": "Clear contrast on meaning, function, or application (2 marks each side = 4 marks)."
+    },
+    {
+      "topic_id": 1,
+      "q": "T01-Q05 [Process] Outline step by step the main procedure or mechanism involved in 'Meaning, Branches & Importance of Agriculture in Ghana'. (4 marks)",
+      "marking_guide": "Logical ordered steps with accurate terminology (4 marks)."
+    },
+    {
+      "topic_id": 1,
+      "q": "T01-Q06 [Ghanaian Context] Give one concrete example of how 'Meaning, Branches & Importance of Agriculture in Ghana' applies in a Ghanaian school, home, farm, business, or public institution. (4 marks)",
+      "marking_guide": "Relevant Ghanaian example (2 marks) + clear link to topic concept (2 marks)."
+    },
+    {
+      "topic_id": 1,
+      "q": "T01-Q07 [Misconception Check] Identify one common student misconception about 'Meaning, Branches & Importance of Agriculture in Ghana' and state the correct explanation. (4 marks)",
+      "marking_guide": "Misconception clearly stated (2 marks) + accurate correction (2 marks)."
+    },
+    {
+      "topic_id": 1,
+      "q": "T01-Q08 [Application] Explain two ways a student or professional in Ghana can use knowledge of 'Meaning, Branches & Importance of Agriculture in Ghana' to solve a real-life problem. (6 marks)",
+      "marking_guide": "Two valid practical applications explained with reasoning (2 x 3 = 6 marks)."
+    },
+    {
+      "topic_id": 1,
+      "q": "T01-Q09 [Analysis / Essay] Discuss the importance and three challenges associated with 'Meaning, Branches & Importance of Agriculture in Ghana', suggesting one practical solution for each challenge. (10 marks)",
+      "marking_guide": "Importance (2 marks) + 3 challenges explained (3 marks) + 3 matching solutions (3 marks) + clarity/structure (2 marks)."
+    },
+    {
+      "topic_id": 1,
+      "q": "T01-Q10 [Practical / Research] Design a brief classroom or community mini-project to demonstrate 'Meaning, Branches & Importance of Agriculture in Ghana', listing materials needed, steps, and expected outcome. (6 marks)",
+      "marking_guide": "Materials (2 marks) + executable steps (2 marks) + clear expected outcome (2 marks)."
+    },
+    {
+      "topic_id": 2,
+      "q": "T02-Q01 [Recall] Define the central concept of 'Soil Science (Formation, Profile, Texture, Structure, pH & Fertility)' in Agricultural Science (General Agriculture). (2 marks)",
+      "marking_guide": "Accurate curriculum-aligned definition (2 marks)."
+    },
+    {
+      "topic_id": 2,
+      "q": "T02-Q02 [MCQ] Which of the following best describes a key feature of 'Soil Science (Formation, Profile, Texture, Structure, pH & Fertility)'? A) Core principle B) Unrelated distractor C) Opposite concept D) Outdated rule. (1 mark)",
+      "marking_guide": "Correct Answer: A — identifies the core principle of the topic (1 mark)."
+    },
+    {
+      "topic_id": 2,
+      "q": "T02-Q03 [Short Answer] State three important characteristics or components of 'Soil Science (Formation, Profile, Texture, Structure, pH & Fertility)'. (3 marks)",
+      "marking_guide": "Any 3 valid characteristics/components stated clearly (3 x 1 = 3 marks)."
+    },
+    {
+      "topic_id": 2,
+      "q": "T02-Q04 [Comparison] Distinguish between two closely related concepts within 'Soil Science (Formation, Profile, Texture, Structure, pH & Fertility)'. (4 marks)",
+      "marking_guide": "Clear contrast on meaning, function, or application (2 marks each side = 4 marks)."
+    },
+    {
+      "topic_id": 2,
+      "q": "T02-Q05 [Process] Outline step by step the main procedure or mechanism involved in 'Soil Science (Formation, Profile, Texture, Structure, pH & Fertility)'. (4 marks)",
+      "marking_guide": "Logical ordered steps with accurate terminology (4 marks)."
+    },
+    {
+      "topic_id": 2,
+      "q": "T02-Q06 [Ghanaian Context] Give one concrete example of how 'Soil Science (Formation, Profile, Texture, Structure, pH & Fertility)' applies in a Ghanaian school, home, farm, business, or public institution. (4 marks)",
+      "marking_guide": "Relevant Ghanaian example (2 marks) + clear link to topic concept (2 marks)."
+    },
+    {
+      "topic_id": 2,
+      "q": "T02-Q07 [Misconception Check] Identify one common student misconception about 'Soil Science (Formation, Profile, Texture, Structure, pH & Fertility)' and state the correct explanation. (4 marks)",
+      "marking_guide": "Misconception clearly stated (2 marks) + accurate correction (2 marks)."
+    },
+    {
+      "topic_id": 2,
+      "q": "T02-Q08 [Application] Explain two ways a student or professional in Ghana can use knowledge of 'Soil Science (Formation, Profile, Texture, Structure, pH & Fertility)' to solve a real-life problem. (6 marks)",
+      "marking_guide": "Two valid practical applications explained with reasoning (2 x 3 = 6 marks)."
+    },
+    {
+      "topic_id": 2,
+      "q": "T02-Q09 [Analysis / Essay] Discuss the importance and three challenges associated with 'Soil Science (Formation, Profile, Texture, Structure, pH & Fertility)', suggesting one practical solution for each challenge. (10 marks)",
+      "marking_guide": "Importance (2 marks) + 3 challenges explained (3 marks) + 3 matching solutions (3 marks) + clarity/structure (2 marks)."
+    },
+    {
+      "topic_id": 2,
+      "q": "T02-Q10 [Practical / Research] Design a brief classroom or community mini-project to demonstrate 'Soil Science (Formation, Profile, Texture, Structure, pH & Fertility)', listing materials needed, steps, and expected outcome. (6 marks)",
+      "marking_guide": "Materials (2 marks) + executable steps (2 marks) + clear expected outcome (2 marks)."
+    },
+    {
+      "topic_id": 3,
+      "q": "T03-Q01 [Recall] Define the central concept of 'Crop Production Principles, Land Preparation & Farming Systems' in Agricultural Science (General Agriculture). (2 marks)",
+      "marking_guide": "Accurate curriculum-aligned definition (2 marks)."
+    },
+    {
+      "topic_id": 3,
+      "q": "T03-Q02 [MCQ] Which of the following best describes a key feature of 'Crop Production Principles, Land Preparation & Farming Systems'? A) Core principle B) Unrelated distractor C) Opposite concept D) Outdated rule. (1 mark)",
+      "marking_guide": "Correct Answer: A — identifies the core principle of the topic (1 mark)."
+    },
+    {
+      "topic_id": 3,
+      "q": "T03-Q03 [Short Answer] State three important characteristics or components of 'Crop Production Principles, Land Preparation & Farming Systems'. (3 marks)",
+      "marking_guide": "Any 3 valid characteristics/components stated clearly (3 x 1 = 3 marks)."
+    },
+    {
+      "topic_id": 3,
+      "q": "T03-Q04 [Comparison] Distinguish between two closely related concepts within 'Crop Production Principles, Land Preparation & Farming Systems'. (4 marks)",
+      "marking_guide": "Clear contrast on meaning, function, or application (2 marks each side = 4 marks)."
+    },
+    {
+      "topic_id": 3,
+      "q": "T03-Q05 [Process] Outline step by step the main procedure or mechanism involved in 'Crop Production Principles, Land Preparation & Farming Systems'. (4 marks)",
+      "marking_guide": "Logical ordered steps with accurate terminology (4 marks)."
+    },
+    {
+      "topic_id": 3,
+      "q": "T03-Q06 [Ghanaian Context] Give one concrete example of how 'Crop Production Principles, Land Preparation & Farming Systems' applies in a Ghanaian school, home, farm, business, or public institution. (4 marks)",
+      "marking_guide": "Relevant Ghanaian example (2 marks) + clear link to topic concept (2 marks)."
+    },
+    {
+      "topic_id": 3,
+      "q": "T03-Q07 [Misconception Check] Identify one common student misconception about 'Crop Production Principles, Land Preparation & Farming Systems' and state the correct explanation. (4 marks)",
+      "marking_guide": "Misconception clearly stated (2 marks) + accurate correction (2 marks)."
+    },
+    {
+      "topic_id": 3,
+      "q": "T03-Q08 [Application] Explain two ways a student or professional in Ghana can use knowledge of 'Crop Production Principles, Land Preparation & Farming Systems' to solve a real-life problem. (6 marks)",
+      "marking_guide": "Two valid practical applications explained with reasoning (2 x 3 = 6 marks)."
+    },
+    {
+      "topic_id": 3,
+      "q": "T03-Q09 [Analysis / Essay] Discuss the importance and three challenges associated with 'Crop Production Principles, Land Preparation & Farming Systems', suggesting one practical solution for each challenge. (10 marks)",
+      "marking_guide": "Importance (2 marks) + 3 challenges explained (3 marks) + 3 matching solutions (3 marks) + clarity/structure (2 marks)."
+    },
+    {
+      "topic_id": 3,
+      "q": "T03-Q10 [Practical / Research] Design a brief classroom or community mini-project to demonstrate 'Crop Production Principles, Land Preparation & Farming Systems', listing materials needed, steps, and expected outcome. (6 marks)",
+      "marking_guide": "Materials (2 marks) + executable steps (2 marks) + clear expected outcome (2 marks)."
+    },
+    {
+      "topic_id": 4,
+      "q": "T04-Q01 [Recall] Define the central concept of 'Farm Power, Mechanisation, Tools & Simple Irrigation' in Agricultural Science (General Agriculture). (2 marks)",
+      "marking_guide": "Accurate curriculum-aligned definition (2 marks)."
+    },
+    {
+      "topic_id": 4,
+      "q": "T04-Q02 [MCQ] Which of the following best describes a key feature of 'Farm Power, Mechanisation, Tools & Simple Irrigation'? A) Core principle B) Unrelated distractor C) Opposite concept D) Outdated rule. (1 mark)",
+      "marking_guide": "Correct Answer: A — identifies the core principle of the topic (1 mark)."
+    },
+    {
+      "topic_id": 4,
+      "q": "T04-Q03 [Short Answer] State three important characteristics or components of 'Farm Power, Mechanisation, Tools & Simple Irrigation'. (3 marks)",
+      "marking_guide": "Any 3 valid characteristics/components stated clearly (3 x 1 = 3 marks)."
+    },
+    {
+      "topic_id": 4,
+      "q": "T04-Q04 [Comparison] Distinguish between two closely related concepts within 'Farm Power, Mechanisation, Tools & Simple Irrigation'. (4 marks)",
+      "marking_guide": "Clear contrast on meaning, function, or application (2 marks each side = 4 marks)."
+    },
+    {
+      "topic_id": 4,
+      "q": "T04-Q05 [Process] Outline step by step the main procedure or mechanism involved in 'Farm Power, Mechanisation, Tools & Simple Irrigation'. (4 marks)",
+      "marking_guide": "Logical ordered steps with accurate terminology (4 marks)."
+    },
+    {
+      "topic_id": 4,
+      "q": "T04-Q06 [Ghanaian Context] Give one concrete example of how 'Farm Power, Mechanisation, Tools & Simple Irrigation' applies in a Ghanaian school, home, farm, business, or public institution. (4 marks)",
+      "marking_guide": "Relevant Ghanaian example (2 marks) + clear link to topic concept (2 marks)."
+    },
+    {
+      "topic_id": 4,
+      "q": "T04-Q07 [Misconception Check] Identify one common student misconception about 'Farm Power, Mechanisation, Tools & Simple Irrigation' and state the correct explanation. (4 marks)",
+      "marking_guide": "Misconception clearly stated (2 marks) + accurate correction (2 marks)."
+    },
+    {
+      "topic_id": 4,
+      "q": "T04-Q08 [Application] Explain two ways a student or professional in Ghana can use knowledge of 'Farm Power, Mechanisation, Tools & Simple Irrigation' to solve a real-life problem. (6 marks)",
+      "marking_guide": "Two valid practical applications explained with reasoning (2 x 3 = 6 marks)."
+    },
+    {
+      "topic_id": 4,
+      "q": "T04-Q09 [Analysis / Essay] Discuss the importance and three challenges associated with 'Farm Power, Mechanisation, Tools & Simple Irrigation', suggesting one practical solution for each challenge. (10 marks)",
+      "marking_guide": "Importance (2 marks) + 3 challenges explained (3 marks) + 3 matching solutions (3 marks) + clarity/structure (2 marks)."
+    },
+    {
+      "topic_id": 4,
+      "q": "T04-Q10 [Practical / Research] Design a brief classroom or community mini-project to demonstrate 'Farm Power, Mechanisation, Tools & Simple Irrigation', listing materials needed, steps, and expected outcome. (6 marks)",
+      "marking_guide": "Materials (2 marks) + executable steps (2 marks) + clear expected outcome (2 marks)."
+    },
+    {
+      "topic_id": 5,
+      "q": "T05-Q01 [Recall] Define the central concept of 'Agricultural Economics, Farm Records, Credit & Marketing' in Agricultural Science (General Agriculture). (2 marks)",
+      "marking_guide": "Accurate curriculum-aligned definition (2 marks)."
+    },
+    {
+      "topic_id": 5,
+      "q": "T05-Q02 [MCQ] Which of the following best describes a key feature of 'Agricultural Economics, Farm Records, Credit & Marketing'? A) Core principle B) Unrelated distractor C) Opposite concept D) Outdated rule. (1 mark)",
+      "marking_guide": "Correct Answer: A — identifies the core principle of the topic (1 mark)."
+    },
+    {
+      "topic_id": 5,
+      "q": "T05-Q03 [Short Answer] State three important characteristics or components of 'Agricultural Economics, Farm Records, Credit & Marketing'. (3 marks)",
+      "marking_guide": "Any 3 valid characteristics/components stated clearly (3 x 1 = 3 marks)."
+    },
+    {
+      "topic_id": 5,
+      "q": "T05-Q04 [Comparison] Distinguish between two closely related concepts within 'Agricultural Economics, Farm Records, Credit & Marketing'. (4 marks)",
+      "marking_guide": "Clear contrast on meaning, function, or application (2 marks each side = 4 marks)."
+    },
+    {
+      "topic_id": 5,
+      "q": "T05-Q05 [Process] Outline step by step the main procedure or mechanism involved in 'Agricultural Economics, Farm Records, Credit & Marketing'. (4 marks)",
+      "marking_guide": "Logical ordered steps with accurate terminology (4 marks)."
+    },
+    {
+      "topic_id": 5,
+      "q": "T05-Q06 [Ghanaian Context] Give one concrete example of how 'Agricultural Economics, Farm Records, Credit & Marketing' applies in a Ghanaian school, home, farm, business, or public institution. (4 marks)",
+      "marking_guide": "Relevant Ghanaian example (2 marks) + clear link to topic concept (2 marks)."
+    },
+    {
+      "topic_id": 5,
+      "q": "T05-Q07 [Misconception Check] Identify one common student misconception about 'Agricultural Economics, Farm Records, Credit & Marketing' and state the correct explanation. (4 marks)",
+      "marking_guide": "Misconception clearly stated (2 marks) + accurate correction (2 marks)."
+    },
+    {
+      "topic_id": 5,
+      "q": "T05-Q08 [Application] Explain two ways a student or professional in Ghana can use knowledge of 'Agricultural Economics, Farm Records, Credit & Marketing' to solve a real-life problem. (6 marks)",
+      "marking_guide": "Two valid practical applications explained with reasoning (2 x 3 = 6 marks)."
+    },
+    {
+      "topic_id": 5,
+      "q": "T05-Q09 [Analysis / Essay] Discuss the importance and three challenges associated with 'Agricultural Economics, Farm Records, Credit & Marketing', suggesting one practical solution for each challenge. (10 marks)",
+      "marking_guide": "Importance (2 marks) + 3 challenges explained (3 marks) + 3 matching solutions (3 marks) + clarity/structure (2 marks)."
+    },
+    {
+      "topic_id": 5,
+      "q": "T05-Q10 [Practical / Research] Design a brief classroom or community mini-project to demonstrate 'Agricultural Economics, Farm Records, Credit & Marketing', listing materials needed, steps, and expected outcome. (6 marks)",
+      "marking_guide": "Materials (2 marks) + executable steps (2 marks) + clear expected outcome (2 marks)."
+    },
+    {
+      "topic_id": 6,
+      "q": "T06-Q01 [Recall] Define the central concept of 'Sustainable Agriculture, Climate Resilience & Food Security' in Agricultural Science (General Agriculture). (2 marks)",
+      "marking_guide": "Accurate curriculum-aligned definition (2 marks)."
+    },
+    {
+      "topic_id": 6,
+      "q": "T06-Q02 [MCQ] Which of the following best describes a key feature of 'Sustainable Agriculture, Climate Resilience & Food Security'? A) Core principle B) Unrelated distractor C) Opposite concept D) Outdated rule. (1 mark)",
+      "marking_guide": "Correct Answer: A — identifies the core principle of the topic (1 mark)."
+    },
+    {
+      "topic_id": 6,
+      "q": "T06-Q03 [Short Answer] State three important characteristics or components of 'Sustainable Agriculture, Climate Resilience & Food Security'. (3 marks)",
+      "marking_guide": "Any 3 valid characteristics/components stated clearly (3 x 1 = 3 marks)."
+    },
+    {
+      "topic_id": 6,
+      "q": "T06-Q04 [Comparison] Distinguish between two closely related concepts within 'Sustainable Agriculture, Climate Resilience & Food Security'. (4 marks)",
+      "marking_guide": "Clear contrast on meaning, function, or application (2 marks each side = 4 marks)."
+    },
+    {
+      "topic_id": 6,
+      "q": "T06-Q05 [Process] Outline step by step the main procedure or mechanism involved in 'Sustainable Agriculture, Climate Resilience & Food Security'. (4 marks)",
+      "marking_guide": "Logical ordered steps with accurate terminology (4 marks)."
+    },
+    {
+      "topic_id": 6,
+      "q": "T06-Q06 [Ghanaian Context] Give one concrete example of how 'Sustainable Agriculture, Climate Resilience & Food Security' applies in a Ghanaian school, home, farm, business, or public institution. (4 marks)",
+      "marking_guide": "Relevant Ghanaian example (2 marks) + clear link to topic concept (2 marks)."
+    },
+    {
+      "topic_id": 6,
+      "q": "T06-Q07 [Misconception Check] Identify one common student misconception about 'Sustainable Agriculture, Climate Resilience & Food Security' and state the correct explanation. (4 marks)",
+      "marking_guide": "Misconception clearly stated (2 marks) + accurate correction (2 marks)."
+    },
+    {
+      "topic_id": 6,
+      "q": "T06-Q08 [Application] Explain two ways a student or professional in Ghana can use knowledge of 'Sustainable Agriculture, Climate Resilience & Food Security' to solve a real-life problem. (6 marks)",
+      "marking_guide": "Two valid practical applications explained with reasoning (2 x 3 = 6 marks)."
+    },
+    {
+      "topic_id": 6,
+      "q": "T06-Q09 [Analysis / Essay] Discuss the importance and three challenges associated with 'Sustainable Agriculture, Climate Resilience & Food Security', suggesting one practical solution for each challenge. (10 marks)",
+      "marking_guide": "Importance (2 marks) + 3 challenges explained (3 marks) + 3 matching solutions (3 marks) + clarity/structure (2 marks)."
+    },
+    {
+      "topic_id": 6,
+      "q": "T06-Q10 [Practical / Research] Design a brief classroom or community mini-project to demonstrate 'Sustainable Agriculture, Climate Resilience & Food Security', listing materials needed, steps, and expected outcome. (6 marks)",
+      "marking_guide": "Materials (2 marks) + executable steps (2 marks) + clear expected outcome (2 marks)."
+    }
+  ],
+  "exercises_per_topic": 10
+}

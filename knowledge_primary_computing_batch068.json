@@ -1,0 +1,60 @@
+{
+  "batch_id": "batch068",
+  "subject": "Computing (ICT)",
+  "level": "Primary (B4-B6)",
+  "curriculum": "Ghana NaCCA Standards-Based Curriculum (SBC)",
+  "master_command_compliant": true,
+  "updated_at": "2026-12-28T05:40:09.860354+00:00",
+  "sources": [
+    "https://nacca.gov.gh/wp-content/uploads/2019/04/ENGLISH-LOWER-PRIMARY-B1-B3.pdf",
+    "https://nacca.gov.gh/wp-content/uploads/2019/04/MATHS-LOWER-PRIMARY-B1-B3.pdf",
+    "https://nacca.gov.gh/wp-content/uploads/2019/04/SCIENCE-UPPER-PRIMARY-B4-B6.pdf",
+    "https://nacca.gov.gh/wp-content/uploads/2019/04/HISTORY-B1-B6.pdf",
+    "https://nacca.gov.gh/wp-content/uploads/2019/04/RELIGIOUS-AND-MORAL-EDUCATION-B1-B6.pdf",
+    "https://mingycomputersgh.wordpress.com/gesnacca-new-curriculum-for-2019/"
+  ],
+  "topics": [
+    {
+      "id": 1,
+      "level": "Primary (B4-B6)",
+      "title": "Introduction to Computers (Parts, Uses & Safe Handling)"
+    },
+    {
+      "id": 2,
+      "level": "Primary (B4-B6)",
+      "title": "Technology in the Community & Responsible Digital Citizenship"
+    },
+    {
+      "id": 3,
+      "level": "Primary (B4-B6)",
+      "title": "Basic Keyboarding, Word Processing & Drawing Tools"
+    },
+    {
+      "id": 4,
+      "level": "Primary (B4-B6)",
+      "title": "Internet Safety & Simple Information Search"
+    }
+  ],
+  "practice_questions": [
+    {
+      "topic_id": 1,
+      "q": "Topic 01 (Introduction to Computers (Parts, Uses & Safe Handling)): Explain the idea simply and give two examples from your home or school.",
+      "marking_guide": "Clear simple explanation (2 marks) + 2 relevant home/school examples (4 marks). Total: 6 marks."
+    },
+    {
+      "topic_id": 2,
+      "q": "Topic 02 (Technology in the Community & Responsible Digital Citizenship): Explain the idea simply and give two examples from your home or school.",
+      "marking_guide": "Clear simple explanation (2 marks) + 2 relevant home/school examples (4 marks). Total: 6 marks."
+    },
+    {
+      "topic_id": 3,
+      "q": "Topic 03 (Basic Keyboarding, Word Processing & Drawing Tools): Explain the idea simply and give two examples from your home or school.",
+      "marking_guide": "Clear simple explanation (2 marks) + 2 relevant home/school examples (4 marks). Total: 6 marks."
+    },
+    {
+      "topic_id": 4,
+      "q": "Topic 04 (Internet Safety & Simple Information Search): Explain the idea simply and give two examples from your home or school.",
+      "marking_guide": "Clear simple explanation (2 marks) + 2 relevant home/school examples (4 marks). Total: 6 marks."
+    }
+  ]
+}

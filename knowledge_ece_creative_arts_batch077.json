@@ -1,0 +1,173 @@
+{
+  "batch_id": "batch077",
+  "subject": "Creative Arts (KG1-KG2)",
+  "level": "KG1-KG2",
+  "curriculum": "Ghana NaCCA Early Childhood Education (KG1-KG2) & Nursery 1-2",
+  "master_command_compliant": true,
+  "updated_at": "2026-12-28T05:44:38Z",
+  "sources": [
+    "https://mingycomputersgh.wordpress.com/gesnacca-new-curriculum-for-2019/",
+    "https://nacca.gov.gh/"
+  ],
+  "topics": [
+    {
+      "id": 1,
+      "level": "KG1-KG2",
+      "title": "Drawing, Colouring & Painting with Local Materials",
+      "visual_aid_references": [
+        {
+          "title": "Finger painting activities",
+          "source_url": "https://klay.co.in/blog/finger-painting-activities-for-preschoolers/",
+          "usage_tip": "Focus on process over perfection to strengthen fine motor grip."
+        },
+        {
+          "title": "Colors and shapes reference chart",
+          "source_url": "https://teachables.scholastic.com/teachables/books/Colors-and-Shapes-Student-Reference-Page-9780439732901_004.html",
+          "usage_tip": "Use primary colors to explore mixing (red + yellow = orange)."
+        },
+        {
+          "title": "Colorful shapes in real life chart",
+          "source_url": "https://www.theknowledgetree.com/Products/Colorful-Shapes-Chart__TCR7990.aspx?srsltid=AY6E960l6xpZre0aXqjBLU-K4u7e14fKezToSfNtGNz1nf7Qf-9klMbB",
+          "usage_tip": "Combine paper shapes into a Shape Collage House."
+        }
+      ],
+      "expanded_teacher_script": {
+        "duration_minutes": 35,
+        "warm_up_hook": "Greet the class warmly in a semi-circle. Introduce \"Drawing, Colouring & Painting with Local Materials\" using a short call-and-response song, gesture, or real-life object from the classroom.",
+        "guided_discovery": "Display the visual aid for Creative Arts (KG1-KG2) (KG1-KG2) at eye level. Ask 2-3 simple observation questions (\"What do you see?\", \"What color/sound/shape is this?\") and let learners point, repeat, and act it out.",
+        "hands_on_practice": "Move learners into pairs or small groups of 4 to practice \"Drawing, Colouring & Painting with Local Materials\" using concrete materials (flashcards, bottle caps, blocks, crayons, or safe play equipment). Circulate to praise effort and assist anyone who needs help.",
+        "assessment_check": "Do a quick, playful check-for-understanding: ask each child to show, point to, count, or name one example from \"Drawing, Colouring & Painting with Local Materials\" without pressure.",
+        "closure_and_reflection": "Gather back on the mat, celebrate the class with a clap-and-cheer (\"We did it!\"), assign the short take-home activity, and sing the tidy-up song while putting materials away."
+      }
+    },
+    {
+      "id": 2,
+      "level": "KG1-KG2",
+      "title": "Modelling with Clay/Playdough & Paper Folding",
+      "visual_aid_references": [
+        {
+          "title": "Finger painting activities",
+          "source_url": "https://klay.co.in/blog/finger-painting-activities-for-preschoolers/",
+          "usage_tip": "Focus on process over perfection to strengthen fine motor grip."
+        },
+        {
+          "title": "Colors and shapes reference chart",
+          "source_url": "https://teachables.scholastic.com/teachables/books/Colors-and-Shapes-Student-Reference-Page-9780439732901_004.html",
+          "usage_tip": "Use primary colors to explore mixing (red + yellow = orange)."
+        },
+        {
+          "title": "Colorful shapes in real life chart",
+          "source_url": "https://www.theknowledgetree.com/Products/Colorful-Shapes-Chart__TCR7990.aspx?srsltid=AY6E960l6xpZre0aXqjBLU-K4u7e14fKezToSfNtGNz1nf7Qf-9klMbB",
+          "usage_tip": "Combine paper shapes into a Shape Collage House."
+        }
+      ],
+      "expanded_teacher_script": {
+        "duration_minutes": 35,
+        "warm_up_hook": "Greet the class warmly in a semi-circle. Introduce \"Modelling with Clay/Playdough & Paper Folding\" using a short call-and-response song, gesture, or real-life object from the classroom.",
+        "guided_discovery": "Display the visual aid for Creative Arts (KG1-KG2) (KG1-KG2) at eye level. Ask 2-3 simple observation questions (\"What do you see?\", \"What color/sound/shape is this?\") and let learners point, repeat, and act it out.",
+        "hands_on_practice": "Move learners into pairs or small groups of 4 to practice \"Modelling with Clay/Playdough & Paper Folding\" using concrete materials (flashcards, bottle caps, blocks, crayons, or safe play equipment). Circulate to praise effort and assist anyone who needs help.",
+        "assessment_check": "Do a quick, playful check-for-understanding: ask each child to show, point to, count, or name one example from \"Modelling with Clay/Playdough & Paper Folding\" without pressure.",
+        "closure_and_reflection": "Gather back on the mat, celebrate the class with a clap-and-cheer (\"We did it!\"), assign the short take-home activity, and sing the tidy-up song while putting materials away."
+      }
+    },
+    {
+      "id": 3,
+      "level": "KG1-KG2",
+      "title": "Singing, Clapping Rhythm & Traditional Ghanaian Dance",
+      "visual_aid_references": [
+        {
+          "title": "Finger painting activities",
+          "source_url": "https://klay.co.in/blog/finger-painting-activities-for-preschoolers/",
+          "usage_tip": "Focus on process over perfection to strengthen fine motor grip."
+        },
+        {
+          "title": "Colors and shapes reference chart",
+          "source_url": "https://teachables.scholastic.com/teachables/books/Colors-and-Shapes-Student-Reference-Page-9780439732901_004.html",
+          "usage_tip": "Use primary colors to explore mixing (red + yellow = orange)."
+        },
+        {
+          "title": "Colorful shapes in real life chart",
+          "source_url": "https://www.theknowledgetree.com/Products/Colorful-Shapes-Chart__TCR7990.aspx?srsltid=AY6E960l6xpZre0aXqjBLU-K4u7e14fKezToSfNtGNz1nf7Qf-9klMbB",
+          "usage_tip": "Combine paper shapes into a Shape Collage House."
+        }
+      ],
+      "expanded_teacher_script": {
+        "duration_minutes": 35,
+        "warm_up_hook": "Greet the class warmly in a semi-circle. Introduce \"Singing, Clapping Rhythm & Traditional Ghanaian Dance\" using a short call-and-response song, gesture, or real-life object from the classroom.",
+        "guided_discovery": "Display the visual aid for Creative Arts (KG1-KG2) (KG1-KG2) at eye level. Ask 2-3 simple observation questions (\"What do you see?\", \"What color/sound/shape is this?\") and let learners point, repeat, and act it out.",
+        "hands_on_practice": "Move learners into pairs or small groups of 4 to practice \"Singing, Clapping Rhythm & Traditional Ghanaian Dance\" using concrete materials (flashcards, bottle caps, blocks, crayons, or safe play equipment). Circulate to praise effort and assist anyone who needs help.",
+        "assessment_check": "Do a quick, playful check-for-understanding: ask each child to show, point to, count, or name one example from \"Singing, Clapping Rhythm & Traditional Ghanaian Dance\" without pressure.",
+        "closure_and_reflection": "Gather back on the mat, celebrate the class with a clap-and-cheer (\"We did it!\"), assign the short take-home activity, and sing the tidy-up song while putting materials away."
+      }
+    },
+    {
+      "id": 4,
+      "level": "KG1-KG2",
+      "title": "Role-Play, Drama & Storytelling",
+      "visual_aid_references": [
+        {
+          "title": "Finger painting activities",
+          "source_url": "https://klay.co.in/blog/finger-painting-activities-for-preschoolers/",
+          "usage_tip": "Focus on process over perfection to strengthen fine motor grip."
+        },
+        {
+          "title": "Colors and shapes reference chart",
+          "source_url": "https://teachables.scholastic.com/teachables/books/Colors-and-Shapes-Student-Reference-Page-9780439732901_004.html",
+          "usage_tip": "Use primary colors to explore mixing (red + yellow = orange)."
+        },
+        {
+          "title": "Colorful shapes in real life chart",
+          "source_url": "https://www.theknowledgetree.com/Products/Colorful-Shapes-Chart__TCR7990.aspx?srsltid=AY6E960l6xpZre0aXqjBLU-K4u7e14fKezToSfNtGNz1nf7Qf-9klMbB",
+          "usage_tip": "Combine paper shapes into a Shape Collage House."
+        }
+      ],
+      "expanded_teacher_script": {
+        "duration_minutes": 35,
+        "warm_up_hook": "Greet the class warmly in a semi-circle. Introduce \"Role-Play, Drama & Storytelling\" using a short call-and-response song, gesture, or real-life object from the classroom.",
+        "guided_discovery": "Display the visual aid for Creative Arts (KG1-KG2) (KG1-KG2) at eye level. Ask 2-3 simple observation questions (\"What do you see?\", \"What color/sound/shape is this?\") and let learners point, repeat, and act it out.",
+        "hands_on_practice": "Move learners into pairs or small groups of 4 to practice \"Role-Play, Drama & Storytelling\" using concrete materials (flashcards, bottle caps, blocks, crayons, or safe play equipment). Circulate to praise effort and assist anyone who needs help.",
+        "assessment_check": "Do a quick, playful check-for-understanding: ask each child to show, point to, count, or name one example from \"Role-Play, Drama & Storytelling\" without pressure.",
+        "closure_and_reflection": "Gather back on the mat, celebrate the class with a clap-and-cheer (\"We did it!\"), assign the short take-home activity, and sing the tidy-up song while putting materials away."
+      }
+    }
+  ],
+  "practice_questions": [
+    {
+      "topic_id": 1,
+      "q": "Topic 01 (Drawing, Colouring & Painting with Local Materials): Demonstrate or name two examples using classroom objects.",
+      "marking_guide": "Teacher observes participation, accurate naming/sorting, sharing, and fine/gross motor effort."
+    },
+    {
+      "topic_id": 2,
+      "q": "Topic 02 (Modelling with Clay/Playdough & Paper Folding): Demonstrate or name two examples using classroom objects.",
+      "marking_guide": "Teacher observes participation, accurate naming/sorting, sharing, and fine/gross motor effort."
+    },
+    {
+      "topic_id": 3,
+      "q": "Topic 03 (Singing, Clapping Rhythm & Traditional Ghanaian Dance): Demonstrate or name two examples using classroom objects.",
+      "marking_guide": "Teacher observes participation, accurate naming/sorting, sharing, and fine/gross motor effort."
+    },
+    {
+      "topic_id": 4,
+      "q": "Topic 04 (Role-Play, Drama & Storytelling): Demonstrate or name two examples using classroom objects.",
+      "marking_guide": "Teacher observes participation, accurate naming/sorting, sharing, and fine/gross motor effort."
+    }
+  ],
+  "visual_aid_references": [
+    {
+      "title": "Finger painting activities",
+      "source_url": "https://klay.co.in/blog/finger-painting-activities-for-preschoolers/",
+      "usage_tip": "Focus on process over perfection to strengthen fine motor grip."
+    },
+    {
+      "title": "Colors and shapes reference chart",
+      "source_url": "https://teachables.scholastic.com/teachables/books/Colors-and-Shapes-Student-Reference-Page-9780439732901_004.html",
+      "usage_tip": "Use primary colors to explore mixing (red + yellow = orange)."
+    },
+    {
+      "title": "Colorful shapes in real life chart",
+      "source_url": "https://www.theknowledgetree.com/Products/Colorful-Shapes-Chart__TCR7990.aspx?srsltid=AY6E960l6xpZre0aXqjBLU-K4u7e14fKezToSfNtGNz1nf7Qf-9klMbB",
+      "usage_tip": "Combine paper shapes into a Shape Collage House."
+    }
+  ]
+}

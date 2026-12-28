@@ -1,0 +1,82 @@
+{
+  "batch_id": "batch025",
+  "subject": "Cost Accounting",
+  "level": "SHS 1-3",
+  "curriculum": "Ghana NaCCA / GES / WAEC WASSCE",
+  "verified_online": true,
+  "verified_at": "2026-12-28T05:12:22.766976+00:00",
+  "sources": [
+    "https://mingycomputersgh.wordpress.com/wp-content/uploads/2015/03/cost-accounting-syllabus-14-10-10.pdf",
+    "https://www.scribd.com/document/480189437/Cost-Accounting-WASSCE-WAEC-Syllabus"
+  ],
+  "visual_references": {
+    "break_even_chart": "image_agent_tag_5060509888652927559"
+  },
+  "topics": [
+    {
+      "id": 1,
+      "level": "SHS 1",
+      "title": "Scope of Cost Accounting (Meaning, Functions, Characteristics & Basic Terminologies)"
+    },
+    {
+      "id": 2,
+      "level": "SHS 1",
+      "title": "Cost Classification & Elements of Cost (Direct vs. Indirect Materials, Labour & Expenses)"
+    },
+    {
+      "id": 3,
+      "level": "SHS 1",
+      "title": "Accounting for Materials (Purchasing, Stock Levels: Min/Max/Re-order, Valuation: FIFO, LIFO, Weighted Average)"
+    },
+    {
+      "id": 4,
+      "level": "SHS 2",
+      "title": "Accounting for Labour (Time Rate, Piece Rate, Incentive Schemes, Idle Time, Payroll & Labour Turnover)"
+    },
+    {
+      "id": 5,
+      "level": "SHS 2",
+      "title": "Accounting for Overheads (Allocation, Apportionment, Redistribution & Overhead Absorption Rates)"
+    },
+    {
+      "id": 6,
+      "level": "SHS 2",
+      "title": "Activity Based Costing (ABC)"
+    },
+    {
+      "id": 7,
+      "level": "SHS 2",
+      "title": "Costing Methods: Job/Batch, Contract, Service & Process Costing (Normal/Abnormal Loss & Gain)"
+    },
+    {
+      "id": 8,
+      "level": "SHS 3",
+      "title": "Cost Bookkeeping (Interlocking & Integrated Accounts, Reconciliation of Cost & Financial Profits)"
+    },
+    {
+      "id": 9,
+      "level": "SHS 3",
+      "title": "Marginal vs. Absorption Costing"
+    },
+    {
+      "id": 10,
+      "level": "SHS 3",
+      "title": "Break-Even Analysis & Break-Even Chart (Contribution, Margin of Safety, C/S Ratio)"
+    },
+    {
+      "id": 11,
+      "level": "SHS 3",
+      "title": "Budgeting, Budgetary Control & Standard Costing"
+    }
+  ],
+  "practice_questions": [
+    {
+      "q": "A factory has Fixed Costs of GHS 20,000, Selling Price per unit of GHS 50, and Variable Cost per unit of GHS 30. Calculate the Break-Even Point in units and value.",
+      "marking_guide": "Contribution per unit = 50 - 30 = GHS 20. BEP (units) = 20,000 / 20 = 1,000 units. BEP (value) = 1,000 * 50 = GHS 50,000. (4 marks)"
+    },
+    {
+      "q": "Distinguish between FIFO and Weighted Average stock valuation methods.",
+      "marking_guide": "FIFO issues oldest stock first at original cost; Weighted Average recalculates average cost per unit after each new receipt. (4 marks)"
+    }
+  ]
+}

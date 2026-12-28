@@ -1,0 +1,173 @@
+{
+  "batch_id": "batch071",
+  "subject": "Language & Literacy (Nursery 1-2)",
+  "level": "Nursery 1-2",
+  "curriculum": "Ghana NaCCA Early Childhood Education (KG1-KG2) & Nursery 1-2",
+  "master_command_compliant": true,
+  "updated_at": "2026-12-28T05:44:38Z",
+  "sources": [
+    "https://mingycomputersgh.wordpress.com/gesnacca-new-curriculum-for-2019/",
+    "https://nacca.gov.gh/"
+  ],
+  "topics": [
+    {
+      "id": 1,
+      "level": "Nursery 1-2",
+      "title": "Listening to Songs, Rhymes & Simple Stories",
+      "visual_aid_references": [
+        {
+          "title": "Alphabet flashcards (Aa-Zz)",
+          "source_url": "https://www.teachstarter.com/us/teaching-resource/alphabet-flashcards-us/",
+          "usage_tip": "Hold up one large card at a time during morning circle and ask learners to clap once for the letter name and name one familiar object."
+        },
+        {
+          "title": "Reading Universe letter-sound cards",
+          "source_url": "https://readinguniverse.org/resources/pdf/sound-letter-correspondence/letter-names-sounds/flash-card-deck-all-letters-and-sounds",
+          "usage_tip": "Pair uppercase and lowercase letters with picture cues for visual recognition and finger-tracing."
+        },
+        {
+          "title": "Free printable alphabet flashcards",
+          "source_url": "https://www.totcards.com/free-alphabet-flashcards.html",
+          "usage_tip": "Print and laminate for small-group matching games."
+        }
+      ],
+      "expanded_teacher_script": {
+        "duration_minutes": 25,
+        "warm_up_hook": "Greet the class warmly in a semi-circle. Introduce \"Listening to Songs, Rhymes & Simple Stories\" using a short call-and-response song, gesture, or real-life object from the classroom.",
+        "guided_discovery": "Display the visual aid for Language & Literacy (Nursery 1-2) (Nursery 1-2) at eye level. Ask 2-3 simple observation questions (\"What do you see?\", \"What color/sound/shape is this?\") and let learners point, repeat, and act it out.",
+        "hands_on_practice": "Move learners into pairs or small groups of 4 to practice \"Listening to Songs, Rhymes & Simple Stories\" using concrete materials (flashcards, bottle caps, blocks, crayons, or safe play equipment). Circulate to praise effort and assist anyone who needs help.",
+        "assessment_check": "Do a quick, playful check-for-understanding: ask each child to show, point to, count, or name one example from \"Listening to Songs, Rhymes & Simple Stories\" without pressure.",
+        "closure_and_reflection": "Gather back on the mat, celebrate the class with a clap-and-cheer (\"We did it!\"), assign the short take-home activity, and sing the tidy-up song while putting materials away."
+      }
+    },
+    {
+      "id": 2,
+      "level": "Nursery 1-2",
+      "title": "Picture Identification & Naming Everyday Objects",
+      "visual_aid_references": [
+        {
+          "title": "Alphabet flashcards (Aa-Zz)",
+          "source_url": "https://www.teachstarter.com/us/teaching-resource/alphabet-flashcards-us/",
+          "usage_tip": "Hold up one large card at a time during morning circle and ask learners to clap once for the letter name and name one familiar object."
+        },
+        {
+          "title": "Reading Universe letter-sound cards",
+          "source_url": "https://readinguniverse.org/resources/pdf/sound-letter-correspondence/letter-names-sounds/flash-card-deck-all-letters-and-sounds",
+          "usage_tip": "Pair uppercase and lowercase letters with picture cues for visual recognition and finger-tracing."
+        },
+        {
+          "title": "Free printable alphabet flashcards",
+          "source_url": "https://www.totcards.com/free-alphabet-flashcards.html",
+          "usage_tip": "Print and laminate for small-group matching games."
+        }
+      ],
+      "expanded_teacher_script": {
+        "duration_minutes": 25,
+        "warm_up_hook": "Greet the class warmly in a semi-circle. Introduce \"Picture Identification & Naming Everyday Objects\" using a short call-and-response song, gesture, or real-life object from the classroom.",
+        "guided_discovery": "Display the visual aid for Language & Literacy (Nursery 1-2) (Nursery 1-2) at eye level. Ask 2-3 simple observation questions (\"What do you see?\", \"What color/sound/shape is this?\") and let learners point, repeat, and act it out.",
+        "hands_on_practice": "Move learners into pairs or small groups of 4 to practice \"Picture Identification & Naming Everyday Objects\" using concrete materials (flashcards, bottle caps, blocks, crayons, or safe play equipment). Circulate to praise effort and assist anyone who needs help.",
+        "assessment_check": "Do a quick, playful check-for-understanding: ask each child to show, point to, count, or name one example from \"Picture Identification & Naming Everyday Objects\" without pressure.",
+        "closure_and_reflection": "Gather back on the mat, celebrate the class with a clap-and-cheer (\"We did it!\"), assign the short take-home activity, and sing the tidy-up song while putting materials away."
+      }
+    },
+    {
+      "id": 3,
+      "level": "Nursery 1-2",
+      "title": "Oral Expression & Polite Greetings",
+      "visual_aid_references": [
+        {
+          "title": "Alphabet flashcards (Aa-Zz)",
+          "source_url": "https://www.teachstarter.com/us/teaching-resource/alphabet-flashcards-us/",
+          "usage_tip": "Hold up one large card at a time during morning circle and ask learners to clap once for the letter name and name one familiar object."
+        },
+        {
+          "title": "Reading Universe letter-sound cards",
+          "source_url": "https://readinguniverse.org/resources/pdf/sound-letter-correspondence/letter-names-sounds/flash-card-deck-all-letters-and-sounds",
+          "usage_tip": "Pair uppercase and lowercase letters with picture cues for visual recognition and finger-tracing."
+        },
+        {
+          "title": "Free printable alphabet flashcards",
+          "source_url": "https://www.totcards.com/free-alphabet-flashcards.html",
+          "usage_tip": "Print and laminate for small-group matching games."
+        }
+      ],
+      "expanded_teacher_script": {
+        "duration_minutes": 25,
+        "warm_up_hook": "Greet the class warmly in a semi-circle. Introduce \"Oral Expression & Polite Greetings\" using a short call-and-response song, gesture, or real-life object from the classroom.",
+        "guided_discovery": "Display the visual aid for Language & Literacy (Nursery 1-2) (Nursery 1-2) at eye level. Ask 2-3 simple observation questions (\"What do you see?\", \"What color/sound/shape is this?\") and let learners point, repeat, and act it out.",
+        "hands_on_practice": "Move learners into pairs or small groups of 4 to practice \"Oral Expression & Polite Greetings\" using concrete materials (flashcards, bottle caps, blocks, crayons, or safe play equipment). Circulate to praise effort and assist anyone who needs help.",
+        "assessment_check": "Do a quick, playful check-for-understanding: ask each child to show, point to, count, or name one example from \"Oral Expression & Polite Greetings\" without pressure.",
+        "closure_and_reflection": "Gather back on the mat, celebrate the class with a clap-and-cheer (\"We did it!\"), assign the short take-home activity, and sing the tidy-up song while putting materials away."
+      }
+    },
+    {
+      "id": 4,
+      "level": "Nursery 1-2",
+      "title": "Pre-Writing Skills (Scribbling, Tracing Lines & Curves)",
+      "visual_aid_references": [
+        {
+          "title": "Alphabet flashcards (Aa-Zz)",
+          "source_url": "https://www.teachstarter.com/us/teaching-resource/alphabet-flashcards-us/",
+          "usage_tip": "Hold up one large card at a time during morning circle and ask learners to clap once for the letter name and name one familiar object."
+        },
+        {
+          "title": "Reading Universe letter-sound cards",
+          "source_url": "https://readinguniverse.org/resources/pdf/sound-letter-correspondence/letter-names-sounds/flash-card-deck-all-letters-and-sounds",
+          "usage_tip": "Pair uppercase and lowercase letters with picture cues for visual recognition and finger-tracing."
+        },
+        {
+          "title": "Free printable alphabet flashcards",
+          "source_url": "https://www.totcards.com/free-alphabet-flashcards.html",
+          "usage_tip": "Print and laminate for small-group matching games."
+        }
+      ],
+      "expanded_teacher_script": {
+        "duration_minutes": 25,
+        "warm_up_hook": "Greet the class warmly in a semi-circle. Introduce \"Pre-Writing Skills (Scribbling, Tracing Lines & Curves)\" using a short call-and-response song, gesture, or real-life object from the classroom.",
+        "guided_discovery": "Display the visual aid for Language & Literacy (Nursery 1-2) (Nursery 1-2) at eye level. Ask 2-3 simple observation questions (\"What do you see?\", \"What color/sound/shape is this?\") and let learners point, repeat, and act it out.",
+        "hands_on_practice": "Move learners into pairs or small groups of 4 to practice \"Pre-Writing Skills (Scribbling, Tracing Lines & Curves)\" using concrete materials (flashcards, bottle caps, blocks, crayons, or safe play equipment). Circulate to praise effort and assist anyone who needs help.",
+        "assessment_check": "Do a quick, playful check-for-understanding: ask each child to show, point to, count, or name one example from \"Pre-Writing Skills (Scribbling, Tracing Lines & Curves)\" without pressure.",
+        "closure_and_reflection": "Gather back on the mat, celebrate the class with a clap-and-cheer (\"We did it!\"), assign the short take-home activity, and sing the tidy-up song while putting materials away."
+      }
+    }
+  ],
+  "practice_questions": [
+    {
+      "topic_id": 1,
+      "q": "Topic 01 (Listening to Songs, Rhymes & Simple Stories): Demonstrate or name two examples using classroom objects.",
+      "marking_guide": "Teacher observes participation, accurate naming/sorting, sharing, and fine/gross motor effort."
+    },
+    {
+      "topic_id": 2,
+      "q": "Topic 02 (Picture Identification & Naming Everyday Objects): Demonstrate or name two examples using classroom objects.",
+      "marking_guide": "Teacher observes participation, accurate naming/sorting, sharing, and fine/gross motor effort."
+    },
+    {
+      "topic_id": 3,
+      "q": "Topic 03 (Oral Expression & Polite Greetings): Demonstrate or name two examples using classroom objects.",
+      "marking_guide": "Teacher observes participation, accurate naming/sorting, sharing, and fine/gross motor effort."
+    },
+    {
+      "topic_id": 4,
+      "q": "Topic 04 (Pre-Writing Skills (Scribbling, Tracing Lines & Curves)): Demonstrate or name two examples using classroom objects.",
+      "marking_guide": "Teacher observes participation, accurate naming/sorting, sharing, and fine/gross motor effort."
+    }
+  ],
+  "visual_aid_references": [
+    {
+      "title": "Alphabet flashcards (Aa-Zz)",
+      "source_url": "https://www.teachstarter.com/us/teaching-resource/alphabet-flashcards-us/",
+      "usage_tip": "Hold up one large card at a time during morning circle and ask learners to clap once for the letter name and name one familiar object."
+    },
+    {
+      "title": "Reading Universe letter-sound cards",
+      "source_url": "https://readinguniverse.org/resources/pdf/sound-letter-correspondence/letter-names-sounds/flash-card-deck-all-letters-and-sounds",
+      "usage_tip": "Pair uppercase and lowercase letters with picture cues for visual recognition and finger-tracing."
+    },
+    {
+      "title": "Free printable alphabet flashcards",
+      "source_url": "https://www.totcards.com/free-alphabet-flashcards.html",
+      "usage_tip": "Print and laminate for small-group matching games."
+    }
+  ]
+}

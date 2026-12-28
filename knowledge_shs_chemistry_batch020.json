@@ -1,0 +1,81 @@
+{
+  "batch_id": "batch020",
+  "title": "SHS 1–3 Chemistry — Complete Online-Verified Notes",
+  "subject": "Chemistry",
+  "level": "SHS 1-3",
+  "country": "Ghana",
+  "curriculum_reference": "NaCCA / GES SHS Chemistry Curriculum (2024/2026) & WAEC WASSCE Chemistry Syllabus",
+  "online_verified": true,
+  "sources": [
+    "https://curriculumresources.edu.gh/wp-content/uploads/2024/11/Chemistry-Curriculum.pdf",
+    "https://curriculumresources.edu.gh/wp-content/uploads/2026/06/TM_Chemistry-OL.pdf",
+    "https://mingycomputersgh.wordpress.com/wp-content/uploads/2015/03/chemistry-syallbus.pdf"
+  ],
+  "prepared_for": "SMART TEACHER AND STUDENT ASSISTANCE (Nick AI Tutor Knowledge Base)",
+  "visual_references": [
+    {
+      "title": "Periodic Table of Elements",
+      "ref": "image_agent_tag_15832249366834947246"
+    },
+    {
+      "title": "Ionic vs Covalent Bonding",
+      "ref": "image_agent_tag_15832249366834946516"
+    },
+    {
+      "title": "Acid-Base Titration Apparatus",
+      "ref": "image_agent_tag_15832249366834946435"
+    },
+    {
+      "title": "Electrolysis Setup Diagram",
+      "ref": "image_agent_tag_15832249366834949152"
+    }
+  ],
+  "topic_checklist": [
+    "1. Introduction to Chemistry, Lab Safety & Hazard Pictograms",
+    "2. Atomic Structure, Isotopes, Electron Configuration & Periodicity",
+    "3. Chemical Bonding (Ionic, Covalent, Metallic, Intermolecular Forces & Shapes)",
+    "4. Stoichiometry, Mole Concept, Solutions & Volumetric Analysis (Titration)",
+    "5. States of Matter, Kinetic Theory & Ideal Gas Equation (PV = nRT)",
+    "6. Energetics, Enthalpy Changes, Hess's Law & Bond Energy",
+    "7. Chemical Kinetics (Rates, Collision Theory) & Equilibrium (Le Chatelier's Principle)",
+    "8. Acids, Bases, pH, pOH, Buffers & Salt Preparation",
+    "9. Redox Reactions, Electrochemistry, Electrolysis & Corrosion",
+    "10. Organic Chemistry (Alkanes, Alkenes, Alkynes, Alkanols, Alkanoic Acids, Esters), Industry & Biochemistry"
+  ],
+  "key_formulas": {
+    "Mole_and_Solutions": [
+      "n = m/M",
+      "n = C*V (in dm^3)",
+      "C1*V1 / n1 = C2*V2 / n2"
+    ],
+    "Gas_Laws": [
+      "P1*V1 / T1 = P2*V2 / T2",
+      "P*V = n*R*T"
+    ],
+    "Acids_Bases": [
+      "pH = -log10[H+]",
+      "pOH = -log10[OH-]",
+      "pH + pOH = 14"
+    ],
+    "Energetics": [
+      "q = m*c*ΔT",
+      "ΔH_rxn = ΣBE(broken) - ΣBE(formed)"
+    ],
+    "Electrochemistry": [
+      "Q = I*t",
+      "1 Faraday (F) ≈ 96,500 C/mol e-"
+    ]
+  },
+  "worked_examples": [
+    {
+      "topic": "Acid-Base Titration",
+      "problem": "25.0 cm³ of 0.10 mol/dm³ NaOH is completely neutralized by 20.0 cm³ of H₂SO₄. Find the molar concentration of H₂SO₄.",
+      "solution": "Equation: H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O. Moles of NaOH = C×V = 0.10 × 0.025 = 0.0025 mol. Mole ratio H₂SO₄:NaOH = 1:2 => moles of H₂SO₄ = 0.00125 mol. Concentration = n/V = 0.00125 / 0.020 = 0.0625 mol/dm³."
+    },
+    {
+      "topic": "pH Calculation",
+      "problem": "Calculate the pH of a 0.01 mol/dm³ HCl solution.",
+      "solution": "HCl is a strong acid that fully ionizes: [H+] = 0.01 = 10^-2 mol/dm³. pH = -log10(10^-2) = 2."
+    }
+  ]
+}

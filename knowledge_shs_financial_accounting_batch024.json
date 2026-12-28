@@ -1,0 +1,110 @@
+{
+  "batch_id": "batch024",
+  "subject": "Financial Accounting",
+  "level": "SHS 1-3",
+  "curriculum": "Ghana NaCCA / GES / WAEC WASSCE",
+  "verified_online": true,
+  "verified_at": "2026-12-28T05:12:22.766976+00:00",
+  "sources": [
+    "https://mingycomputersgh.wordpress.com/wp-content/uploads/2015/03/financial-accounting-syllabus-14-10-10.pdf",
+    "https://waecsyllabus.com/financial-accounting/",
+    "https://www.scribd.com/document/606692415/WASSCE-WAEC-Financial-Accounting-Syllabus",
+    "https://www.scribd.com/document/789143989/WAEC-ACCOUNTING-SYLLABUS"
+  ],
+  "visual_references": {
+    "accounting_equation": "image_agent_tag_5060509888652928566",
+    "t_account_double_entry": "image_agent_tag_5060509888652927432"
+  },
+  "topics": [
+    {
+      "id": 1,
+      "level": "SHS 1",
+      "title": "Introduction to Financial Accounting (History, Users, Process & Qualitative Characteristics)"
+    },
+    {
+      "id": 2,
+      "level": "SHS 1",
+      "title": "Accounting Equation & Double Entry Principles"
+    },
+    {
+      "id": 3,
+      "level": "SHS 1",
+      "title": "Source Documents & Books of Original Entry (Subsidiary Books)"
+    },
+    {
+      "id": 4,
+      "level": "SHS 1",
+      "title": "The Ledger, Cash Book (including Petty Cash) & Trial Balance"
+    },
+    {
+      "id": 5,
+      "level": "SHS 1",
+      "title": "Accounting Concepts & Conventions"
+    },
+    {
+      "id": 6,
+      "level": "SHS 2",
+      "title": "Bank Reconciliation Statements"
+    },
+    {
+      "id": 7,
+      "level": "SHS 2",
+      "title": "Correction of Errors & Suspense Account"
+    },
+    {
+      "id": 8,
+      "level": "SHS 2",
+      "title": "Final Accounts of a Sole Trader (with Adjustments)"
+    },
+    {
+      "id": 9,
+      "level": "SHS 2",
+      "title": "Provisions, Reserves & Depreciation Methods"
+    },
+    {
+      "id": 10,
+      "level": "SHS 2",
+      "title": "Control Accounts & Self-Balancing Ledgers"
+    },
+    {
+      "id": 11,
+      "level": "SHS 2",
+      "title": "Single Entry & Incomplete Records (Mark-up & Margin)"
+    },
+    {
+      "id": 12,
+      "level": "SHS 3",
+      "title": "Manufacturing Accounts"
+    },
+    {
+      "id": 13,
+      "level": "SHS 3",
+      "title": "Accounts of Not-for-Profit Organisations (Clubs & Societies)"
+    },
+    {
+      "id": 14,
+      "level": "SHS 3",
+      "title": "Partnership Accounts (Appropriation, Goodwill, Revaluation & Dissolution)"
+    },
+    {
+      "id": 15,
+      "level": "SHS 3",
+      "title": "Company Accounts, Simple Ratios & Statement of Cash Flow"
+    },
+    {
+      "id": 16,
+      "level": "SHS 3",
+      "title": "Value Added Tax (VAT), Departmental, Branch & Public Sector Accounts"
+    }
+  ],
+  "practice_questions": [
+    {
+      "q": "State the Accounting Equation and explain what happens when a sole trader buys a delivery van for GHS 40,000 by bank cheque.",
+      "marking_guide": "Assets = Liabilities + Capital. One asset (Motor Van) increases by GHS 40,000 and another asset (Bank) decreases by GHS 40,000; total assets and capital remain unchanged. (4 marks)"
+    },
+    {
+      "q": "Distinguish between Straight-Line and Reducing Balance depreciation methods.",
+      "marking_guide": "Straight-line charges equal annual depreciation on original cost; reducing balance applies a fixed percentage to Net Book Value each year, charging higher depreciation earlier. (4 marks)"
+    }
+  ]
+}

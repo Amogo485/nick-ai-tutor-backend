@@ -1,0 +1,99 @@
+{
+  "batch_id": "batch051",
+  "subject": "Integrated Science",
+  "level": "JHS 1-3 (Basic 7-9)",
+  "curriculum": "Ghana NaCCA CCP / WAEC BECE",
+  "master_command_compliant": true,
+  "updated_at": "2026-12-28T05:39:02.917307+00:00",
+  "sources": [
+    "https://nacca.gov.gh/wp-content/uploads/2022/10/Career-Technology.pdf",
+    "https://nacca.gov.gh/wp-content/uploads/2022/10/Creative-Arts-and-Designs.pdf",
+    "https://labouredu.com/blog/common-core-programme-ccp-jhs-subjects-assessment-guide",
+    "https://glearn.now/guides/bece-core-subjects",
+    "https://ghstudents.com/waec-bece-syllabus/"
+  ],
+  "topics": [
+    {
+      "id": 1,
+      "level": "JHS 1-3 (B7-B9)",
+      "title": "Diversity of Matter (Measurement, States of Matter, Elements, Compounds & Mixtures)"
+    },
+    {
+      "id": 2,
+      "level": "JHS 1-3 (B7-B9)",
+      "title": "Acids, Bases, Salts & Chemical Changes"
+    },
+    {
+      "id": 3,
+      "level": "JHS 1-3 (B7-B9)",
+      "title": "Cells, Diffusion, Osmosis & Photosynthesis"
+    },
+    {
+      "id": 4,
+      "level": "JHS 1-3 (B7-B9)",
+      "title": "Human Systems (Digestive, Respiratory & Circulatory Systems)"
+    },
+    {
+      "id": 5,
+      "level": "JHS 1-3 (B7-B9)",
+      "title": "Cycles (Water, Carbon, Nitrogen & Life Cycles of Vectors)"
+    },
+    {
+      "id": 6,
+      "level": "JHS 1-3 (B7-B9)",
+      "title": "Soil, Soil Conservation & Basic Agriculture"
+    },
+    {
+      "id": 7,
+      "level": "JHS 1-3 (B7-B9)",
+      "title": "Forces, Energy, Work & Simple Machines"
+    },
+    {
+      "id": 8,
+      "level": "JHS 1-3 (B7-B9)",
+      "title": "Ecosystems, Diseases, Sanitation & Climate Change"
+    }
+  ],
+  "practice_questions": [
+    {
+      "topic_id": 1,
+      "q": "Topic 01 (Diversity of Matter (Measurement, States of Matter, Elements, Compounds & Mixtures)): Define the concept, list three key features, and give two Ghanaian examples.",
+      "marking_guide": "Accurate definition (2 marks) + 3 valid features (3 marks) + 2 relevant Ghanaian examples (4 marks). Total: 9 marks."
+    },
+    {
+      "topic_id": 2,
+      "q": "Topic 02 (Acids, Bases, Salts & Chemical Changes): Define the concept, list three key features, and give two Ghanaian examples.",
+      "marking_guide": "Accurate definition (2 marks) + 3 valid features (3 marks) + 2 relevant Ghanaian examples (4 marks). Total: 9 marks."
+    },
+    {
+      "topic_id": 3,
+      "q": "Topic 03 (Cells, Diffusion, Osmosis & Photosynthesis): Define the concept, list three key features, and give two Ghanaian examples.",
+      "marking_guide": "Accurate definition (2 marks) + 3 valid features (3 marks) + 2 relevant Ghanaian examples (4 marks). Total: 9 marks."
+    },
+    {
+      "topic_id": 4,
+      "q": "Topic 04 (Human Systems (Digestive, Respiratory & Circulatory Systems)): Define the concept, list three key features, and give two Ghanaian examples.",
+      "marking_guide": "Accurate definition (2 marks) + 3 valid features (3 marks) + 2 relevant Ghanaian examples (4 marks). Total: 9 marks."
+    },
+    {
+      "topic_id": 5,
+      "q": "Topic 05 (Cycles (Water, Carbon, Nitrogen & Life Cycles of Vectors)): Define the concept, list three key features, and give two Ghanaian examples.",
+      "marking_guide": "Accurate definition (2 marks) + 3 valid features (3 marks) + 2 relevant Ghanaian examples (4 marks). Total: 9 marks."
+    },
+    {
+      "topic_id": 6,
+      "q": "Topic 06 (Soil, Soil Conservation & Basic Agriculture): Define the concept, list three key features, and give two Ghanaian examples.",
+      "marking_guide": "Accurate definition (2 marks) + 3 valid features (3 marks) + 2 relevant Ghanaian examples (4 marks). Total: 9 marks."
+    },
+    {
+      "topic_id": 7,
+      "q": "Topic 07 (Forces, Energy, Work & Simple Machines): Define the concept, list three key features, and give two Ghanaian examples.",
+      "marking_guide": "Accurate definition (2 marks) + 3 valid features (3 marks) + 2 relevant Ghanaian examples (4 marks). Total: 9 marks."
+    },
+    {
+      "topic_id": 8,
+      "q": "Topic 08 (Ecosystems, Diseases, Sanitation & Climate Change): Define the concept, list three key features, and give two Ghanaian examples.",
+      "marking_guide": "Accurate definition (2 marks) + 3 valid features (3 marks) + 2 relevant Ghanaian examples (4 marks). Total: 9 marks."
+    }
+  ]
+}

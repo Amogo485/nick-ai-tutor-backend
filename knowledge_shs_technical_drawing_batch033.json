@@ -1,0 +1,65 @@
+{
+  "batch_id": "batch033",
+  "subject": "Technical Drawing",
+  "programme": "Technical / TVET",
+  "level": "SHS 1-3",
+  "curriculum": "Ghana NaCCA / GES / WAEC WASSCE",
+  "verified_online": true,
+  "verified_at": "2026-12-28T05:17:46.493297+00:00",
+  "sources": [
+    "https://mingycomputersgh.wordpress.com/wp-content/uploads/2015/03/technical-drawing-syllabus.pdf",
+    "https://waecsyllabus.com/download/gce/TECHNICAL%20DRAWING.pdf",
+    "https://es.scribd.com/document/809438703/WASSCE-WAEC-Technical-Drawing-Syllabus"
+  ],
+  "visual_references": {
+    "orthographic_projection": "image_agent_tag_10958751175057732033"
+  },
+  "topics": [
+    {
+      "id": 1,
+      "level": "SHS 1",
+      "title": "Introduction, Drawing Instruments (ISO A2 Board, T-Square, Set Squares), Lines, Lettering & Scales"
+    },
+    {
+      "id": 2,
+      "level": "SHS 1",
+      "title": "Plane Geometry (Division of Lines, Angles, Triangles, Quadrilaterals, Polygons & Tangency)"
+    },
+    {
+      "id": 3,
+      "level": "SHS 1",
+      "title": "Loci & Conic Sections (Ellipse, Parabola, Hyperbola, Helix, Cycloids, Spirals & Involutes)"
+    },
+    {
+      "id": 4,
+      "level": "SHS 2",
+      "title": "Solid Geometry & Pictorial Drawing (Isometric, Oblique, Perspective & Auxiliary Projections)"
+    },
+    {
+      "id": 5,
+      "level": "SHS 2",
+      "title": "Sections, True Shapes & Surface Developments (Prisms, Cylinders, Pyramids, Cones & Transition Pieces)"
+    },
+    {
+      "id": 6,
+      "level": "SHS 2",
+      "title": "Orthographic Projection (First Angle vs. Third Angle Projection, Dimensioning & Title Blocks)"
+    },
+    {
+      "id": 7,
+      "level": "SHS 3",
+      "title": "Building Drawing (Foundations, Walls, Lintels, Roofs, Doors, Windows, Staircases & Working Drawings)"
+    },
+    {
+      "id": 8,
+      "level": "SHS 3",
+      "title": "Mechanical Drawing (Assembly Drawings, Fasteners, Joints, Screw Threads, Plumbing & Welding Symbols)"
+    }
+  ],
+  "practice_questions": [
+    {
+      "q": "State the main difference in view placement between First Angle and Third Angle orthographic projection.",
+      "marking_guide": "In First Angle projection, the Plan is placed BELOW the Front Elevation, and the Left End Elevation is placed on the RIGHT. In Third Angle projection, the Plan is placed ABOVE the Front Elevation, and the Left End Elevation is placed on the LEFT. (4 marks)"
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "batch_id": "batch049",
+  "subject": "Mathematics",
+  "level": "JHS 1-3 (Basic 7-9)",
+  "curriculum": "Ghana NaCCA CCP / WAEC BECE",
+  "master_command_compliant": true,
+  "updated_at": "2026-12-28T05:39:02.917307+00:00",
+  "sources": [
+    "https://nacca.gov.gh/wp-content/uploads/2022/10/Career-Technology.pdf",
+    "https://nacca.gov.gh/wp-content/uploads/2022/10/Creative-Arts-and-Designs.pdf",
+    "https://labouredu.com/blog/common-core-programme-ccp-jhs-subjects-assessment-guide",
+    "https://glearn.now/guides/bece-core-subjects",
+    "https://ghstudents.com/waec-bece-syllabus/"
+  ],
+  "topics": [
+    {
+      "id": 1,
+      "level": "JHS 1-3 (B7-B9)",
+      "title": "Number & Numeration Systems (Whole Numbers, Place Value, Factors, Multiples, HCF & LCM)"
+    },
+    {
+      "id": 2,
+      "level": "JHS 1-3 (B7-B9)",
+      "title": "Number Operations, Fractions, Decimals & Percentages"
+    },
+    {
+      "id": 3,
+      "level": "JHS 1-3 (B7-B9)",
+      "title": "Ratio, Proportion, Rates & Percentages in Daily Life"
+    },
+    {
+      "id": 4,
+      "level": "JHS 1-3 (B7-B9)",
+      "title": "Patterns, Relations & Algebraic Expressions"
+    },
+    {
+      "id": 5,
+      "level": "JHS 1-3 (B7-B9)",
+      "title": "Linear Equations, Inequalities & Simultaneous Problems"
+    },
+    {
+      "id": 6,
+      "level": "JHS 1-3 (B7-B9)",
+      "title": "Shape, Space, Angles, Triangles & Polygons"
+    },
+    {
+      "id": 7,
+      "level": "JHS 1-3 (B7-B9)",
+      "title": "Measurement (Perimeter, Area, Volume & Capacity)"
+    },
+    {
+      "id": 8,
+      "level": "JHS 1-3 (B7-B9)",
+      "title": "Position, Transformation, Bearings & Vectors"
+    },
+    {
+      "id": 9,
+      "level": "JHS 1-3 (B7-B9)",
+      "title": "Data Handling, Statistics (Mean, Median, Mode) & Probability"
+    }
+  ],
+  "practice_questions": [
+    {
+      "topic_id": 1,
+      "q": "Topic 01 (Number & Numeration Systems (Whole Numbers, Place Value, Factors, Multiples, HCF & LCM)): Define the concept, list three key features, and give two Ghanaian examples.",
+      "marking_guide": "Accurate definition (2 marks) + 3 valid features (3 marks) + 2 relevant Ghanaian examples (4 marks). Total: 9 marks."
+    },
+    {
+      "topic_id": 2,
+      "q": "Topic 02 (Number Operations, Fractions, Decimals & Percentages): Define the concept, list three key features, and give two Ghanaian examples.",
+      "marking_guide": "Accurate definition (2 marks) + 3 valid features (3 marks) + 2 relevant Ghanaian examples (4 marks). Total: 9 marks."
+    },
+    {
+      "topic_id": 3,
+      "q": "Topic 03 (Ratio, Proportion, Rates & Percentages in Daily Life): Define the concept, list three key features, and give two Ghanaian examples.",
+      "marking_guide": "Accurate definition (2 marks) + 3 valid features (3 marks) + 2 relevant Ghanaian examples (4 marks). Total: 9 marks."
+    },
+    {
+      "topic_id": 4,
+      "q": "Topic 04 (Patterns, Relations & Algebraic Expressions): Define the concept, list three key features, and give two Ghanaian examples.",
+      "marking_guide": "Accurate definition (2 marks) + 3 valid features (3 marks) + 2 relevant Ghanaian examples (4 marks). Total: 9 marks."
+    },
+    {
+      "topic_id": 5,
+      "q": "Topic 05 (Linear Equations, Inequalities & Simultaneous Problems): Define the concept, list three key features, and give two Ghanaian examples.",
+      "marking_guide": "Accurate definition (2 marks) + 3 valid features (3 marks) + 2 relevant Ghanaian examples (4 marks). Total: 9 marks."
+    },
+    {
+      "topic_id": 6,
+      "q": "Topic 06 (Shape, Space, Angles, Triangles & Polygons): Define the concept, list three key features, and give two Ghanaian examples.",
+      "marking_guide": "Accurate definition (2 marks) + 3 valid features (3 marks) + 2 relevant Ghanaian examples (4 marks). Total: 9 marks."
+    },
+    {
+      "topic_id": 7,
+      "q": "Topic 07 (Measurement (Perimeter, Area, Volume & Capacity)): Define the concept, list three key features, and give two Ghanaian examples.",
+      "marking_guide": "Accurate definition (2 marks) + 3 valid features (3 marks) + 2 relevant Ghanaian examples (4 marks). Total: 9 marks."
+    },
+    {
+      "topic_id": 8,
+      "q": "Topic 08 (Position, Transformation, Bearings & Vectors): Define the concept, list three key features, and give two Ghanaian examples.",
+      "marking_guide": "Accurate definition (2 marks) + 3 valid features (3 marks) + 2 relevant Ghanaian examples (4 marks). Total: 9 marks."
+    },
+    {
+      "topic_id": 9,
+      "q": "Topic 09 (Data Handling, Statistics (Mean, Median, Mode) & Probability): Define the concept, list three key features, and give two Ghanaian examples.",
+      "marking_guide": "Accurate definition (2 marks) + 3 valid features (3 marks) + 2 relevant Ghanaian examples (4 marks). Total: 9 marks."
+    }
+  ]
+}

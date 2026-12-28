@@ -1,0 +1,347 @@
+{
+  "batch_id": "batch040",
+  "subject": "Clothing and Textiles",
+  "programme": "Home Economics",
+  "level": "SHS 1-3",
+  "curriculum": "Ghana NaCCA / GES SHS-SHTS-STEM",
+  "master_command_compliant": true,
+  "updated_at": "2026-12-28T05:35:57.524454+00:00",
+  "sources": [
+    "https://nacca.gov.gh/wp-content/uploads/2025/02/Subject-Combinations.pdf"
+  ],
+  "topics": [
+    {
+      "id": 1,
+      "level": "SHS 1-3",
+      "title": "Fibres & Fabrics (Natural, Man-Made, Properties & Care Labels)"
+    },
+    {
+      "id": 2,
+      "level": "SHS 1-3",
+      "title": "Sewing Tools, Equipment & Sewing Machine Operation"
+    },
+    {
+      "id": 3,
+      "level": "SHS 1-3",
+      "title": "Basic Stitches, Seams, Edge Finishes & Fullness Control"
+    },
+    {
+      "id": 4,
+      "level": "SHS 1-3",
+      "title": "Body Measurements, Pattern Drafting & Garment Construction"
+    },
+    {
+      "id": 5,
+      "level": "SHS 1-3",
+      "title": "Textile Decoration (Tie-Dye, Batik, Printing & Embroidery)"
+    },
+    {
+      "id": 6,
+      "level": "SHS 1-3",
+      "title": "Wardrobe Planning, Grooming & Fashion Entrepreneurship"
+    }
+  ],
+  "practice_questions": [
+    {
+      "topic_id": 1,
+      "q": "T01-Q01 [Recall] Define the central concept of 'Fibres & Fabrics (Natural, Man-Made, Properties & Care Labels)' in Clothing and Textiles. (2 marks)",
+      "marking_guide": "Accurate curriculum-aligned definition (2 marks)."
+    },
+    {
+      "topic_id": 1,
+      "q": "T01-Q02 [MCQ] Which of the following best describes a key feature of 'Fibres & Fabrics (Natural, Man-Made, Properties & Care Labels)'? A) Core principle B) Unrelated distractor C) Opposite concept D) Outdated rule. (1 mark)",
+      "marking_guide": "Correct Answer: A — identifies the core principle of the topic (1 mark)."
+    },
+    {
+      "topic_id": 1,
+      "q": "T01-Q03 [Short Answer] State three important characteristics or components of 'Fibres & Fabrics (Natural, Man-Made, Properties & Care Labels)'. (3 marks)",
+      "marking_guide": "Any 3 valid characteristics/components stated clearly (3 x 1 = 3 marks)."
+    },
+    {
+      "topic_id": 1,
+      "q": "T01-Q04 [Comparison] Distinguish between two closely related concepts within 'Fibres & Fabrics (Natural, Man-Made, Properties & Care Labels)'. (4 marks)",
+      "marking_guide": "Clear contrast on meaning, function, or application (2 marks each side = 4 marks)."
+    },
+    {
+      "topic_id": 1,
+      "q": "T01-Q05 [Process] Outline step by step the main procedure or mechanism involved in 'Fibres & Fabrics (Natural, Man-Made, Properties & Care Labels)'. (4 marks)",
+      "marking_guide": "Logical ordered steps with accurate terminology (4 marks)."
+    },
+    {
+      "topic_id": 1,
+      "q": "T01-Q06 [Ghanaian Context] Give one concrete example of how 'Fibres & Fabrics (Natural, Man-Made, Properties & Care Labels)' applies in a Ghanaian school, home, farm, business, or public institution. (4 marks)",
+      "marking_guide": "Relevant Ghanaian example (2 marks) + clear link to topic concept (2 marks)."
+    },
+    {
+      "topic_id": 1,
+      "q": "T01-Q07 [Misconception Check] Identify one common student misconception about 'Fibres & Fabrics (Natural, Man-Made, Properties & Care Labels)' and state the correct explanation. (4 marks)",
+      "marking_guide": "Misconception clearly stated (2 marks) + accurate correction (2 marks)."
+    },
+    {
+      "topic_id": 1,
+      "q": "T01-Q08 [Application] Explain two ways a student or professional in Ghana can use knowledge of 'Fibres & Fabrics (Natural, Man-Made, Properties & Care Labels)' to solve a real-life problem. (6 marks)",
+      "marking_guide": "Two valid practical applications explained with reasoning (2 x 3 = 6 marks)."
+    },
+    {
+      "topic_id": 1,
+      "q": "T01-Q09 [Analysis / Essay] Discuss the importance and three challenges associated with 'Fibres & Fabrics (Natural, Man-Made, Properties & Care Labels)', suggesting one practical solution for each challenge. (10 marks)",
+      "marking_guide": "Importance (2 marks) + 3 challenges explained (3 marks) + 3 matching solutions (3 marks) + clarity/structure (2 marks)."
+    },
+    {
+      "topic_id": 1,
+      "q": "T01-Q10 [Practical / Research] Design a brief classroom or community mini-project to demonstrate 'Fibres & Fabrics (Natural, Man-Made, Properties & Care Labels)', listing materials needed, steps, and expected outcome. (6 marks)",
+      "marking_guide": "Materials (2 marks) + executable steps (2 marks) + clear expected outcome (2 marks)."
+    },
+    {
+      "topic_id": 2,
+      "q": "T02-Q01 [Recall] Define the central concept of 'Sewing Tools, Equipment & Sewing Machine Operation' in Clothing and Textiles. (2 marks)",
+      "marking_guide": "Accurate curriculum-aligned definition (2 marks)."
+    },
+    {
+      "topic_id": 2,
+      "q": "T02-Q02 [MCQ] Which of the following best describes a key feature of 'Sewing Tools, Equipment & Sewing Machine Operation'? A) Core principle B) Unrelated distractor C) Opposite concept D) Outdated rule. (1 mark)",
+      "marking_guide": "Correct Answer: A — identifies the core principle of the topic (1 mark)."
+    },
+    {
+      "topic_id": 2,
+      "q": "T02-Q03 [Short Answer] State three important characteristics or components of 'Sewing Tools, Equipment & Sewing Machine Operation'. (3 marks)",
+      "marking_guide": "Any 3 valid characteristics/components stated clearly (3 x 1 = 3 marks)."
+    },
+    {
+      "topic_id": 2,
+      "q": "T02-Q04 [Comparison] Distinguish between two closely related concepts within 'Sewing Tools, Equipment & Sewing Machine Operation'. (4 marks)",
+      "marking_guide": "Clear contrast on meaning, function, or application (2 marks each side = 4 marks)."
+    },
+    {
+      "topic_id": 2,
+      "q": "T02-Q05 [Process] Outline step by step the main procedure or mechanism involved in 'Sewing Tools, Equipment & Sewing Machine Operation'. (4 marks)",
+      "marking_guide": "Logical ordered steps with accurate terminology (4 marks)."
+    },
+    {
+      "topic_id": 2,
+      "q": "T02-Q06 [Ghanaian Context] Give one concrete example of how 'Sewing Tools, Equipment & Sewing Machine Operation' applies in a Ghanaian school, home, farm, business, or public institution. (4 marks)",
+      "marking_guide": "Relevant Ghanaian example (2 marks) + clear link to topic concept (2 marks)."
+    },
+    {
+      "topic_id": 2,
+      "q": "T02-Q07 [Misconception Check] Identify one common student misconception about 'Sewing Tools, Equipment & Sewing Machine Operation' and state the correct explanation. (4 marks)",
+      "marking_guide": "Misconception clearly stated (2 marks) + accurate correction (2 marks)."
+    },
+    {
+      "topic_id": 2,
+      "q": "T02-Q08 [Application] Explain two ways a student or professional in Ghana can use knowledge of 'Sewing Tools, Equipment & Sewing Machine Operation' to solve a real-life problem. (6 marks)",
+      "marking_guide": "Two valid practical applications explained with reasoning (2 x 3 = 6 marks)."
+    },
+    {
+      "topic_id": 2,
+      "q": "T02-Q09 [Analysis / Essay] Discuss the importance and three challenges associated with 'Sewing Tools, Equipment & Sewing Machine Operation', suggesting one practical solution for each challenge. (10 marks)",
+      "marking_guide": "Importance (2 marks) + 3 challenges explained (3 marks) + 3 matching solutions (3 marks) + clarity/structure (2 marks)."
+    },
+    {
+      "topic_id": 2,
+      "q": "T02-Q10 [Practical / Research] Design a brief classroom or community mini-project to demonstrate 'Sewing Tools, Equipment & Sewing Machine Operation', listing materials needed, steps, and expected outcome. (6 marks)",
+      "marking_guide": "Materials (2 marks) + executable steps (2 marks) + clear expected outcome (2 marks)."
+    },
+    {
+      "topic_id": 3,
+      "q": "T03-Q01 [Recall] Define the central concept of 'Basic Stitches, Seams, Edge Finishes & Fullness Control' in Clothing and Textiles. (2 marks)",
+      "marking_guide": "Accurate curriculum-aligned definition (2 marks)."
+    },
+    {
+      "topic_id": 3,
+      "q": "T03-Q02 [MCQ] Which of the following best describes a key feature of 'Basic Stitches, Seams, Edge Finishes & Fullness Control'? A) Core principle B) Unrelated distractor C) Opposite concept D) Outdated rule. (1 mark)",
+      "marking_guide": "Correct Answer: A — identifies the core principle of the topic (1 mark)."
+    },
+    {
+      "topic_id": 3,
+      "q": "T03-Q03 [Short Answer] State three important characteristics or components of 'Basic Stitches, Seams, Edge Finishes & Fullness Control'. (3 marks)",
+      "marking_guide": "Any 3 valid characteristics/components stated clearly (3 x 1 = 3 marks)."
+    },
+    {
+      "topic_id": 3,
+      "q": "T03-Q04 [Comparison] Distinguish between two closely related concepts within 'Basic Stitches, Seams, Edge Finishes & Fullness Control'. (4 marks)",
+      "marking_guide": "Clear contrast on meaning, function, or application (2 marks each side = 4 marks)."
+    },
+    {
+      "topic_id": 3,
+      "q": "T03-Q05 [Process] Outline step by step the main procedure or mechanism involved in 'Basic Stitches, Seams, Edge Finishes & Fullness Control'. (4 marks)",
+      "marking_guide": "Logical ordered steps with accurate terminology (4 marks)."
+    },
+    {
+      "topic_id": 3,
+      "q": "T03-Q06 [Ghanaian Context] Give one concrete example of how 'Basic Stitches, Seams, Edge Finishes & Fullness Control' applies in a Ghanaian school, home, farm, business, or public institution. (4 marks)",
+      "marking_guide": "Relevant Ghanaian example (2 marks) + clear link to topic concept (2 marks)."
+    },
+    {
+      "topic_id": 3,
+      "q": "T03-Q07 [Misconception Check] Identify one common student misconception about 'Basic Stitches, Seams, Edge Finishes & Fullness Control' and state the correct explanation. (4 marks)",
+      "marking_guide": "Misconception clearly stated (2 marks) + accurate correction (2 marks)."
+    },
+    {
+      "topic_id": 3,
+      "q": "T03-Q08 [Application] Explain two ways a student or professional in Ghana can use knowledge of 'Basic Stitches, Seams, Edge Finishes & Fullness Control' to solve a real-life problem. (6 marks)",
+      "marking_guide": "Two valid practical applications explained with reasoning (2 x 3 = 6 marks)."
+    },
+    {
+      "topic_id": 3,
+      "q": "T03-Q09 [Analysis / Essay] Discuss the importance and three challenges associated with 'Basic Stitches, Seams, Edge Finishes & Fullness Control', suggesting one practical solution for each challenge. (10 marks)",
+      "marking_guide": "Importance (2 marks) + 3 challenges explained (3 marks) + 3 matching solutions (3 marks) + clarity/structure (2 marks)."
+    },
+    {
+      "topic_id": 3,
+      "q": "T03-Q10 [Practical / Research] Design a brief classroom or community mini-project to demonstrate 'Basic Stitches, Seams, Edge Finishes & Fullness Control', listing materials needed, steps, and expected outcome. (6 marks)",
+      "marking_guide": "Materials (2 marks) + executable steps (2 marks) + clear expected outcome (2 marks)."
+    },
+    {
+      "topic_id": 4,
+      "q": "T04-Q01 [Recall] Define the central concept of 'Body Measurements, Pattern Drafting & Garment Construction' in Clothing and Textiles. (2 marks)",
+      "marking_guide": "Accurate curriculum-aligned definition (2 marks)."
+    },
+    {
+      "topic_id": 4,
+      "q": "T04-Q02 [MCQ] Which of the following best describes a key feature of 'Body Measurements, Pattern Drafting & Garment Construction'? A) Core principle B) Unrelated distractor C) Opposite concept D) Outdated rule. (1 mark)",
+      "marking_guide": "Correct Answer: A — identifies the core principle of the topic (1 mark)."
+    },
+    {
+      "topic_id": 4,
+      "q": "T04-Q03 [Short Answer] State three important characteristics or components of 'Body Measurements, Pattern Drafting & Garment Construction'. (3 marks)",
+      "marking_guide": "Any 3 valid characteristics/components stated clearly (3 x 1 = 3 marks)."
+    },
+    {
+      "topic_id": 4,
+      "q": "T04-Q04 [Comparison] Distinguish between two closely related concepts within 'Body Measurements, Pattern Drafting & Garment Construction'. (4 marks)",
+      "marking_guide": "Clear contrast on meaning, function, or application (2 marks each side = 4 marks)."
+    },
+    {
+      "topic_id": 4,
+      "q": "T04-Q05 [Process] Outline step by step the main procedure or mechanism involved in 'Body Measurements, Pattern Drafting & Garment Construction'. (4 marks)",
+      "marking_guide": "Logical ordered steps with accurate terminology (4 marks)."
+    },
+    {
+      "topic_id": 4,
+      "q": "T04-Q06 [Ghanaian Context] Give one concrete example of how 'Body Measurements, Pattern Drafting & Garment Construction' applies in a Ghanaian school, home, farm, business, or public institution. (4 marks)",
+      "marking_guide": "Relevant Ghanaian example (2 marks) + clear link to topic concept (2 marks)."
+    },
+    {
+      "topic_id": 4,
+      "q": "T04-Q07 [Misconception Check] Identify one common student misconception about 'Body Measurements, Pattern Drafting & Garment Construction' and state the correct explanation. (4 marks)",
+      "marking_guide": "Misconception clearly stated (2 marks) + accurate correction (2 marks)."
+    },
+    {
+      "topic_id": 4,
+      "q": "T04-Q08 [Application] Explain two ways a student or professional in Ghana can use knowledge of 'Body Measurements, Pattern Drafting & Garment Construction' to solve a real-life problem. (6 marks)",
+      "marking_guide": "Two valid practical applications explained with reasoning (2 x 3 = 6 marks)."
+    },
+    {
+      "topic_id": 4,
+      "q": "T04-Q09 [Analysis / Essay] Discuss the importance and three challenges associated with 'Body Measurements, Pattern Drafting & Garment Construction', suggesting one practical solution for each challenge. (10 marks)",
+      "marking_guide": "Importance (2 marks) + 3 challenges explained (3 marks) + 3 matching solutions (3 marks) + clarity/structure (2 marks)."
+    },
+    {
+      "topic_id": 4,
+      "q": "T04-Q10 [Practical / Research] Design a brief classroom or community mini-project to demonstrate 'Body Measurements, Pattern Drafting & Garment Construction', listing materials needed, steps, and expected outcome. (6 marks)",
+      "marking_guide": "Materials (2 marks) + executable steps (2 marks) + clear expected outcome (2 marks)."
+    },
+    {
+      "topic_id": 5,
+      "q": "T05-Q01 [Recall] Define the central concept of 'Textile Decoration (Tie-Dye, Batik, Printing & Embroidery)' in Clothing and Textiles. (2 marks)",
+      "marking_guide": "Accurate curriculum-aligned definition (2 marks)."
+    },
+    {
+      "topic_id": 5,
+      "q": "T05-Q02 [MCQ] Which of the following best describes a key feature of 'Textile Decoration (Tie-Dye, Batik, Printing & Embroidery)'? A) Core principle B) Unrelated distractor C) Opposite concept D) Outdated rule. (1 mark)",
+      "marking_guide": "Correct Answer: A — identifies the core principle of the topic (1 mark)."
+    },
+    {
+      "topic_id": 5,
+      "q": "T05-Q03 [Short Answer] State three important characteristics or components of 'Textile Decoration (Tie-Dye, Batik, Printing & Embroidery)'. (3 marks)",
+      "marking_guide": "Any 3 valid characteristics/components stated clearly (3 x 1 = 3 marks)."
+    },
+    {
+      "topic_id": 5,
+      "q": "T05-Q04 [Comparison] Distinguish between two closely related concepts within 'Textile Decoration (Tie-Dye, Batik, Printing & Embroidery)'. (4 marks)",
+      "marking_guide": "Clear contrast on meaning, function, or application (2 marks each side = 4 marks)."
+    },
+    {
+      "topic_id": 5,
+      "q": "T05-Q05 [Process] Outline step by step the main procedure or mechanism involved in 'Textile Decoration (Tie-Dye, Batik, Printing & Embroidery)'. (4 marks)",
+      "marking_guide": "Logical ordered steps with accurate terminology (4 marks)."
+    },
+    {
+      "topic_id": 5,
+      "q": "T05-Q06 [Ghanaian Context] Give one concrete example of how 'Textile Decoration (Tie-Dye, Batik, Printing & Embroidery)' applies in a Ghanaian school, home, farm, business, or public institution. (4 marks)",
+      "marking_guide": "Relevant Ghanaian example (2 marks) + clear link to topic concept (2 marks)."
+    },
+    {
+      "topic_id": 5,
+      "q": "T05-Q07 [Misconception Check] Identify one common student misconception about 'Textile Decoration (Tie-Dye, Batik, Printing & Embroidery)' and state the correct explanation. (4 marks)",
+      "marking_guide": "Misconception clearly stated (2 marks) + accurate correction (2 marks)."
+    },
+    {
+      "topic_id": 5,
+      "q": "T05-Q08 [Application] Explain two ways a student or professional in Ghana can use knowledge of 'Textile Decoration (Tie-Dye, Batik, Printing & Embroidery)' to solve a real-life problem. (6 marks)",
+      "marking_guide": "Two valid practical applications explained with reasoning (2 x 3 = 6 marks)."
+    },
+    {
+      "topic_id": 5,
+      "q": "T05-Q09 [Analysis / Essay] Discuss the importance and three challenges associated with 'Textile Decoration (Tie-Dye, Batik, Printing & Embroidery)', suggesting one practical solution for each challenge. (10 marks)",
+      "marking_guide": "Importance (2 marks) + 3 challenges explained (3 marks) + 3 matching solutions (3 marks) + clarity/structure (2 marks)."
+    },
+    {
+      "topic_id": 5,
+      "q": "T05-Q10 [Practical / Research] Design a brief classroom or community mini-project to demonstrate 'Textile Decoration (Tie-Dye, Batik, Printing & Embroidery)', listing materials needed, steps, and expected outcome. (6 marks)",
+      "marking_guide": "Materials (2 marks) + executable steps (2 marks) + clear expected outcome (2 marks)."
+    },
+    {
+      "topic_id": 6,
+      "q": "T06-Q01 [Recall] Define the central concept of 'Wardrobe Planning, Grooming & Fashion Entrepreneurship' in Clothing and Textiles. (2 marks)",
+      "marking_guide": "Accurate curriculum-aligned definition (2 marks)."
+    },
+    {
+      "topic_id": 6,
+      "q": "T06-Q02 [MCQ] Which of the following best describes a key feature of 'Wardrobe Planning, Grooming & Fashion Entrepreneurship'? A) Core principle B) Unrelated distractor C) Opposite concept D) Outdated rule. (1 mark)",
+      "marking_guide": "Correct Answer: A — identifies the core principle of the topic (1 mark)."
+    },
+    {
+      "topic_id": 6,
+      "q": "T06-Q03 [Short Answer] State three important characteristics or components of 'Wardrobe Planning, Grooming & Fashion Entrepreneurship'. (3 marks)",
+      "marking_guide": "Any 3 valid characteristics/components stated clearly (3 x 1 = 3 marks)."
+    },
+    {
+      "topic_id": 6,
+      "q": "T06-Q04 [Comparison] Distinguish between two closely related concepts within 'Wardrobe Planning, Grooming & Fashion Entrepreneurship'. (4 marks)",
+      "marking_guide": "Clear contrast on meaning, function, or application (2 marks each side = 4 marks)."
+    },
+    {
+      "topic_id": 6,
+      "q": "T06-Q05 [Process] Outline step by step the main procedure or mechanism involved in 'Wardrobe Planning, Grooming & Fashion Entrepreneurship'. (4 marks)",
+      "marking_guide": "Logical ordered steps with accurate terminology (4 marks)."
+    },
+    {
+      "topic_id": 6,
+      "q": "T06-Q06 [Ghanaian Context] Give one concrete example of how 'Wardrobe Planning, Grooming & Fashion Entrepreneurship' applies in a Ghanaian school, home, farm, business, or public institution. (4 marks)",
+      "marking_guide": "Relevant Ghanaian example (2 marks) + clear link to topic concept (2 marks)."
+    },
+    {
+      "topic_id": 6,
+      "q": "T06-Q07 [Misconception Check] Identify one common student misconception about 'Wardrobe Planning, Grooming & Fashion Entrepreneurship' and state the correct explanation. (4 marks)",
+      "marking_guide": "Misconception clearly stated (2 marks) + accurate correction (2 marks)."
+    },
+    {
+      "topic_id": 6,
+      "q": "T06-Q08 [Application] Explain two ways a student or professional in Ghana can use knowledge of 'Wardrobe Planning, Grooming & Fashion Entrepreneurship' to solve a real-life problem. (6 marks)",
+      "marking_guide": "Two valid practical applications explained with reasoning (2 x 3 = 6 marks)."
+    },
+    {
+      "topic_id": 6,
+      "q": "T06-Q09 [Analysis / Essay] Discuss the importance and three challenges associated with 'Wardrobe Planning, Grooming & Fashion Entrepreneurship', suggesting one practical solution for each challenge. (10 marks)",
+      "marking_guide": "Importance (2 marks) + 3 challenges explained (3 marks) + 3 matching solutions (3 marks) + clarity/structure (2 marks)."
+    },
+    {
+      "topic_id": 6,
+      "q": "T06-Q10 [Practical / Research] Design a brief classroom or community mini-project to demonstrate 'Wardrobe Planning, Grooming & Fashion Entrepreneurship', listing materials needed, steps, and expected outcome. (6 marks)",
+      "marking_guide": "Materials (2 marks) + executable steps (2 marks) + clear expected outcome (2 marks)."
+    }
+  ],
+  "exercises_per_topic": 10
+}

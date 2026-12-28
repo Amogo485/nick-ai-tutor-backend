@@ -1,0 +1,246 @@
+{
+  "batch_id": "batch023",
+  "subject": "Business Management",
+  "level": "SHS 1-3",
+  "curriculum": "Ghana NaCCA / GES / WAEC WASSCE",
+  "verified_online": true,
+  "verified_at": "2026-12-28T05:09:32.708027+00:00",
+  "sources": [
+    "https://curriculumresources.edu.gh/wp-content/uploads/2025/07/Business-Management-Curriculum.pdf",
+    "https://curriculumresources.edu.gh/wp-content/uploads/2025/12/Business-Management-Year-1-LM-LV.pdf",
+    "https://mingycomputersgh.wordpress.com/wp-content/uploads/2015/03/b-m-syllabus-14-10-10.pdf",
+    "https://www.scribd.com/document/1056224951/Business-Management-Wassce-Syllabus-2026"
+  ],
+  "visual_references": {
+    "swot_analysis_matrix": "image_agent_tag_14750306142853332026",
+    "four_ps_marketing_mix": "image_agent_tag_14750306142853329284",
+    "maslow_hierarchy_of_needs": "image_agent_tag_14750306142853329020",
+    "organizational_chart_hierarchy": "image_agent_tag_14750306142853332967"
+  },
+  "topics": [
+    {
+      "id": 1,
+      "level": "SHS 1",
+      "title": "Nature of Management (Meaning, Characteristics, Levels, Skills & Roles)"
+    },
+    {
+      "id": 2,
+      "level": "SHS 1",
+      "title": "Functions of Management (Planning, Organising, Leading/Directing, Controlling)"
+    },
+    {
+      "id": 3,
+      "level": "SHS 1",
+      "title": "Forms of Business Organisations (Sole Proprietorship, Partnership, Companies, Co-operatives, Public Corporations)"
+    },
+    {
+      "id": 4,
+      "level": "SHS 1",
+      "title": "Business Environment & SWOT Analysis (Internal & External/PESTLE Factors)"
+    },
+    {
+      "id": 5,
+      "level": "SHS 1",
+      "title": "Legal Environment of Business (Law of Contract, Agency, Sale of Goods, Hire Purchase)"
+    },
+    {
+      "id": 6,
+      "level": "SHS 2",
+      "title": "Information & Communication in Business (Process, Channels, Barriers & ICT)"
+    },
+    {
+      "id": 7,
+      "level": "SHS 2",
+      "title": "Human Resource Management (Recruitment, Selection, Training, Performance Appraisal & Compensation)"
+    },
+    {
+      "id": 8,
+      "level": "SHS 2",
+      "title": "Motivation Theories (Maslow's Hierarchy of Needs, Herzberg's Two-Factor, McGregor's Theory X & Y)"
+    },
+    {
+      "id": 9,
+      "level": "SHS 2",
+      "title": "Production & Operations Management (Types of Production, Plant Location, Quality Control & Inventory)"
+    },
+    {
+      "id": 10,
+      "level": "SHS 2",
+      "title": "Marketing Management (4 Ps Marketing Mix, Market Segmentation, Pricing & Promotion)"
+    },
+    {
+      "id": 11,
+      "level": "SHS 3",
+      "title": "Business Finance & Financial Markets (Sources of Finance, Working Capital, Ghana Stock Exchange)"
+    },
+    {
+      "id": 12,
+      "level": "SHS 3",
+      "title": "Risk Management & Insurance (Insurable vs. Non-Insurable Risks, Principles of Insurance)"
+    },
+    {
+      "id": 13,
+      "level": "SHS 3",
+      "title": "Entrepreneurship & Small Business Management (Characteristics, Business Plan, Challenges in Ghana)"
+    },
+    {
+      "id": 14,
+      "level": "SHS 3",
+      "title": "Business Ethics, Corporate Social Responsibility (CSR) & Good Governance"
+    },
+    {
+      "id": 15,
+      "level": "SHS 3",
+      "title": "International Business, Economic Integration (ECOWAS, AfCFTA) & E-Commerce"
+    }
+  ],
+  "modules": [
+    {
+      "topic_id": 1,
+      "title": "Nature & Levels of Management",
+      "summary": "Management is the process of planning, organising, leading, and controlling organizational resources (human, financial, physical, and informational) efficiently and effectively to achieve stated goals.",
+      "key_concepts": [
+        "Efficiency (doing things right — minimizing waste) vs. Effectiveness (doing the right things — achieving goals).",
+        "Levels of Management: Top-level (Board, CEO, MD — strategic decisions), Middle-level (Departmental Managers — tactical decisions), Lower/Supervisory (Foremen, Team Leads — operational decisions).",
+        "Katz's Managerial Skills: Conceptual (top), Human/Interpersonal (all levels), Technical (lower).",
+        "Mintzberg's Roles: Interpersonal, Informational, Decisional."
+      ],
+      "ghanaian_examples": [
+        "MTN Ghana CEO setting 5G expansion strategy (top-level)",
+        "Regional Operations Manager at Ecobank Ghana (middle-level)",
+        "Shift Supervisor at FanMilk Ghana factory (lower-level)."
+      ]
+    },
+    {
+      "topic_id": 2,
+      "title": "Functions of Management",
+      "summary": "The core POLC framework governs all managerial work across organizations.",
+      "key_concepts": [
+        "Planning: Setting objectives and deciding in advance how to achieve them (SMART goals: Specific, Measurable, Achievable, Relevant, Time-bound).",
+        "Organising: Grouping tasks, delegating authority, establishing reporting lines via organizational charts, and allocating resources. Span of control, unity of command, and chain of command apply.",
+        "Leading/Directing: Influencing, motivating, and communicating with employees to achieve targets.",
+        "Controlling: Measuring actual performance, comparing against standards, identifying variances, and taking corrective action."
+      ]
+    },
+    {
+      "topic_id": 3,
+      "title": "Forms of Business Organisations",
+      "summary": "Ownership structures vary by legal status, liability, capital raising capacity, and continuity.",
+      "forms": [
+        {
+          "name": "Sole Proprietorship",
+          "owners": "1",
+          "liability": "Unlimited",
+          "capital": "Personal savings, family loans",
+          "continuity": "Limited (ends with owner)"
+        },
+        {
+          "name": "Partnership",
+          "owners": "2–20 (general)",
+          "liability": "Unlimited (general partner)",
+          "capital": "Partners' contributions",
+          "continuity": "Limited (dissolves on exit/death)"
+        },
+        {
+          "name": "Private Limited Company (Ltd)",
+          "owners": "1–50 shareholders",
+          "liability": "Limited to shares",
+          "capital": "Private share issue",
+          "continuity": "Perpetual succession"
+        },
+        {
+          "name": "Public Limited Company (PLC)",
+          "owners": "Min 1 (no max)",
+          "liability": "Limited to shares",
+          "capital": "Public share issue (e.g. GSE)",
+          "continuity": "Perpetual succession"
+        },
+        {
+          "name": "Co-operative Society",
+          "owners": "Min 10 members",
+          "liability": "Limited",
+          "capital": "Member dues/shares",
+          "continuity": "Perpetual succession"
+        },
+        {
+          "name": "Public Corporation",
+          "owners": "State (Government)",
+          "liability": "State-backed",
+          "capital": "Government grants/taxes",
+          "continuity": "Perpetual succession"
+        }
+      ],
+      "ghanaian_examples": [
+        "Private Ltd: Kasapreko Company Ltd",
+        "PLC: GCB Bank PLC, MTN Ghana (Scancom PLC)",
+        "Public Corporation: Ghana Water Company Ltd / ECG / COCOBOD",
+        "Co-operative: Kuapa Kokoo Farmers Union."
+      ]
+    },
+    {
+      "topic_id": 4,
+      "title": "Business Environment & SWOT Analysis",
+      "summary": "Businesses operate within internal (controllable) and external (uncontrollable) environments analyzed using SWOT and PESTLE.",
+      "swot": {
+        "Strengths": "Internal advantages (strong brand, skilled staff, modern equipment).",
+        "Weaknesses": "Internal limitations (high debt, outdated tech, poor customer service).",
+        "Opportunities": "External favorable trends (AfCFTA market expansion, mobile money growth).",
+        "Threats": "External risks (inflation, cedi depreciation, new competitors, energy costs)."
+      }
+    },
+    {
+      "topic_id": 5,
+      "title": "Legal Environment & Law of Contract",
+      "summary": "A valid contract is a legally binding agreement enforceable by law.",
+      "essentials": [
+        "Offer (clear proposal) and Acceptance (unconditional agreement).",
+        "Consideration (something of value exchanged by both parties).",
+        "Intention to create legal relations (presumed in commercial agreements).",
+        "Capacity to contract (sane mind, legal age — generally 18+ in Ghana, not disqualified).",
+        "Legality of object (purpose must not violate law or public policy).",
+        "Free consent (no fraud, misrepresentation, duress, or undue influence)."
+      ]
+    },
+    {
+      "topic_id": 8,
+      "title": "Motivation Theories",
+      "summary": "Motivation explains why employees exert effort toward organizational goals.",
+      "maslow_levels": [
+        "Physiological needs (food, water, basic salary).",
+        "Safety & security needs (job security, safe workplace, SSNIT pension).",
+        "Social / Belongingness needs (teamwork, workplace friendships).",
+        "Esteem needs (recognition, promotion, job title).",
+        "Self-actualization needs (personal growth, creativity, full potential)."
+      ]
+    },
+    {
+      "topic_id": 10,
+      "title": "Marketing Management (4 Ps)",
+      "summary": "Marketing identifies and satisfies customer needs profitably using the Marketing Mix (Product, Price, Place, Promotion).",
+      "four_ps": {
+        "Product": "Goods or services designed to meet customer needs (quality, branding, packaging, features).",
+        "Price": "Amount customers pay (penetration, skimming, cost-plus, competitive pricing).",
+        "Place": "Distribution channels moving products from producer to consumer (wholesalers, retailers, e-commerce).",
+        "Promotion": "Communicating value to customers (advertising, sales promotion, personal selling, public relations)."
+      }
+    }
+  ],
+  "practice_questions": [
+    {
+      "q": "Distinguish between efficiency and effectiveness in management using a Ghanaian manufacturing example.",
+      "marking_guide": "Efficiency = doing things right / minimizing resource waste (e.g., FanMilk reducing milk spoilage per batch). Effectiveness = doing the right things / achieving goals (e.g., meeting annual sales targets in Accra and Kumasi). (4 marks)"
+    },
+    {
+      "q": "State four essential elements of a valid contract.",
+      "marking_guide": "Offer and acceptance, consideration, intention to create legal relations, capacity to contract, legality of object, free consent (any 4 x 1 mark = 4 marks)."
+    },
+    {
+      "q": "Explain the 4 Ps of the Marketing Mix for a Ghanaian beverage startup.",
+      "marking_guide": "Product (flavor, recyclable bottle, FDA-approved branding), Price (affordable GHS price point using penetration pricing), Place (supermarkets, kiosks, delivery apps), Promotion (radio/social media ads, free tasting promos). (8 marks)"
+    },
+    {
+      "q": "List Maslow's five levels of needs in order from lowest to highest.",
+      "marking_guide": "1. Physiological, 2. Safety & Security, 3. Social/Belongingness, 4. Esteem, 5. Self-Actualization. (5 marks)"
+    }
+  ]
+}

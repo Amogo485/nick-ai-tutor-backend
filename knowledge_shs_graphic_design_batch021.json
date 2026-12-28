@@ -1,0 +1,69 @@
+{
+  "batch_id": "batch021",
+  "title": "SHS 1–3 Graphic Design (Visual Arts Group A Elective) — Complete Online-Verified Notes",
+  "subject": "Graphic Design",
+  "level": "SHS 1-3",
+  "country": "Ghana",
+  "curriculum_reference": "NaCCA / GES Teaching Syllabus for Graphic Design (SHS 1–3) & WAEC WASSCE Graphic Design Syllabus",
+  "online_verified": true,
+  "sources": [
+    "https://ghstudents.com/wp-content/uploads/2019/03/graphic-design-syllabus.pdf",
+    "https://nacca.gov.gh/wp-content/uploads/2024/10/Design-and-Communication-Technology-combined.pdf"
+  ],
+  "prepared_for": "SMART TEACHER AND STUDENT ASSISTANCE (Nick AI Tutor Knowledge Base)",
+  "visual_references": [
+    {
+      "title": "Elements & Principles of Design",
+      "ref": "image_agent_tag_970049243996714066"
+    },
+    {
+      "title": "Typography Anatomy",
+      "ref": "image_agent_tag_970049243996713176"
+    },
+    {
+      "title": "Color Wheel (Primary, Secondary, Tertiary)",
+      "ref": "image_agent_tag_970049243996714155"
+    },
+    {
+      "title": "RGB vs CMYK Color Models",
+      "ref": "image_agent_tag_970049243996713532"
+    }
+  ],
+  "topic_checklist": [
+    "1. Meaning, Scope, Role of the Graphic Designer & Design Process",
+    "2. Elements & Principles of Design, Composition & Layout",
+    "3. Lettering & Typography (Roman/Serif, Gothic/Sans-Serif, Calligraphy, Anatomy & Spacing)",
+    "4. Colour Theory (Color Wheel, Tints/Shades, Harmonies, Symbolism, RGB vs. CMYK)",
+    "5. Basic Drawing, Perspective, Proportion & Book Illustration",
+    "6. Communication Design: Posters, Book Covers/Jackets, Calendars, Stamps & Greeting Cards",
+    "7. Signs, Symbols & Package Design (Forms, Functions, Construction)",
+    "8. Paper Craft & Book Binding (Parts of a Book, Binding Methods, Repair & Care)",
+    "9. Reproduction & Printing Processes (Relief, Intaglio/Gravure, Lithography, Serigraphy/Screen Printing, Digital)",
+    "10. Computer-Aided Graphic Design, Portfolio, Exhibition, Costing & Entrepreneurship"
+  ],
+  "core_content": {
+    "design_process": "1. Identify problem & write design brief -> 2. Research & idea development -> 3. Thumbnail sketches -> 4. Rough layouts -> 5. Comprehensive (comp) -> 6. Final artwork / mechanical & reproduction.",
+    "typography": "Serif/Roman letters have small finishing strokes (feet) ideal for long print body text; Sans-serif/Gothic letters lack serifs and are clean for headlines, signage, and digital screens; Script/Calligraphy conveys elegance. Key anatomy: baseline, x-height, cap height, ascender, descender, stem, bowl, counter, aperture. Spacing: kerning (pair), tracking (overall), leading (line height).",
+    "color_models": "RGB (Red, Green, Blue) = Additive light model for screens/digital (mixes to white). CMYK (Cyan, Magenta, Yellow, Key/Black) = Subtractive pigment model for commercial printing (mixes to black).",
+    "printing_processes": "Relief (letterpress, woodcut, linocut — raised image area), Intaglio/Gravure (engraving, etching — recessed image area), Planographic/Lithography (offset — oil/water repulsion on flat plate), Serigraphy/Screen Printing (stencil mesh with squeegee), Digital (inkjet, laser)."
+  },
+  "exam_questions_and_marking_guide": [
+    {
+      "type": "MCQ",
+      "question": "Which colour model is standard for commercial four-colour offset printing?",
+      "options": [
+        "A. RGB",
+        "B. HSB",
+        "C. CMYK",
+        "D. Hexadecimal"
+      ],
+      "answer": "C",
+      "explanation": "CMYK (Cyan, Magenta, Yellow, Black) is the subtractive ink model used in printing."
+    },
+    {
+      "type": "Structured",
+      "question": "Distinguish between kerning, tracking, and leading in typography. (6 marks)",
+      "marking_guide": "Kerning (2 marks): adjusting space between two individual letter pairs. Tracking (2 marks): uniform spacing across an entire word or block of text. Leading (2 marks): vertical distance between consecutive baselines of text."
+    }
+  ]
+}

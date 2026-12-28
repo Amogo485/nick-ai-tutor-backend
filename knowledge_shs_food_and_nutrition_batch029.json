@@ -1,0 +1,68 @@
+{
+  "batch_id": "batch029",
+  "subject": "Food and Nutrition",
+  "level": "SHS 1-3",
+  "curriculum": "Ghana NaCCA / GES / WAEC WASSCE",
+  "verified_online": true,
+  "verified_at": "2026-12-28T05:14:43.316145+00:00",
+  "sources": [
+    "https://mingycomputersgh.wordpress.com/wp-content/uploads/2015/03/f-n-syllabus-15-10-10.pdf",
+    "https://curriculumresources.edu.gh/wp-content/uploads/2025/09/FOOD-AND-NUTRITION-Teacher-Manual-Y1.pdf"
+  ],
+  "visual_references": {
+    "balanced_diet_food_pyramid": "image_agent_tag_868778407380164673"
+  },
+  "topics": [
+    {
+      "id": 1,
+      "level": "SHS 1",
+      "title": "Nutrition & Health (Nutrients, Functions, Deficiency Diseases, Digestion & Metabolism)"
+    },
+    {
+      "id": 2,
+      "level": "SHS 1",
+      "title": "Food Laboratory & Kitchen (Layout, Equipment, Fuels, Safety & Sanitation)"
+    },
+    {
+      "id": 3,
+      "level": "SHS 1",
+      "title": "Cooking Food (Principles, Heat Transfer & Methods of Cooking)"
+    },
+    {
+      "id": 4,
+      "level": "SHS 2",
+      "title": "Food Commodities (Animal Products, Cereals, Fruits/Vegetables, Legumes, Fats/Oils, Starchy Roots)"
+    },
+    {
+      "id": 5,
+      "level": "SHS 2",
+      "title": "Flour Cookery, Batters, Dough, Cakes & Raising Agents"
+    },
+    {
+      "id": 6,
+      "level": "SHS 2",
+      "title": "Stocks, Soups, Sauces & Food Spoilage / Preservation / Storage"
+    },
+    {
+      "id": 7,
+      "level": "SHS 3",
+      "title": "Family Meal Management (Meal Planning, Special Groups, Rechauffé & Convenience Foods)"
+    },
+    {
+      "id": 8,
+      "level": "SHS 3",
+      "title": "The Art of Entertaining (Table Setting, Etiquette & Meal Service Styles)"
+    },
+    {
+      "id": 9,
+      "level": "SHS 3",
+      "title": "Experimental Cookery, Large-Scale Catering, Packaging & Food Entrepreneurship"
+    }
+  ],
+  "practice_questions": [
+    {
+      "q": "Name the three methods of heat transfer in cooking and give one Ghanaian cooking example of each.",
+      "marking_guide": "Conduction (frying plantain in a pan), Convection (boiling yam/rice in water), Radiation (roasting maize/plantain over charcoal). (6 marks)"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "batch_id": "batch026",
+  "subject": "Literature-in-English",
+  "level": "SHS 1-3",
+  "curriculum": "Ghana NaCCA / GES / WAEC WASSCE",
+  "verified_online": true,
+  "verified_at": "2026-12-28T05:13:33.263369+00:00",
+  "sources": [
+    "https://nacca.gov.gh/wp-content/uploads/2025/04/Literature-in-English-Curriculum.pdf",
+    "https://curriculumresources.edu.gh/wp-content/uploads/2024/09/Literature-in-English_v1.pdf",
+    "https://curriculumresources.edu.gh/wp-content/uploads/2024/09/Literature-in-English-Year-2.pdf",
+    "https://glearn.now/guides/wassce-literature-in-english-tips"
+  ],
+  "visual_references": {
+    "freytags_pyramid": "image_agent_tag_16097290738136249290"
+  },
+  "topics": [
+    {
+      "id": 1,
+      "level": "SHS 1",
+      "title": "Introduction to Literature (Oral vs. Written, Genres & Literary Analysis Tools)"
+    },
+    {
+      "id": 2,
+      "level": "SHS 1",
+      "title": "Prose Fiction Elements (Plot, Subplots, Conflict, Setting, Character & Theme)"
+    },
+    {
+      "id": 3,
+      "level": "SHS 1",
+      "title": "Language & Style in Prose (Point of View, Diction, Irony, Symbolism, Imagery)"
+    },
+    {
+      "id": 4,
+      "level": "SHS 2",
+      "title": "Dramatic Elements (Plot Structure, Conflict, Setting, Direct vs. Indirect Characterisation)"
+    },
+    {
+      "id": 5,
+      "level": "SHS 2",
+      "title": "Drama Appreciation & Dramatic Devices (Soliloquy, Aside, Dramatic Irony, Stage Directions)"
+    },
+    {
+      "id": 6,
+      "level": "SHS 2",
+      "title": "Stage Performance (Monologue, Sketches & Play Production)"
+    },
+    {
+      "id": 7,
+      "level": "SHS 2",
+      "title": "Poetic Elements (Lyrical vs. Narrative Poetry, Stanza, Rhyme, Rhythm & Sound Devices)"
+    },
+    {
+      "id": 8,
+      "level": "SHS 2",
+      "title": "Poetic Appreciation (PEE Format, Themes, Mood/Tone & Figurative Language)"
+    },
+    {
+      "id": 9,
+      "level": "SHS 3",
+      "title": "WASSCE Paper 2: African & Non-African Prose Essay Technique"
+    },
+    {
+      "id": 10,
+      "level": "SHS 3",
+      "title": "WASSCE Paper 3: African & Non-African Drama and Poetry"
+    }
+  ],
+  "practice_questions": [
+    {
+      "q": "Explain the PEE (Point, Evidence, Explanation) format for answering WASSCE Literature essay questions.",
+      "marking_guide": "Point = state a clear argument answering the question; Evidence = quote or cite a specific moment/line from the text; Explanation = analyse how that evidence proves the point and reflects theme/character. (6 marks)"
+    }
+  ]
+}

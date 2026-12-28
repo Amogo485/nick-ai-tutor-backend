@@ -1,0 +1,69 @@
+{
+  "batch_id": "batch059",
+  "subject": "Physical and Health Education (PHE)",
+  "level": "JHS 1-3 (Basic 7-9)",
+  "curriculum": "Ghana NaCCA CCP / WAEC BECE",
+  "master_command_compliant": true,
+  "updated_at": "2026-12-28T05:39:02.917307+00:00",
+  "sources": [
+    "https://nacca.gov.gh/wp-content/uploads/2022/10/Career-Technology.pdf",
+    "https://nacca.gov.gh/wp-content/uploads/2022/10/Creative-Arts-and-Designs.pdf",
+    "https://labouredu.com/blog/common-core-programme-ccp-jhs-subjects-assessment-guide",
+    "https://glearn.now/guides/bece-core-subjects",
+    "https://ghstudents.com/waec-bece-syllabus/"
+  ],
+  "topics": [
+    {
+      "id": 1,
+      "level": "JHS 1-3 (B7-B9)",
+      "title": "Personal Health, Hygiene & Nutrition for Adolescents"
+    },
+    {
+      "id": 2,
+      "level": "JHS 1-3 (B7-B9)",
+      "title": "Physical Fitness Components (Strength, Endurance, Flexibility, Speed)"
+    },
+    {
+      "id": 3,
+      "level": "JHS 1-3 (B7-B9)",
+      "title": "Track & Field Athletics and Team Sports (Football, Volleyball, Netball)"
+    },
+    {
+      "id": 4,
+      "level": "JHS 1-3 (B7-B9)",
+      "title": "First Aid, Injury Prevention & Safety"
+    },
+    {
+      "id": 5,
+      "level": "JHS 1-3 (B7-B9)",
+      "title": "Mental Health, Stress Management & Substance Abuse Prevention"
+    }
+  ],
+  "practice_questions": [
+    {
+      "topic_id": 1,
+      "q": "Topic 01 (Personal Health, Hygiene & Nutrition for Adolescents): Define the concept, list three key features, and give two Ghanaian examples.",
+      "marking_guide": "Accurate definition (2 marks) + 3 valid features (3 marks) + 2 relevant Ghanaian examples (4 marks). Total: 9 marks."
+    },
+    {
+      "topic_id": 2,
+      "q": "Topic 02 (Physical Fitness Components (Strength, Endurance, Flexibility, Speed)): Define the concept, list three key features, and give two Ghanaian examples.",
+      "marking_guide": "Accurate definition (2 marks) + 3 valid features (3 marks) + 2 relevant Ghanaian examples (4 marks). Total: 9 marks."
+    },
+    {
+      "topic_id": 3,
+      "q": "Topic 03 (Track & Field Athletics and Team Sports (Football, Volleyball, Netball)): Define the concept, list three key features, and give two Ghanaian examples.",
+      "marking_guide": "Accurate definition (2 marks) + 3 valid features (3 marks) + 2 relevant Ghanaian examples (4 marks). Total: 9 marks."
+    },
+    {
+      "topic_id": 4,
+      "q": "Topic 04 (First Aid, Injury Prevention & Safety): Define the concept, list three key features, and give two Ghanaian examples.",
+      "marking_guide": "Accurate definition (2 marks) + 3 valid features (3 marks) + 2 relevant Ghanaian examples (4 marks). Total: 9 marks."
+    },
+    {
+      "topic_id": 5,
+      "q": "Topic 05 (Mental Health, Stress Management & Substance Abuse Prevention): Define the concept, list three key features, and give two Ghanaian examples.",
+      "marking_guide": "Accurate definition (2 marks) + 3 valid features (3 marks) + 2 relevant Ghanaian examples (4 marks). Total: 9 marks."
+    }
+  ]
+}

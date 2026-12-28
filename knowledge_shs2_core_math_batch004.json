@@ -1,0 +1,97 @@
+{
+  "batch_number": "004",
+  "country": "Ghana",
+  "education_level": "Senior High School",
+  "class": "SHS 2",
+  "curriculum_reference": "NaCCA / WASSCE",
+  "subject": "Core Mathematics",
+  "content_label": "verified_educational_resource",
+  "topics_count": 17,
+  "topics": [
+    {
+      "topic_number": 1,
+      "title": "Sets and Venn Diagrams",
+      "status": "saved"
+    },
+    {
+      "topic_number": 2,
+      "title": "Logarithms",
+      "status": "saved"
+    },
+    {
+      "topic_number": 3,
+      "title": "Sequences and Series",
+      "status": "saved"
+    },
+    {
+      "topic_number": 4,
+      "title": "Quadratic Equations",
+      "status": "saved"
+    },
+    {
+      "topic_number": 5,
+      "title": "Simultaneous Equations",
+      "status": "saved"
+    },
+    {
+      "topic_number": 6,
+      "title": "Inequalities",
+      "status": "saved"
+    },
+    {
+      "topic_number": 7,
+      "title": "Relations and Functions",
+      "status": "saved"
+    },
+    {
+      "topic_number": 8,
+      "title": "Matrices",
+      "status": "saved"
+    },
+    {
+      "topic_number": 9,
+      "title": "Trigonometry",
+      "status": "saved"
+    },
+    {
+      "topic_number": 10,
+      "title": "Coordinate Geometry",
+      "status": "saved"
+    },
+    {
+      "topic_number": 11,
+      "title": "Circle Theorems",
+      "status": "saved"
+    },
+    {
+      "topic_number": 12,
+      "title": "Mensuration",
+      "status": "saved"
+    },
+    {
+      "topic_number": 13,
+      "title": "Statistics",
+      "status": "saved"
+    },
+    {
+      "topic_number": 14,
+      "title": "Probability",
+      "status": "saved"
+    },
+    {
+      "topic_number": 15,
+      "title": "Commercial Mathematics",
+      "status": "saved"
+    },
+    {
+      "topic_number": 16,
+      "title": "Vectors",
+      "status": "saved"
+    },
+    {
+      "topic_number": 17,
+      "title": "Bearings and Scale Drawing",
+      "status": "saved"
+    }
+  ]
+}

@@ -1,0 +1,347 @@
+{
+  "batch_id": "batch036",
+  "subject": "Arabic",
+  "programme": "Languages",
+  "level": "SHS 1-3",
+  "curriculum": "Ghana NaCCA / GES SHS-SHTS-STEM",
+  "master_command_compliant": true,
+  "updated_at": "2026-12-28T05:35:57.524454+00:00",
+  "sources": [
+    "https://nacca.gov.gh/wp-content/uploads/2025/04/Arabic-Curriculum.pdf"
+  ],
+  "topics": [
+    {
+      "id": 1,
+      "level": "SHS 1-3",
+      "title": "Arabic Alphabet, Vowels (Harakat) & Phonetics"
+    },
+    {
+      "id": 2,
+      "level": "SHS 1-3",
+      "title": "Nouns, Pronouns, Gender & Number (Singular, Dual, Plural)"
+    },
+    {
+      "id": 3,
+      "level": "SHS 1-3",
+      "title": "Verb Tenses & Sentence Construction (Nominal vs. Verbal Sentences)"
+    },
+    {
+      "id": 4,
+      "level": "SHS 1-3",
+      "title": "Reading Comprehension & Vocabulary Development"
+    },
+    {
+      "id": 5,
+      "level": "SHS 1-3",
+      "title": "Translation (Arabic-English / English-Arabic)"
+    },
+    {
+      "id": 6,
+      "level": "SHS 1-3",
+      "title": "Composition, Dialogue & Islamic/Arab Literary Appreciation"
+    }
+  ],
+  "practice_questions": [
+    {
+      "topic_id": 1,
+      "q": "T01-Q01 [Recall] Define the central concept of 'Arabic Alphabet, Vowels (Harakat) & Phonetics' in Arabic. (2 marks)",
+      "marking_guide": "Accurate curriculum-aligned definition (2 marks)."
+    },
+    {
+      "topic_id": 1,
+      "q": "T01-Q02 [MCQ] Which of the following best describes a key feature of 'Arabic Alphabet, Vowels (Harakat) & Phonetics'? A) Core principle B) Unrelated distractor C) Opposite concept D) Outdated rule. (1 mark)",
+      "marking_guide": "Correct Answer: A — identifies the core principle of the topic (1 mark)."
+    },
+    {
+      "topic_id": 1,
+      "q": "T01-Q03 [Short Answer] State three important characteristics or components of 'Arabic Alphabet, Vowels (Harakat) & Phonetics'. (3 marks)",
+      "marking_guide": "Any 3 valid characteristics/components stated clearly (3 x 1 = 3 marks)."
+    },
+    {
+      "topic_id": 1,
+      "q": "T01-Q04 [Comparison] Distinguish between two closely related concepts within 'Arabic Alphabet, Vowels (Harakat) & Phonetics'. (4 marks)",
+      "marking_guide": "Clear contrast on meaning, function, or application (2 marks each side = 4 marks)."
+    },
+    {
+      "topic_id": 1,
+      "q": "T01-Q05 [Process] Outline step by step the main procedure or mechanism involved in 'Arabic Alphabet, Vowels (Harakat) & Phonetics'. (4 marks)",
+      "marking_guide": "Logical ordered steps with accurate terminology (4 marks)."
+    },
+    {
+      "topic_id": 1,
+      "q": "T01-Q06 [Ghanaian Context] Give one concrete example of how 'Arabic Alphabet, Vowels (Harakat) & Phonetics' applies in a Ghanaian school, home, farm, business, or public institution. (4 marks)",
+      "marking_guide": "Relevant Ghanaian example (2 marks) + clear link to topic concept (2 marks)."
+    },
+    {
+      "topic_id": 1,
+      "q": "T01-Q07 [Misconception Check] Identify one common student misconception about 'Arabic Alphabet, Vowels (Harakat) & Phonetics' and state the correct explanation. (4 marks)",
+      "marking_guide": "Misconception clearly stated (2 marks) + accurate correction (2 marks)."
+    },
+    {
+      "topic_id": 1,
+      "q": "T01-Q08 [Application] Explain two ways a student or professional in Ghana can use knowledge of 'Arabic Alphabet, Vowels (Harakat) & Phonetics' to solve a real-life problem. (6 marks)",
+      "marking_guide": "Two valid practical applications explained with reasoning (2 x 3 = 6 marks)."
+    },
+    {
+      "topic_id": 1,
+      "q": "T01-Q09 [Analysis / Essay] Discuss the importance and three challenges associated with 'Arabic Alphabet, Vowels (Harakat) & Phonetics', suggesting one practical solution for each challenge. (10 marks)",
+      "marking_guide": "Importance (2 marks) + 3 challenges explained (3 marks) + 3 matching solutions (3 marks) + clarity/structure (2 marks)."
+    },
+    {
+      "topic_id": 1,
+      "q": "T01-Q10 [Practical / Research] Design a brief classroom or community mini-project to demonstrate 'Arabic Alphabet, Vowels (Harakat) & Phonetics', listing materials needed, steps, and expected outcome. (6 marks)",
+      "marking_guide": "Materials (2 marks) + executable steps (2 marks) + clear expected outcome (2 marks)."
+    },
+    {
+      "topic_id": 2,
+      "q": "T02-Q01 [Recall] Define the central concept of 'Nouns, Pronouns, Gender & Number (Singular, Dual, Plural)' in Arabic. (2 marks)",
+      "marking_guide": "Accurate curriculum-aligned definition (2 marks)."
+    },
+    {
+      "topic_id": 2,
+      "q": "T02-Q02 [MCQ] Which of the following best describes a key feature of 'Nouns, Pronouns, Gender & Number (Singular, Dual, Plural)'? A) Core principle B) Unrelated distractor C) Opposite concept D) Outdated rule. (1 mark)",
+      "marking_guide": "Correct Answer: A — identifies the core principle of the topic (1 mark)."
+    },
+    {
+      "topic_id": 2,
+      "q": "T02-Q03 [Short Answer] State three important characteristics or components of 'Nouns, Pronouns, Gender & Number (Singular, Dual, Plural)'. (3 marks)",
+      "marking_guide": "Any 3 valid characteristics/components stated clearly (3 x 1 = 3 marks)."
+    },
+    {
+      "topic_id": 2,
+      "q": "T02-Q04 [Comparison] Distinguish between two closely related concepts within 'Nouns, Pronouns, Gender & Number (Singular, Dual, Plural)'. (4 marks)",
+      "marking_guide": "Clear contrast on meaning, function, or application (2 marks each side = 4 marks)."
+    },
+    {
+      "topic_id": 2,
+      "q": "T02-Q05 [Process] Outline step by step the main procedure or mechanism involved in 'Nouns, Pronouns, Gender & Number (Singular, Dual, Plural)'. (4 marks)",
+      "marking_guide": "Logical ordered steps with accurate terminology (4 marks)."
+    },
+    {
+      "topic_id": 2,
+      "q": "T02-Q06 [Ghanaian Context] Give one concrete example of how 'Nouns, Pronouns, Gender & Number (Singular, Dual, Plural)' applies in a Ghanaian school, home, farm, business, or public institution. (4 marks)",
+      "marking_guide": "Relevant Ghanaian example (2 marks) + clear link to topic concept (2 marks)."
+    },
+    {
+      "topic_id": 2,
+      "q": "T02-Q07 [Misconception Check] Identify one common student misconception about 'Nouns, Pronouns, Gender & Number (Singular, Dual, Plural)' and state the correct explanation. (4 marks)",
+      "marking_guide": "Misconception clearly stated (2 marks) + accurate correction (2 marks)."
+    },
+    {
+      "topic_id": 2,
+      "q": "T02-Q08 [Application] Explain two ways a student or professional in Ghana can use knowledge of 'Nouns, Pronouns, Gender & Number (Singular, Dual, Plural)' to solve a real-life problem. (6 marks)",
+      "marking_guide": "Two valid practical applications explained with reasoning (2 x 3 = 6 marks)."
+    },
+    {
+      "topic_id": 2,
+      "q": "T02-Q09 [Analysis / Essay] Discuss the importance and three challenges associated with 'Nouns, Pronouns, Gender & Number (Singular, Dual, Plural)', suggesting one practical solution for each challenge. (10 marks)",
+      "marking_guide": "Importance (2 marks) + 3 challenges explained (3 marks) + 3 matching solutions (3 marks) + clarity/structure (2 marks)."
+    },
+    {
+      "topic_id": 2,
+      "q": "T02-Q10 [Practical / Research] Design a brief classroom or community mini-project to demonstrate 'Nouns, Pronouns, Gender & Number (Singular, Dual, Plural)', listing materials needed, steps, and expected outcome. (6 marks)",
+      "marking_guide": "Materials (2 marks) + executable steps (2 marks) + clear expected outcome (2 marks)."
+    },
+    {
+      "topic_id": 3,
+      "q": "T03-Q01 [Recall] Define the central concept of 'Verb Tenses & Sentence Construction (Nominal vs. Verbal Sentences)' in Arabic. (2 marks)",
+      "marking_guide": "Accurate curriculum-aligned definition (2 marks)."
+    },
+    {
+      "topic_id": 3,
+      "q": "T03-Q02 [MCQ] Which of the following best describes a key feature of 'Verb Tenses & Sentence Construction (Nominal vs. Verbal Sentences)'? A) Core principle B) Unrelated distractor C) Opposite concept D) Outdated rule. (1 mark)",
+      "marking_guide": "Correct Answer: A — identifies the core principle of the topic (1 mark)."
+    },
+    {
+      "topic_id": 3,
+      "q": "T03-Q03 [Short Answer] State three important characteristics or components of 'Verb Tenses & Sentence Construction (Nominal vs. Verbal Sentences)'. (3 marks)",
+      "marking_guide": "Any 3 valid characteristics/components stated clearly (3 x 1 = 3 marks)."
+    },
+    {
+      "topic_id": 3,
+      "q": "T03-Q04 [Comparison] Distinguish between two closely related concepts within 'Verb Tenses & Sentence Construction (Nominal vs. Verbal Sentences)'. (4 marks)",
+      "marking_guide": "Clear contrast on meaning, function, or application (2 marks each side = 4 marks)."
+    },
+    {
+      "topic_id": 3,
+      "q": "T03-Q05 [Process] Outline step by step the main procedure or mechanism involved in 'Verb Tenses & Sentence Construction (Nominal vs. Verbal Sentences)'. (4 marks)",
+      "marking_guide": "Logical ordered steps with accurate terminology (4 marks)."
+    },
+    {
+      "topic_id": 3,
+      "q": "T03-Q06 [Ghanaian Context] Give one concrete example of how 'Verb Tenses & Sentence Construction (Nominal vs. Verbal Sentences)' applies in a Ghanaian school, home, farm, business, or public institution. (4 marks)",
+      "marking_guide": "Relevant Ghanaian example (2 marks) + clear link to topic concept (2 marks)."
+    },
+    {
+      "topic_id": 3,
+      "q": "T03-Q07 [Misconception Check] Identify one common student misconception about 'Verb Tenses & Sentence Construction (Nominal vs. Verbal Sentences)' and state the correct explanation. (4 marks)",
+      "marking_guide": "Misconception clearly stated (2 marks) + accurate correction (2 marks)."
+    },
+    {
+      "topic_id": 3,
+      "q": "T03-Q08 [Application] Explain two ways a student or professional in Ghana can use knowledge of 'Verb Tenses & Sentence Construction (Nominal vs. Verbal Sentences)' to solve a real-life problem. (6 marks)",
+      "marking_guide": "Two valid practical applications explained with reasoning (2 x 3 = 6 marks)."
+    },
+    {
+      "topic_id": 3,
+      "q": "T03-Q09 [Analysis / Essay] Discuss the importance and three challenges associated with 'Verb Tenses & Sentence Construction (Nominal vs. Verbal Sentences)', suggesting one practical solution for each challenge. (10 marks)",
+      "marking_guide": "Importance (2 marks) + 3 challenges explained (3 marks) + 3 matching solutions (3 marks) + clarity/structure (2 marks)."
+    },
+    {
+      "topic_id": 3,
+      "q": "T03-Q10 [Practical / Research] Design a brief classroom or community mini-project to demonstrate 'Verb Tenses & Sentence Construction (Nominal vs. Verbal Sentences)', listing materials needed, steps, and expected outcome. (6 marks)",
+      "marking_guide": "Materials (2 marks) + executable steps (2 marks) + clear expected outcome (2 marks)."
+    },
+    {
+      "topic_id": 4,
+      "q": "T04-Q01 [Recall] Define the central concept of 'Reading Comprehension & Vocabulary Development' in Arabic. (2 marks)",
+      "marking_guide": "Accurate curriculum-aligned definition (2 marks)."
+    },
+    {
+      "topic_id": 4,
+      "q": "T04-Q02 [MCQ] Which of the following best describes a key feature of 'Reading Comprehension & Vocabulary Development'? A) Core principle B) Unrelated distractor C) Opposite concept D) Outdated rule. (1 mark)",
+      "marking_guide": "Correct Answer: A — identifies the core principle of the topic (1 mark)."
+    },
+    {
+      "topic_id": 4,
+      "q": "T04-Q03 [Short Answer] State three important characteristics or components of 'Reading Comprehension & Vocabulary Development'. (3 marks)",
+      "marking_guide": "Any 3 valid characteristics/components stated clearly (3 x 1 = 3 marks)."
+    },
+    {
+      "topic_id": 4,
+      "q": "T04-Q04 [Comparison] Distinguish between two closely related concepts within 'Reading Comprehension & Vocabulary Development'. (4 marks)",
+      "marking_guide": "Clear contrast on meaning, function, or application (2 marks each side = 4 marks)."
+    },
+    {
+      "topic_id": 4,
+      "q": "T04-Q05 [Process] Outline step by step the main procedure or mechanism involved in 'Reading Comprehension & Vocabulary Development'. (4 marks)",
+      "marking_guide": "Logical ordered steps with accurate terminology (4 marks)."
+    },
+    {
+      "topic_id": 4,
+      "q": "T04-Q06 [Ghanaian Context] Give one concrete example of how 'Reading Comprehension & Vocabulary Development' applies in a Ghanaian school, home, farm, business, or public institution. (4 marks)",
+      "marking_guide": "Relevant Ghanaian example (2 marks) + clear link to topic concept (2 marks)."
+    },
+    {
+      "topic_id": 4,
+      "q": "T04-Q07 [Misconception Check] Identify one common student misconception about 'Reading Comprehension & Vocabulary Development' and state the correct explanation. (4 marks)",
+      "marking_guide": "Misconception clearly stated (2 marks) + accurate correction (2 marks)."
+    },
+    {
+      "topic_id": 4,
+      "q": "T04-Q08 [Application] Explain two ways a student or professional in Ghana can use knowledge of 'Reading Comprehension & Vocabulary Development' to solve a real-life problem. (6 marks)",
+      "marking_guide": "Two valid practical applications explained with reasoning (2 x 3 = 6 marks)."
+    },
+    {
+      "topic_id": 4,
+      "q": "T04-Q09 [Analysis / Essay] Discuss the importance and three challenges associated with 'Reading Comprehension & Vocabulary Development', suggesting one practical solution for each challenge. (10 marks)",
+      "marking_guide": "Importance (2 marks) + 3 challenges explained (3 marks) + 3 matching solutions (3 marks) + clarity/structure (2 marks)."
+    },
+    {
+      "topic_id": 4,
+      "q": "T04-Q10 [Practical / Research] Design a brief classroom or community mini-project to demonstrate 'Reading Comprehension & Vocabulary Development', listing materials needed, steps, and expected outcome. (6 marks)",
+      "marking_guide": "Materials (2 marks) + executable steps (2 marks) + clear expected outcome (2 marks)."
+    },
+    {
+      "topic_id": 5,
+      "q": "T05-Q01 [Recall] Define the central concept of 'Translation (Arabic-English / English-Arabic)' in Arabic. (2 marks)",
+      "marking_guide": "Accurate curriculum-aligned definition (2 marks)."
+    },
+    {
+      "topic_id": 5,
+      "q": "T05-Q02 [MCQ] Which of the following best describes a key feature of 'Translation (Arabic-English / English-Arabic)'? A) Core principle B) Unrelated distractor C) Opposite concept D) Outdated rule. (1 mark)",
+      "marking_guide": "Correct Answer: A — identifies the core principle of the topic (1 mark)."
+    },
+    {
+      "topic_id": 5,
+      "q": "T05-Q03 [Short Answer] State three important characteristics or components of 'Translation (Arabic-English / English-Arabic)'. (3 marks)",
+      "marking_guide": "Any 3 valid characteristics/components stated clearly (3 x 1 = 3 marks)."
+    },
+    {
+      "topic_id": 5,
+      "q": "T05-Q04 [Comparison] Distinguish between two closely related concepts within 'Translation (Arabic-English / English-Arabic)'. (4 marks)",
+      "marking_guide": "Clear contrast on meaning, function, or application (2 marks each side = 4 marks)."
+    },
+    {
+      "topic_id": 5,
+      "q": "T05-Q05 [Process] Outline step by step the main procedure or mechanism involved in 'Translation (Arabic-English / English-Arabic)'. (4 marks)",
+      "marking_guide": "Logical ordered steps with accurate terminology (4 marks)."
+    },
+    {
+      "topic_id": 5,
+      "q": "T05-Q06 [Ghanaian Context] Give one concrete example of how 'Translation (Arabic-English / English-Arabic)' applies in a Ghanaian school, home, farm, business, or public institution. (4 marks)",
+      "marking_guide": "Relevant Ghanaian example (2 marks) + clear link to topic concept (2 marks)."
+    },
+    {
+      "topic_id": 5,
+      "q": "T05-Q07 [Misconception Check] Identify one common student misconception about 'Translation (Arabic-English / English-Arabic)' and state the correct explanation. (4 marks)",
+      "marking_guide": "Misconception clearly stated (2 marks) + accurate correction (2 marks)."
+    },
+    {
+      "topic_id": 5,
+      "q": "T05-Q08 [Application] Explain two ways a student or professional in Ghana can use knowledge of 'Translation (Arabic-English / English-Arabic)' to solve a real-life problem. (6 marks)",
+      "marking_guide": "Two valid practical applications explained with reasoning (2 x 3 = 6 marks)."
+    },
+    {
+      "topic_id": 5,
+      "q": "T05-Q09 [Analysis / Essay] Discuss the importance and three challenges associated with 'Translation (Arabic-English / English-Arabic)', suggesting one practical solution for each challenge. (10 marks)",
+      "marking_guide": "Importance (2 marks) + 3 challenges explained (3 marks) + 3 matching solutions (3 marks) + clarity/structure (2 marks)."
+    },
+    {
+      "topic_id": 5,
+      "q": "T05-Q10 [Practical / Research] Design a brief classroom or community mini-project to demonstrate 'Translation (Arabic-English / English-Arabic)', listing materials needed, steps, and expected outcome. (6 marks)",
+      "marking_guide": "Materials (2 marks) + executable steps (2 marks) + clear expected outcome (2 marks)."
+    },
+    {
+      "topic_id": 6,
+      "q": "T06-Q01 [Recall] Define the central concept of 'Composition, Dialogue & Islamic/Arab Literary Appreciation' in Arabic. (2 marks)",
+      "marking_guide": "Accurate curriculum-aligned definition (2 marks)."
+    },
+    {
+      "topic_id": 6,
+      "q": "T06-Q02 [MCQ] Which of the following best describes a key feature of 'Composition, Dialogue & Islamic/Arab Literary Appreciation'? A) Core principle B) Unrelated distractor C) Opposite concept D) Outdated rule. (1 mark)",
+      "marking_guide": "Correct Answer: A — identifies the core principle of the topic (1 mark)."
+    },
+    {
+      "topic_id": 6,
+      "q": "T06-Q03 [Short Answer] State three important characteristics or components of 'Composition, Dialogue & Islamic/Arab Literary Appreciation'. (3 marks)",
+      "marking_guide": "Any 3 valid characteristics/components stated clearly (3 x 1 = 3 marks)."
+    },
+    {
+      "topic_id": 6,
+      "q": "T06-Q04 [Comparison] Distinguish between two closely related concepts within 'Composition, Dialogue & Islamic/Arab Literary Appreciation'. (4 marks)",
+      "marking_guide": "Clear contrast on meaning, function, or application (2 marks each side = 4 marks)."
+    },
+    {
+      "topic_id": 6,
+      "q": "T06-Q05 [Process] Outline step by step the main procedure or mechanism involved in 'Composition, Dialogue & Islamic/Arab Literary Appreciation'. (4 marks)",
+      "marking_guide": "Logical ordered steps with accurate terminology (4 marks)."
+    },
+    {
+      "topic_id": 6,
+      "q": "T06-Q06 [Ghanaian Context] Give one concrete example of how 'Composition, Dialogue & Islamic/Arab Literary Appreciation' applies in a Ghanaian school, home, farm, business, or public institution. (4 marks)",
+      "marking_guide": "Relevant Ghanaian example (2 marks) + clear link to topic concept (2 marks)."
+    },
+    {
+      "topic_id": 6,
+      "q": "T06-Q07 [Misconception Check] Identify one common student misconception about 'Composition, Dialogue & Islamic/Arab Literary Appreciation' and state the correct explanation. (4 marks)",
+      "marking_guide": "Misconception clearly stated (2 marks) + accurate correction (2 marks)."
+    },
+    {
+      "topic_id": 6,
+      "q": "T06-Q08 [Application] Explain two ways a student or professional in Ghana can use knowledge of 'Composition, Dialogue & Islamic/Arab Literary Appreciation' to solve a real-life problem. (6 marks)",
+      "marking_guide": "Two valid practical applications explained with reasoning (2 x 3 = 6 marks)."
+    },
+    {
+      "topic_id": 6,
+      "q": "T06-Q09 [Analysis / Essay] Discuss the importance and three challenges associated with 'Composition, Dialogue & Islamic/Arab Literary Appreciation', suggesting one practical solution for each challenge. (10 marks)",
+      "marking_guide": "Importance (2 marks) + 3 challenges explained (3 marks) + 3 matching solutions (3 marks) + clarity/structure (2 marks)."
+    },
+    {
+      "topic_id": 6,
+      "q": "T06-Q10 [Practical / Research] Design a brief classroom or community mini-project to demonstrate 'Composition, Dialogue & Islamic/Arab Literary Appreciation', listing materials needed, steps, and expected outcome. (6 marks)",
+      "marking_guide": "Materials (2 marks) + executable steps (2 marks) + clear expected outcome (2 marks)."
+    }
+  ],
+  "exercises_per_topic": 10
+}

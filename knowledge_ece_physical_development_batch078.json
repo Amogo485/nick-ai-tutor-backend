@@ -1,0 +1,173 @@
+{
+  "batch_id": "batch078",
+  "subject": "Psychomotor & Physical Development (KG1-KG2)",
+  "level": "KG1-KG2",
+  "curriculum": "Ghana NaCCA Early Childhood Education (KG1-KG2) & Nursery 1-2",
+  "master_command_compliant": true,
+  "updated_at": "2026-12-28T05:44:38Z",
+  "sources": [
+    "https://mingycomputersgh.wordpress.com/gesnacca-new-curriculum-for-2019/",
+    "https://nacca.gov.gh/"
+  ],
+  "topics": [
+    {
+      "id": 1,
+      "level": "KG1-KG2",
+      "title": "Gross Motor Skills (Balancing, Hopping, Running, Catching)",
+      "visual_aid_references": [
+        {
+          "title": "Balance beam obstacle course",
+          "source_url": "https://kidsclubaba.com/how-to-build-an-aba-backyard-obstacle-course-that-develops-motor-planning-and-turn-taking-skills/",
+          "usage_tip": "Use chalk lines or a low beam for heel-to-toe balance practice."
+        },
+        {
+          "title": "Outdoor tube and ring obstacle set",
+          "source_url": "https://westshorefurniture.com/outdoor-play-equipment/",
+          "usage_tip": "Rotate 3-5 minute stations: balance, hop, crawl, and beanbag toss."
+        },
+        {
+          "title": "Active play hoop and tunnel guide",
+          "source_url": "https://mccaedu.org/blog/diy-backyard-obstacle-course-kids-active-play/",
+          "usage_tip": "Adapt with local water-bottle cones, hoops, and soft cloth balls."
+        }
+      ],
+      "expanded_teacher_script": {
+        "duration_minutes": 35,
+        "warm_up_hook": "Greet the class warmly in a semi-circle. Introduce \"Gross Motor Skills (Balancing, Hopping, Running, Catching)\" using a short call-and-response song, gesture, or real-life object from the classroom.",
+        "guided_discovery": "Display the visual aid for Psychomotor & Physical Development (KG1-KG2) (KG1-KG2) at eye level. Ask 2-3 simple observation questions (\"What do you see?\", \"What color/sound/shape is this?\") and let learners point, repeat, and act it out.",
+        "hands_on_practice": "Move learners into pairs or small groups of 4 to practice \"Gross Motor Skills (Balancing, Hopping, Running, Catching)\" using concrete materials (flashcards, bottle caps, blocks, crayons, or safe play equipment). Circulate to praise effort and assist anyone who needs help.",
+        "assessment_check": "Do a quick, playful check-for-understanding: ask each child to show, point to, count, or name one example from \"Gross Motor Skills (Balancing, Hopping, Running, Catching)\" without pressure.",
+        "closure_and_reflection": "Gather back on the mat, celebrate the class with a clap-and-cheer (\"We did it!\"), assign the short take-home activity, and sing the tidy-up song while putting materials away."
+      }
+    },
+    {
+      "id": 2,
+      "level": "KG1-KG2",
+      "title": "Fine Motor Skills (Cutting, Threading Beads, Gripping Pencils)",
+      "visual_aid_references": [
+        {
+          "title": "Balance beam obstacle course",
+          "source_url": "https://kidsclubaba.com/how-to-build-an-aba-backyard-obstacle-course-that-develops-motor-planning-and-turn-taking-skills/",
+          "usage_tip": "Use chalk lines or a low beam for heel-to-toe balance practice."
+        },
+        {
+          "title": "Outdoor tube and ring obstacle set",
+          "source_url": "https://westshorefurniture.com/outdoor-play-equipment/",
+          "usage_tip": "Rotate 3-5 minute stations: balance, hop, crawl, and beanbag toss."
+        },
+        {
+          "title": "Active play hoop and tunnel guide",
+          "source_url": "https://mccaedu.org/blog/diy-backyard-obstacle-course-kids-active-play/",
+          "usage_tip": "Adapt with local water-bottle cones, hoops, and soft cloth balls."
+        }
+      ],
+      "expanded_teacher_script": {
+        "duration_minutes": 35,
+        "warm_up_hook": "Greet the class warmly in a semi-circle. Introduce \"Fine Motor Skills (Cutting, Threading Beads, Gripping Pencils)\" using a short call-and-response song, gesture, or real-life object from the classroom.",
+        "guided_discovery": "Display the visual aid for Psychomotor & Physical Development (KG1-KG2) (KG1-KG2) at eye level. Ask 2-3 simple observation questions (\"What do you see?\", \"What color/sound/shape is this?\") and let learners point, repeat, and act it out.",
+        "hands_on_practice": "Move learners into pairs or small groups of 4 to practice \"Fine Motor Skills (Cutting, Threading Beads, Gripping Pencils)\" using concrete materials (flashcards, bottle caps, blocks, crayons, or safe play equipment). Circulate to praise effort and assist anyone who needs help.",
+        "assessment_check": "Do a quick, playful check-for-understanding: ask each child to show, point to, count, or name one example from \"Fine Motor Skills (Cutting, Threading Beads, Gripping Pencils)\" without pressure.",
+        "closure_and_reflection": "Gather back on the mat, celebrate the class with a clap-and-cheer (\"We did it!\"), assign the short take-home activity, and sing the tidy-up song while putting materials away."
+      }
+    },
+    {
+      "id": 3,
+      "level": "KG1-KG2",
+      "title": "Health, Nutrition & Safety at School and Home",
+      "visual_aid_references": [
+        {
+          "title": "Balance beam obstacle course",
+          "source_url": "https://kidsclubaba.com/how-to-build-an-aba-backyard-obstacle-course-that-develops-motor-planning-and-turn-taking-skills/",
+          "usage_tip": "Use chalk lines or a low beam for heel-to-toe balance practice."
+        },
+        {
+          "title": "Outdoor tube and ring obstacle set",
+          "source_url": "https://westshorefurniture.com/outdoor-play-equipment/",
+          "usage_tip": "Rotate 3-5 minute stations: balance, hop, crawl, and beanbag toss."
+        },
+        {
+          "title": "Active play hoop and tunnel guide",
+          "source_url": "https://mccaedu.org/blog/diy-backyard-obstacle-course-kids-active-play/",
+          "usage_tip": "Adapt with local water-bottle cones, hoops, and soft cloth balls."
+        }
+      ],
+      "expanded_teacher_script": {
+        "duration_minutes": 35,
+        "warm_up_hook": "Greet the class warmly in a semi-circle. Introduce \"Health, Nutrition & Safety at School and Home\" using a short call-and-response song, gesture, or real-life object from the classroom.",
+        "guided_discovery": "Display the visual aid for Psychomotor & Physical Development (KG1-KG2) (KG1-KG2) at eye level. Ask 2-3 simple observation questions (\"What do you see?\", \"What color/sound/shape is this?\") and let learners point, repeat, and act it out.",
+        "hands_on_practice": "Move learners into pairs or small groups of 4 to practice \"Health, Nutrition & Safety at School and Home\" using concrete materials (flashcards, bottle caps, blocks, crayons, or safe play equipment). Circulate to praise effort and assist anyone who needs help.",
+        "assessment_check": "Do a quick, playful check-for-understanding: ask each child to show, point to, count, or name one example from \"Health, Nutrition & Safety at School and Home\" without pressure.",
+        "closure_and_reflection": "Gather back on the mat, celebrate the class with a clap-and-cheer (\"We did it!\"), assign the short take-home activity, and sing the tidy-up song while putting materials away."
+      }
+    },
+    {
+      "id": 4,
+      "level": "KG1-KG2",
+      "title": "Team Games, Sharing & Fair Play",
+      "visual_aid_references": [
+        {
+          "title": "Balance beam obstacle course",
+          "source_url": "https://kidsclubaba.com/how-to-build-an-aba-backyard-obstacle-course-that-develops-motor-planning-and-turn-taking-skills/",
+          "usage_tip": "Use chalk lines or a low beam for heel-to-toe balance practice."
+        },
+        {
+          "title": "Outdoor tube and ring obstacle set",
+          "source_url": "https://westshorefurniture.com/outdoor-play-equipment/",
+          "usage_tip": "Rotate 3-5 minute stations: balance, hop, crawl, and beanbag toss."
+        },
+        {
+          "title": "Active play hoop and tunnel guide",
+          "source_url": "https://mccaedu.org/blog/diy-backyard-obstacle-course-kids-active-play/",
+          "usage_tip": "Adapt with local water-bottle cones, hoops, and soft cloth balls."
+        }
+      ],
+      "expanded_teacher_script": {
+        "duration_minutes": 35,
+        "warm_up_hook": "Greet the class warmly in a semi-circle. Introduce \"Team Games, Sharing & Fair Play\" using a short call-and-response song, gesture, or real-life object from the classroom.",
+        "guided_discovery": "Display the visual aid for Psychomotor & Physical Development (KG1-KG2) (KG1-KG2) at eye level. Ask 2-3 simple observation questions (\"What do you see?\", \"What color/sound/shape is this?\") and let learners point, repeat, and act it out.",
+        "hands_on_practice": "Move learners into pairs or small groups of 4 to practice \"Team Games, Sharing & Fair Play\" using concrete materials (flashcards, bottle caps, blocks, crayons, or safe play equipment). Circulate to praise effort and assist anyone who needs help.",
+        "assessment_check": "Do a quick, playful check-for-understanding: ask each child to show, point to, count, or name one example from \"Team Games, Sharing & Fair Play\" without pressure.",
+        "closure_and_reflection": "Gather back on the mat, celebrate the class with a clap-and-cheer (\"We did it!\"), assign the short take-home activity, and sing the tidy-up song while putting materials away."
+      }
+    }
+  ],
+  "practice_questions": [
+    {
+      "topic_id": 1,
+      "q": "Topic 01 (Gross Motor Skills (Balancing, Hopping, Running, Catching)): Demonstrate or name two examples using classroom objects.",
+      "marking_guide": "Teacher observes participation, accurate naming/sorting, sharing, and fine/gross motor effort."
+    },
+    {
+      "topic_id": 2,
+      "q": "Topic 02 (Fine Motor Skills (Cutting, Threading Beads, Gripping Pencils)): Demonstrate or name two examples using classroom objects.",
+      "marking_guide": "Teacher observes participation, accurate naming/sorting, sharing, and fine/gross motor effort."
+    },
+    {
+      "topic_id": 3,
+      "q": "Topic 03 (Health, Nutrition & Safety at School and Home): Demonstrate or name two examples using classroom objects.",
+      "marking_guide": "Teacher observes participation, accurate naming/sorting, sharing, and fine/gross motor effort."
+    },
+    {
+      "topic_id": 4,
+      "q": "Topic 04 (Team Games, Sharing & Fair Play): Demonstrate or name two examples using classroom objects.",
+      "marking_guide": "Teacher observes participation, accurate naming/sorting, sharing, and fine/gross motor effort."
+    }
+  ],
+  "visual_aid_references": [
+    {
+      "title": "Balance beam obstacle course",
+      "source_url": "https://kidsclubaba.com/how-to-build-an-aba-backyard-obstacle-course-that-develops-motor-planning-and-turn-taking-skills/",
+      "usage_tip": "Use chalk lines or a low beam for heel-to-toe balance practice."
+    },
+    {
+      "title": "Outdoor tube and ring obstacle set",
+      "source_url": "https://westshorefurniture.com/outdoor-play-equipment/",
+      "usage_tip": "Rotate 3-5 minute stations: balance, hop, crawl, and beanbag toss."
+    },
+    {
+      "title": "Active play hoop and tunnel guide",
+      "source_url": "https://mccaedu.org/blog/diy-backyard-obstacle-course-kids-active-play/",
+      "usage_tip": "Adapt with local water-bottle cones, hoops, and soft cloth balls."
+    }
+  ]
+}

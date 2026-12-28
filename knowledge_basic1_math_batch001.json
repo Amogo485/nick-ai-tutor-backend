@@ -1,0 +1,76 @@
+{
+  "batch_id": "001",
+  "country": "Ghana",
+  "curriculum": "NaCCA-Oriented",
+  "class_or_grade": "Basic 1",
+  "subject": "Mathematics",
+  "content_label": "verified_educational_resource",
+  "topics_count": 13,
+  "topics": [
+    {
+      "topic_number": 1,
+      "title": "Counting and Number Recognition",
+      "status": "saved"
+    },
+    {
+      "topic_number": 2,
+      "title": "Place Value",
+      "status": "saved"
+    },
+    {
+      "topic_number": 3,
+      "title": "Addition",
+      "status": "saved"
+    },
+    {
+      "topic_number": 4,
+      "title": "Subtraction",
+      "status": "saved"
+    },
+    {
+      "topic_number": 5,
+      "title": "Comparing Numbers",
+      "status": "saved"
+    },
+    {
+      "topic_number": 6,
+      "title": "Odd and Even Numbers",
+      "status": "saved"
+    },
+    {
+      "topic_number": 7,
+      "title": "Number Patterns",
+      "status": "saved"
+    },
+    {
+      "topic_number": 8,
+      "title": "Two-Dimensional Shapes",
+      "status": "saved"
+    },
+    {
+      "topic_number": 9,
+      "title": "Three-Dimensional Shapes",
+      "status": "saved"
+    },
+    {
+      "topic_number": 10,
+      "title": "Measurement",
+      "status": "saved"
+    },
+    {
+      "topic_number": 11,
+      "title": "Time and Calendar",
+      "status": "saved"
+    },
+    {
+      "topic_number": 12,
+      "title": "Money",
+      "status": "saved"
+    },
+    {
+      "topic_number": 13,
+      "title": "Data Handling",
+      "status": "saved"
+    }
+  ]
+}

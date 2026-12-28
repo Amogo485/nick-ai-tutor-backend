@@ -1,0 +1,60 @@
+{
+  "batch_id": "batch070",
+  "subject": "Physical Education (PE)",
+  "level": "Primary (B1-B6)",
+  "curriculum": "Ghana NaCCA Standards-Based Curriculum (SBC)",
+  "master_command_compliant": true,
+  "updated_at": "2026-12-28T05:40:09.860354+00:00",
+  "sources": [
+    "https://nacca.gov.gh/wp-content/uploads/2019/04/ENGLISH-LOWER-PRIMARY-B1-B3.pdf",
+    "https://nacca.gov.gh/wp-content/uploads/2019/04/MATHS-LOWER-PRIMARY-B1-B3.pdf",
+    "https://nacca.gov.gh/wp-content/uploads/2019/04/SCIENCE-UPPER-PRIMARY-B4-B6.pdf",
+    "https://nacca.gov.gh/wp-content/uploads/2019/04/HISTORY-B1-B6.pdf",
+    "https://nacca.gov.gh/wp-content/uploads/2019/04/RELIGIOUS-AND-MORAL-EDUCATION-B1-B6.pdf",
+    "https://mingycomputersgh.wordpress.com/gesnacca-new-curriculum-for-2019/"
+  ],
+  "topics": [
+    {
+      "id": 1,
+      "level": "Primary (B1-B6)",
+      "title": "Locomotor & Non-Locomotor Movements (Running, Jumping, Balancing)"
+    },
+    {
+      "id": 2,
+      "level": "Primary (B1-B6)",
+      "title": "Manipulative Skills (Throwing, Catching, Kicking & Traditional Games)"
+    },
+    {
+      "id": 3,
+      "level": "Primary (B1-B6)",
+      "title": "Physical Fitness, Warm-Up, Cool-Down & Posture"
+    },
+    {
+      "id": 4,
+      "level": "Primary (B1-B6)",
+      "title": "Safety, Teamwork, Fair Play & Healthy Living"
+    }
+  ],
+  "practice_questions": [
+    {
+      "topic_id": 1,
+      "q": "Topic 01 (Locomotor & Non-Locomotor Movements (Running, Jumping, Balancing)): Explain the idea simply and give two examples from your home or school.",
+      "marking_guide": "Clear simple explanation (2 marks) + 2 relevant home/school examples (4 marks). Total: 6 marks."
+    },
+    {
+      "topic_id": 2,
+      "q": "Topic 02 (Manipulative Skills (Throwing, Catching, Kicking & Traditional Games)): Explain the idea simply and give two examples from your home or school.",
+      "marking_guide": "Clear simple explanation (2 marks) + 2 relevant home/school examples (4 marks). Total: 6 marks."
+    },
+    {
+      "topic_id": 3,
+      "q": "Topic 03 (Physical Fitness, Warm-Up, Cool-Down & Posture): Explain the idea simply and give two examples from your home or school.",
+      "marking_guide": "Clear simple explanation (2 marks) + 2 relevant home/school examples (4 marks). Total: 6 marks."
+    },
+    {
+      "topic_id": 4,
+      "q": "Topic 04 (Safety, Teamwork, Fair Play & Healthy Living): Explain the idea simply and give two examples from your home or school.",
+      "marking_guide": "Clear simple explanation (2 marks) + 2 relevant home/school examples (4 marks). Total: 6 marks."
+    }
+  ]
+}

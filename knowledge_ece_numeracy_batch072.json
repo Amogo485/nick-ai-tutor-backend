@@ -1,0 +1,173 @@
+{
+  "batch_id": "batch072",
+  "subject": "Early Numeracy (Nursery 1-2)",
+  "level": "Nursery 1-2",
+  "curriculum": "Ghana NaCCA Early Childhood Education (KG1-KG2) & Nursery 1-2",
+  "master_command_compliant": true,
+  "updated_at": "2026-12-28T05:44:38Z",
+  "sources": [
+    "https://mingycomputersgh.wordpress.com/gesnacca-new-curriculum-for-2019/",
+    "https://nacca.gov.gh/"
+  ],
+  "topics": [
+    {
+      "id": 1,
+      "level": "Nursery 1-2",
+      "title": "Counting Orally (1-10) Using Songs & Real Objects",
+      "visual_aid_references": [
+        {
+          "title": "Cubical counting blocks",
+          "source_url": "https://constructiveplaythings.com/products/cubical-counting-blocks?srsltid=AY6E962uTQiYlAcqMjqEEa5ugRm9ao8eLxlP884oiWJYF4gYWfBsfzJK",
+          "usage_tip": "Use concrete cubes for one-to-one correspondence counting from 1 to 10 and color sorting."
+        },
+        {
+          "title": "Counting and measuring with blocks",
+          "source_url": "https://theimaginationtree.com/counting-and-measuring-with-lego-preschool-math-game/",
+          "usage_tip": "Stack numbered blocks into small towers to compare tall vs. short and more vs. less."
+        },
+        {
+          "title": "Basic geometric shapes chart",
+          "source_url": "https://www.myteachingstation.com/math/shapes/basic-geometric-shapes-printable-chart-color",
+          "usage_tip": "Point to circle, square, and triangle and link each to classroom items."
+        }
+      ],
+      "expanded_teacher_script": {
+        "duration_minutes": 25,
+        "warm_up_hook": "Greet the class warmly in a semi-circle. Introduce \"Counting Orally (1-10) Using Songs & Real Objects\" using a short call-and-response song, gesture, or real-life object from the classroom.",
+        "guided_discovery": "Display the visual aid for Early Numeracy (Nursery 1-2) (Nursery 1-2) at eye level. Ask 2-3 simple observation questions (\"What do you see?\", \"What color/sound/shape is this?\") and let learners point, repeat, and act it out.",
+        "hands_on_practice": "Move learners into pairs or small groups of 4 to practice \"Counting Orally (1-10) Using Songs & Real Objects\" using concrete materials (flashcards, bottle caps, blocks, crayons, or safe play equipment). Circulate to praise effort and assist anyone who needs help.",
+        "assessment_check": "Do a quick, playful check-for-understanding: ask each child to show, point to, count, or name one example from \"Counting Orally (1-10) Using Songs & Real Objects\" without pressure.",
+        "closure_and_reflection": "Gather back on the mat, celebrate the class with a clap-and-cheer (\"We did it!\"), assign the short take-home activity, and sing the tidy-up song while putting materials away."
+      }
+    },
+    {
+      "id": 2,
+      "level": "Nursery 1-2",
+      "title": "Sorting by Colour, Size & Shape",
+      "visual_aid_references": [
+        {
+          "title": "Cubical counting blocks",
+          "source_url": "https://constructiveplaythings.com/products/cubical-counting-blocks?srsltid=AY6E962uTQiYlAcqMjqEEa5ugRm9ao8eLxlP884oiWJYF4gYWfBsfzJK",
+          "usage_tip": "Use concrete cubes for one-to-one correspondence counting from 1 to 10 and color sorting."
+        },
+        {
+          "title": "Counting and measuring with blocks",
+          "source_url": "https://theimaginationtree.com/counting-and-measuring-with-lego-preschool-math-game/",
+          "usage_tip": "Stack numbered blocks into small towers to compare tall vs. short and more vs. less."
+        },
+        {
+          "title": "Basic geometric shapes chart",
+          "source_url": "https://www.myteachingstation.com/math/shapes/basic-geometric-shapes-printable-chart-color",
+          "usage_tip": "Point to circle, square, and triangle and link each to classroom items."
+        }
+      ],
+      "expanded_teacher_script": {
+        "duration_minutes": 25,
+        "warm_up_hook": "Greet the class warmly in a semi-circle. Introduce \"Sorting by Colour, Size & Shape\" using a short call-and-response song, gesture, or real-life object from the classroom.",
+        "guided_discovery": "Display the visual aid for Early Numeracy (Nursery 1-2) (Nursery 1-2) at eye level. Ask 2-3 simple observation questions (\"What do you see?\", \"What color/sound/shape is this?\") and let learners point, repeat, and act it out.",
+        "hands_on_practice": "Move learners into pairs or small groups of 4 to practice \"Sorting by Colour, Size & Shape\" using concrete materials (flashcards, bottle caps, blocks, crayons, or safe play equipment). Circulate to praise effort and assist anyone who needs help.",
+        "assessment_check": "Do a quick, playful check-for-understanding: ask each child to show, point to, count, or name one example from \"Sorting by Colour, Size & Shape\" without pressure.",
+        "closure_and_reflection": "Gather back on the mat, celebrate the class with a clap-and-cheer (\"We did it!\"), assign the short take-home activity, and sing the tidy-up song while putting materials away."
+      }
+    },
+    {
+      "id": 3,
+      "level": "Nursery 1-2",
+      "title": "Matching One-to-One & Simple Patterns",
+      "visual_aid_references": [
+        {
+          "title": "Cubical counting blocks",
+          "source_url": "https://constructiveplaythings.com/products/cubical-counting-blocks?srsltid=AY6E962uTQiYlAcqMjqEEa5ugRm9ao8eLxlP884oiWJYF4gYWfBsfzJK",
+          "usage_tip": "Use concrete cubes for one-to-one correspondence counting from 1 to 10 and color sorting."
+        },
+        {
+          "title": "Counting and measuring with blocks",
+          "source_url": "https://theimaginationtree.com/counting-and-measuring-with-lego-preschool-math-game/",
+          "usage_tip": "Stack numbered blocks into small towers to compare tall vs. short and more vs. less."
+        },
+        {
+          "title": "Basic geometric shapes chart",
+          "source_url": "https://www.myteachingstation.com/math/shapes/basic-geometric-shapes-printable-chart-color",
+          "usage_tip": "Point to circle, square, and triangle and link each to classroom items."
+        }
+      ],
+      "expanded_teacher_script": {
+        "duration_minutes": 25,
+        "warm_up_hook": "Greet the class warmly in a semi-circle. Introduce \"Matching One-to-One & Simple Patterns\" using a short call-and-response song, gesture, or real-life object from the classroom.",
+        "guided_discovery": "Display the visual aid for Early Numeracy (Nursery 1-2) (Nursery 1-2) at eye level. Ask 2-3 simple observation questions (\"What do you see?\", \"What color/sound/shape is this?\") and let learners point, repeat, and act it out.",
+        "hands_on_practice": "Move learners into pairs or small groups of 4 to practice \"Matching One-to-One & Simple Patterns\" using concrete materials (flashcards, bottle caps, blocks, crayons, or safe play equipment). Circulate to praise effort and assist anyone who needs help.",
+        "assessment_check": "Do a quick, playful check-for-understanding: ask each child to show, point to, count, or name one example from \"Matching One-to-One & Simple Patterns\" without pressure.",
+        "closure_and_reflection": "Gather back on the mat, celebrate the class with a clap-and-cheer (\"We did it!\"), assign the short take-home activity, and sing the tidy-up song while putting materials away."
+      }
+    },
+    {
+      "id": 4,
+      "level": "Nursery 1-2",
+      "title": "Comparing Big/Small, Tall/Short & Heavy/Light",
+      "visual_aid_references": [
+        {
+          "title": "Cubical counting blocks",
+          "source_url": "https://constructiveplaythings.com/products/cubical-counting-blocks?srsltid=AY6E962uTQiYlAcqMjqEEa5ugRm9ao8eLxlP884oiWJYF4gYWfBsfzJK",
+          "usage_tip": "Use concrete cubes for one-to-one correspondence counting from 1 to 10 and color sorting."
+        },
+        {
+          "title": "Counting and measuring with blocks",
+          "source_url": "https://theimaginationtree.com/counting-and-measuring-with-lego-preschool-math-game/",
+          "usage_tip": "Stack numbered blocks into small towers to compare tall vs. short and more vs. less."
+        },
+        {
+          "title": "Basic geometric shapes chart",
+          "source_url": "https://www.myteachingstation.com/math/shapes/basic-geometric-shapes-printable-chart-color",
+          "usage_tip": "Point to circle, square, and triangle and link each to classroom items."
+        }
+      ],
+      "expanded_teacher_script": {
+        "duration_minutes": 25,
+        "warm_up_hook": "Greet the class warmly in a semi-circle. Introduce \"Comparing Big/Small, Tall/Short & Heavy/Light\" using a short call-and-response song, gesture, or real-life object from the classroom.",
+        "guided_discovery": "Display the visual aid for Early Numeracy (Nursery 1-2) (Nursery 1-2) at eye level. Ask 2-3 simple observation questions (\"What do you see?\", \"What color/sound/shape is this?\") and let learners point, repeat, and act it out.",
+        "hands_on_practice": "Move learners into pairs or small groups of 4 to practice \"Comparing Big/Small, Tall/Short & Heavy/Light\" using concrete materials (flashcards, bottle caps, blocks, crayons, or safe play equipment). Circulate to praise effort and assist anyone who needs help.",
+        "assessment_check": "Do a quick, playful check-for-understanding: ask each child to show, point to, count, or name one example from \"Comparing Big/Small, Tall/Short & Heavy/Light\" without pressure.",
+        "closure_and_reflection": "Gather back on the mat, celebrate the class with a clap-and-cheer (\"We did it!\"), assign the short take-home activity, and sing the tidy-up song while putting materials away."
+      }
+    }
+  ],
+  "practice_questions": [
+    {
+      "topic_id": 1,
+      "q": "Topic 01 (Counting Orally (1-10) Using Songs & Real Objects): Demonstrate or name two examples using classroom objects.",
+      "marking_guide": "Teacher observes participation, accurate naming/sorting, sharing, and fine/gross motor effort."
+    },
+    {
+      "topic_id": 2,
+      "q": "Topic 02 (Sorting by Colour, Size & Shape): Demonstrate or name two examples using classroom objects.",
+      "marking_guide": "Teacher observes participation, accurate naming/sorting, sharing, and fine/gross motor effort."
+    },
+    {
+      "topic_id": 3,
+      "q": "Topic 03 (Matching One-to-One & Simple Patterns): Demonstrate or name two examples using classroom objects.",
+      "marking_guide": "Teacher observes participation, accurate naming/sorting, sharing, and fine/gross motor effort."
+    },
+    {
+      "topic_id": 4,
+      "q": "Topic 04 (Comparing Big/Small, Tall/Short & Heavy/Light): Demonstrate or name two examples using classroom objects.",
+      "marking_guide": "Teacher observes participation, accurate naming/sorting, sharing, and fine/gross motor effort."
+    }
+  ],
+  "visual_aid_references": [
+    {
+      "title": "Cubical counting blocks",
+      "source_url": "https://constructiveplaythings.com/products/cubical-counting-blocks?srsltid=AY6E962uTQiYlAcqMjqEEa5ugRm9ao8eLxlP884oiWJYF4gYWfBsfzJK",
+      "usage_tip": "Use concrete cubes for one-to-one correspondence counting from 1 to 10 and color sorting."
+    },
+    {
+      "title": "Counting and measuring with blocks",
+      "source_url": "https://theimaginationtree.com/counting-and-measuring-with-lego-preschool-math-game/",
+      "usage_tip": "Stack numbered blocks into small towers to compare tall vs. short and more vs. less."
+    },
+    {
+      "title": "Basic geometric shapes chart",
+      "source_url": "https://www.myteachingstation.com/math/shapes/basic-geometric-shapes-printable-chart-color",
+      "usage_tip": "Point to circle, square, and triangle and link each to classroom items."
+    }
+  ]
+}

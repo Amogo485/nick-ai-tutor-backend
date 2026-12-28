@@ -1,0 +1,70 @@
+{
+  "batch_id": "batch018",
+  "title": "SHS 1–3 Government — Complete Online-Verified Notes",
+  "subject": "Government",
+  "level": "SHS 1-3",
+  "country": "Ghana",
+  "curriculum_reference": "NaCCA / GES SHS Government Curriculum & WAEC WASSCE Government Syllabus",
+  "online_verified": true,
+  "sources": [
+    "https://curriculumresources.edu.gh/wp-content/uploads/2024/09/Government.pdf",
+    "https://mingycomputersgh.wordpress.com/wp-content/uploads/2015/03/government-syllabus-15-10-10.pdf",
+    "https://constitutionnet.org/sites/default/files/Ghana%20Constitution.pdf"
+  ],
+  "prepared_for": "SMART TEACHER AND STUDENT ASSISTANCE (Nick AI Tutor Knowledge Base)",
+  "visual_references": [
+    {
+      "title": "Parliament House of Ghana (Accra)",
+      "ref": "image_agent_tag_4744601719932998355"
+    },
+    {
+      "title": "Separation of Powers & Checks and Balances",
+      "ref": "image_agent_tag_4744601719932998485"
+    },
+    {
+      "title": "ECOWAS Headquarters (Abuja, Nigeria)",
+      "ref": "image_agent_tag_4744601719932998550"
+    },
+    {
+      "title": "African Union Headquarters (Addis Ababa)",
+      "ref": "image_agent_tag_4744601719933001454"
+    }
+  ],
+  "topic_checklist": [
+    "1. Meaning, Scope & Basic Concepts of Government (State, Sovereignty, Power, Authority, Legitimacy, Rule of Law)",
+    "2. Political Ideologies (Democracy, Capitalism, Socialism, Communism, Liberalism, Feminism)",
+    "3. Organs of Government, Separation of Powers & Checks and Balances",
+    "4. Systems & Structures of Government (Presidential, Parliamentary, Ghana's Hybrid, Unitary, Federal, Unicameral, Bicameral)",
+    "5. Constitutions & Constitutionalism (Written vs. Unwritten, Rigid vs. Flexible)",
+    "6. Political Processes: Political Parties, Pressure Groups, Public Opinion, Media & Electoral Systems",
+    "7. Evolution of the Ghanaian State: Traditional Systems (Akan, Ewe, Ga-Dangme), Colonial Rule & Nationalism",
+    "8. Pre- and Post-Independence Constitutional Development (1916–1979) & Military Interventions",
+    "9. The 1992 Constitution of Ghana (Fourth Republic), Fundamental Human Rights & Local Government",
+    "10. Public Administration, Ghana's Foreign Policy & International Organisations (UN, AU, ECOWAS, Commonwealth)"
+  ],
+  "core_content": {
+    "concepts_and_principles": "State (population, territory, government, sovereignty). Power (ability to influence behaviour), Authority (rightful/legal power), Legitimacy (popular acceptance of authority). Rule of Law (equality before the law, supremacy of law, fundamental human rights). Separation of Powers (Executive, Legislature, Judiciary) with Checks and Balances to prevent tyranny.",
+    "ghana_1992_constitution": "Approved by referendum on 28 April 1992; entered into force on 7 January 1993. Supreme law of Ghana (Article 1). Features a hybrid Executive-Parliamentary system (President directly elected, majority of Cabinet Ministers must come from Parliament). Unicameral Parliament, independent Judiciary (Supreme Court at apex), Chapter 5 Fundamental Human Rights (Articles 12–33), Council of State, CHRAJ, NCCE, Electoral Commission, and Media Commission.",
+    "indigenous_systems": "Akan (centralized chieftaincy, Asantehene/Omanhene, council of elders, Asafo companies), Ewe (decentralized/acephalous elements with lineage heads & chiefs), Ga-Dangme (theocratic roots with Wulomo priest and Mantse secular chief).",
+    "international_organisations": "ECOWAS (West African regional integration, headquarters Abuja, Nigeria), African Union / AU (continental unity, peace & development, headquarters Addis Ababa, Ethiopia), United Nations (global peace & security, New York), Commonwealth."
+  },
+  "exam_questions_and_marking_guide": [
+    {
+      "type": "MCQ",
+      "question": "On what date did Ghana's 1992 Constitution officially come into force?",
+      "options": [
+        "A. 28th April, 1992",
+        "B. 6th March, 1992",
+        "C. 7th January, 1993",
+        "D. 1st July, 1993"
+      ],
+      "answer": "C",
+      "explanation": "It was approved by referendum on 28 April 1992 and entered into force on 7 January 1993."
+    },
+    {
+      "type": "Essay",
+      "question": "Identify four features of Ghana's 1992 Constitution that promote the Rule of Law. (12 marks)",
+      "marking_guide": "3 marks each for any 4 well-explained points: (1) Supremacy of the Constitution (Art. 1), (2) Independent Judiciary with power of judicial review, (3) Entrenched Fundamental Human Rights (Chapter 5), (4) Separation of powers and checks & balances, (5) Creation of watchdog bodies (CHRAJ, Auditor-General, NCCE)."
+    }
+  ]
+}

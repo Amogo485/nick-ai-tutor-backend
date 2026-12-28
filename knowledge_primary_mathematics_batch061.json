@@ -1,0 +1,70 @@
+{
+  "batch_id": "batch061",
+  "subject": "Mathematics",
+  "level": "Primary (B1-B6)",
+  "curriculum": "Ghana NaCCA Standards-Based Curriculum (SBC)",
+  "master_command_compliant": true,
+  "updated_at": "2026-12-28T05:40:09.860354+00:00",
+  "sources": [
+    "https://nacca.gov.gh/wp-content/uploads/2019/04/ENGLISH-LOWER-PRIMARY-B1-B3.pdf",
+    "https://nacca.gov.gh/wp-content/uploads/2019/04/MATHS-LOWER-PRIMARY-B1-B3.pdf",
+    "https://nacca.gov.gh/wp-content/uploads/2019/04/SCIENCE-UPPER-PRIMARY-B4-B6.pdf",
+    "https://nacca.gov.gh/wp-content/uploads/2019/04/HISTORY-B1-B6.pdf",
+    "https://nacca.gov.gh/wp-content/uploads/2019/04/RELIGIOUS-AND-MORAL-EDUCATION-B1-B6.pdf",
+    "https://mingycomputersgh.wordpress.com/gesnacca-new-curriculum-for-2019/"
+  ],
+  "topics": [
+    {
+      "id": 1,
+      "level": "Primary (B1-B6)",
+      "title": "Number (Counting, Place Value, Addition, Subtraction, Multiplication & Division)"
+    },
+    {
+      "id": 2,
+      "level": "Primary (B1-B6)",
+      "title": "Fractions, Decimals & Money (Ghana Cedis & Pesewas)"
+    },
+    {
+      "id": 3,
+      "level": "Primary (B1-B6)",
+      "title": "Algebra (Number Patterns, Missing Numbers & Simple Equations)"
+    },
+    {
+      "id": 4,
+      "level": "Primary (B1-B6)",
+      "title": "Geometry & Measurement (2D/3D Shapes, Length, Mass, Capacity & Time)"
+    },
+    {
+      "id": 5,
+      "level": "Primary (B1-B6)",
+      "title": "Data Collection, Pictographs, Bar Graphs & Simple Chance"
+    }
+  ],
+  "practice_questions": [
+    {
+      "topic_id": 1,
+      "q": "Topic 01 (Number (Counting, Place Value, Addition, Subtraction, Multiplication & Division)): Explain the idea simply and give two examples from your home or school.",
+      "marking_guide": "Clear simple explanation (2 marks) + 2 relevant home/school examples (4 marks). Total: 6 marks."
+    },
+    {
+      "topic_id": 2,
+      "q": "Topic 02 (Fractions, Decimals & Money (Ghana Cedis & Pesewas)): Explain the idea simply and give two examples from your home or school.",
+      "marking_guide": "Clear simple explanation (2 marks) + 2 relevant home/school examples (4 marks). Total: 6 marks."
+    },
+    {
+      "topic_id": 3,
+      "q": "Topic 03 (Algebra (Number Patterns, Missing Numbers & Simple Equations)): Explain the idea simply and give two examples from your home or school.",
+      "marking_guide": "Clear simple explanation (2 marks) + 2 relevant home/school examples (4 marks). Total: 6 marks."
+    },
+    {
+      "topic_id": 4,
+      "q": "Topic 04 (Geometry & Measurement (2D/3D Shapes, Length, Mass, Capacity & Time)): Explain the idea simply and give two examples from your home or school.",
+      "marking_guide": "Clear simple explanation (2 marks) + 2 relevant home/school examples (4 marks). Total: 6 marks."
+    },
+    {
+      "topic_id": 5,
+      "q": "Topic 05 (Data Collection, Pictographs, Bar Graphs & Simple Chance): Explain the idea simply and give two examples from your home or school.",
+      "marking_guide": "Clear simple explanation (2 marks) + 2 relevant home/school examples (4 marks). Total: 6 marks."
+    }
+  ]
+}

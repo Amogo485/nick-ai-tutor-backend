@@ -1,0 +1,347 @@
+{
+  "batch_id": "batch037",
+  "subject": "Music & Performing Arts",
+  "programme": "Arts & Humanities",
+  "level": "SHS 1-3",
+  "curriculum": "Ghana NaCCA / GES SHS-SHTS-STEM",
+  "master_command_compliant": true,
+  "updated_at": "2026-12-28T05:35:57.524454+00:00",
+  "sources": [
+    "https://nacca.gov.gh/wp-content/uploads/2025/02/Subject-Combinations.pdf"
+  ],
+  "topics": [
+    {
+      "id": 1,
+      "level": "SHS 1-3",
+      "title": "Rudiments & Theory of Music (Staff, Clefs, Time & Key Signatures)"
+    },
+    {
+      "id": 2,
+      "level": "SHS 1-3",
+      "title": "Scales, Intervals, Triads & Basic Harmony"
+    },
+    {
+      "id": 3,
+      "level": "SHS 1-3",
+      "title": "Traditional Ghanaian Music, Drumming, Dance & Instruments"
+    },
+    {
+      "id": 4,
+      "level": "SHS 1-3",
+      "title": "History of African & Western Art Music"
+    },
+    {
+      "id": 5,
+      "level": "SHS 1-3",
+      "title": "Drama, Theatre Arts, Acting & Stage Production"
+    },
+    {
+      "id": 6,
+      "level": "SHS 1-3",
+      "title": "Aural Training, Composition & Performance Appreciation"
+    }
+  ],
+  "practice_questions": [
+    {
+      "topic_id": 1,
+      "q": "T01-Q01 [Recall] Define the central concept of 'Rudiments & Theory of Music (Staff, Clefs, Time & Key Signatures)' in Music & Performing Arts. (2 marks)",
+      "marking_guide": "Accurate curriculum-aligned definition (2 marks)."
+    },
+    {
+      "topic_id": 1,
+      "q": "T01-Q02 [MCQ] Which of the following best describes a key feature of 'Rudiments & Theory of Music (Staff, Clefs, Time & Key Signatures)'? A) Core principle B) Unrelated distractor C) Opposite concept D) Outdated rule. (1 mark)",
+      "marking_guide": "Correct Answer: A — identifies the core principle of the topic (1 mark)."
+    },
+    {
+      "topic_id": 1,
+      "q": "T01-Q03 [Short Answer] State three important characteristics or components of 'Rudiments & Theory of Music (Staff, Clefs, Time & Key Signatures)'. (3 marks)",
+      "marking_guide": "Any 3 valid characteristics/components stated clearly (3 x 1 = 3 marks)."
+    },
+    {
+      "topic_id": 1,
+      "q": "T01-Q04 [Comparison] Distinguish between two closely related concepts within 'Rudiments & Theory of Music (Staff, Clefs, Time & Key Signatures)'. (4 marks)",
+      "marking_guide": "Clear contrast on meaning, function, or application (2 marks each side = 4 marks)."
+    },
+    {
+      "topic_id": 1,
+      "q": "T01-Q05 [Process] Outline step by step the main procedure or mechanism involved in 'Rudiments & Theory of Music (Staff, Clefs, Time & Key Signatures)'. (4 marks)",
+      "marking_guide": "Logical ordered steps with accurate terminology (4 marks)."
+    },
+    {
+      "topic_id": 1,
+      "q": "T01-Q06 [Ghanaian Context] Give one concrete example of how 'Rudiments & Theory of Music (Staff, Clefs, Time & Key Signatures)' applies in a Ghanaian school, home, farm, business, or public institution. (4 marks)",
+      "marking_guide": "Relevant Ghanaian example (2 marks) + clear link to topic concept (2 marks)."
+    },
+    {
+      "topic_id": 1,
+      "q": "T01-Q07 [Misconception Check] Identify one common student misconception about 'Rudiments & Theory of Music (Staff, Clefs, Time & Key Signatures)' and state the correct explanation. (4 marks)",
+      "marking_guide": "Misconception clearly stated (2 marks) + accurate correction (2 marks)."
+    },
+    {
+      "topic_id": 1,
+      "q": "T01-Q08 [Application] Explain two ways a student or professional in Ghana can use knowledge of 'Rudiments & Theory of Music (Staff, Clefs, Time & Key Signatures)' to solve a real-life problem. (6 marks)",
+      "marking_guide": "Two valid practical applications explained with reasoning (2 x 3 = 6 marks)."
+    },
+    {
+      "topic_id": 1,
+      "q": "T01-Q09 [Analysis / Essay] Discuss the importance and three challenges associated with 'Rudiments & Theory of Music (Staff, Clefs, Time & Key Signatures)', suggesting one practical solution for each challenge. (10 marks)",
+      "marking_guide": "Importance (2 marks) + 3 challenges explained (3 marks) + 3 matching solutions (3 marks) + clarity/structure (2 marks)."
+    },
+    {
+      "topic_id": 1,
+      "q": "T01-Q10 [Practical / Research] Design a brief classroom or community mini-project to demonstrate 'Rudiments & Theory of Music (Staff, Clefs, Time & Key Signatures)', listing materials needed, steps, and expected outcome. (6 marks)",
+      "marking_guide": "Materials (2 marks) + executable steps (2 marks) + clear expected outcome (2 marks)."
+    },
+    {
+      "topic_id": 2,
+      "q": "T02-Q01 [Recall] Define the central concept of 'Scales, Intervals, Triads & Basic Harmony' in Music & Performing Arts. (2 marks)",
+      "marking_guide": "Accurate curriculum-aligned definition (2 marks)."
+    },
+    {
+      "topic_id": 2,
+      "q": "T02-Q02 [MCQ] Which of the following best describes a key feature of 'Scales, Intervals, Triads & Basic Harmony'? A) Core principle B) Unrelated distractor C) Opposite concept D) Outdated rule. (1 mark)",
+      "marking_guide": "Correct Answer: A — identifies the core principle of the topic (1 mark)."
+    },
+    {
+      "topic_id": 2,
+      "q": "T02-Q03 [Short Answer] State three important characteristics or components of 'Scales, Intervals, Triads & Basic Harmony'. (3 marks)",
+      "marking_guide": "Any 3 valid characteristics/components stated clearly (3 x 1 = 3 marks)."
+    },
+    {
+      "topic_id": 2,
+      "q": "T02-Q04 [Comparison] Distinguish between two closely related concepts within 'Scales, Intervals, Triads & Basic Harmony'. (4 marks)",
+      "marking_guide": "Clear contrast on meaning, function, or application (2 marks each side = 4 marks)."
+    },
+    {
+      "topic_id": 2,
+      "q": "T02-Q05 [Process] Outline step by step the main procedure or mechanism involved in 'Scales, Intervals, Triads & Basic Harmony'. (4 marks)",
+      "marking_guide": "Logical ordered steps with accurate terminology (4 marks)."
+    },
+    {
+      "topic_id": 2,
+      "q": "T02-Q06 [Ghanaian Context] Give one concrete example of how 'Scales, Intervals, Triads & Basic Harmony' applies in a Ghanaian school, home, farm, business, or public institution. (4 marks)",
+      "marking_guide": "Relevant Ghanaian example (2 marks) + clear link to topic concept (2 marks)."
+    },
+    {
+      "topic_id": 2,
+      "q": "T02-Q07 [Misconception Check] Identify one common student misconception about 'Scales, Intervals, Triads & Basic Harmony' and state the correct explanation. (4 marks)",
+      "marking_guide": "Misconception clearly stated (2 marks) + accurate correction (2 marks)."
+    },
+    {
+      "topic_id": 2,
+      "q": "T02-Q08 [Application] Explain two ways a student or professional in Ghana can use knowledge of 'Scales, Intervals, Triads & Basic Harmony' to solve a real-life problem. (6 marks)",
+      "marking_guide": "Two valid practical applications explained with reasoning (2 x 3 = 6 marks)."
+    },
+    {
+      "topic_id": 2,
+      "q": "T02-Q09 [Analysis / Essay] Discuss the importance and three challenges associated with 'Scales, Intervals, Triads & Basic Harmony', suggesting one practical solution for each challenge. (10 marks)",
+      "marking_guide": "Importance (2 marks) + 3 challenges explained (3 marks) + 3 matching solutions (3 marks) + clarity/structure (2 marks)."
+    },
+    {
+      "topic_id": 2,
+      "q": "T02-Q10 [Practical / Research] Design a brief classroom or community mini-project to demonstrate 'Scales, Intervals, Triads & Basic Harmony', listing materials needed, steps, and expected outcome. (6 marks)",
+      "marking_guide": "Materials (2 marks) + executable steps (2 marks) + clear expected outcome (2 marks)."
+    },
+    {
+      "topic_id": 3,
+      "q": "T03-Q01 [Recall] Define the central concept of 'Traditional Ghanaian Music, Drumming, Dance & Instruments' in Music & Performing Arts. (2 marks)",
+      "marking_guide": "Accurate curriculum-aligned definition (2 marks)."
+    },
+    {
+      "topic_id": 3,
+      "q": "T03-Q02 [MCQ] Which of the following best describes a key feature of 'Traditional Ghanaian Music, Drumming, Dance & Instruments'? A) Core principle B) Unrelated distractor C) Opposite concept D) Outdated rule. (1 mark)",
+      "marking_guide": "Correct Answer: A — identifies the core principle of the topic (1 mark)."
+    },
+    {
+      "topic_id": 3,
+      "q": "T03-Q03 [Short Answer] State three important characteristics or components of 'Traditional Ghanaian Music, Drumming, Dance & Instruments'. (3 marks)",
+      "marking_guide": "Any 3 valid characteristics/components stated clearly (3 x 1 = 3 marks)."
+    },
+    {
+      "topic_id": 3,
+      "q": "T03-Q04 [Comparison] Distinguish between two closely related concepts within 'Traditional Ghanaian Music, Drumming, Dance & Instruments'. (4 marks)",
+      "marking_guide": "Clear contrast on meaning, function, or application (2 marks each side = 4 marks)."
+    },
+    {
+      "topic_id": 3,
+      "q": "T03-Q05 [Process] Outline step by step the main procedure or mechanism involved in 'Traditional Ghanaian Music, Drumming, Dance & Instruments'. (4 marks)",
+      "marking_guide": "Logical ordered steps with accurate terminology (4 marks)."
+    },
+    {
+      "topic_id": 3,
+      "q": "T03-Q06 [Ghanaian Context] Give one concrete example of how 'Traditional Ghanaian Music, Drumming, Dance & Instruments' applies in a Ghanaian school, home, farm, business, or public institution. (4 marks)",
+      "marking_guide": "Relevant Ghanaian example (2 marks) + clear link to topic concept (2 marks)."
+    },
+    {
+      "topic_id": 3,
+      "q": "T03-Q07 [Misconception Check] Identify one common student misconception about 'Traditional Ghanaian Music, Drumming, Dance & Instruments' and state the correct explanation. (4 marks)",
+      "marking_guide": "Misconception clearly stated (2 marks) + accurate correction (2 marks)."
+    },
+    {
+      "topic_id": 3,
+      "q": "T03-Q08 [Application] Explain two ways a student or professional in Ghana can use knowledge of 'Traditional Ghanaian Music, Drumming, Dance & Instruments' to solve a real-life problem. (6 marks)",
+      "marking_guide": "Two valid practical applications explained with reasoning (2 x 3 = 6 marks)."
+    },
+    {
+      "topic_id": 3,
+      "q": "T03-Q09 [Analysis / Essay] Discuss the importance and three challenges associated with 'Traditional Ghanaian Music, Drumming, Dance & Instruments', suggesting one practical solution for each challenge. (10 marks)",
+      "marking_guide": "Importance (2 marks) + 3 challenges explained (3 marks) + 3 matching solutions (3 marks) + clarity/structure (2 marks)."
+    },
+    {
+      "topic_id": 3,
+      "q": "T03-Q10 [Practical / Research] Design a brief classroom or community mini-project to demonstrate 'Traditional Ghanaian Music, Drumming, Dance & Instruments', listing materials needed, steps, and expected outcome. (6 marks)",
+      "marking_guide": "Materials (2 marks) + executable steps (2 marks) + clear expected outcome (2 marks)."
+    },
+    {
+      "topic_id": 4,
+      "q": "T04-Q01 [Recall] Define the central concept of 'History of African & Western Art Music' in Music & Performing Arts. (2 marks)",
+      "marking_guide": "Accurate curriculum-aligned definition (2 marks)."
+    },
+    {
+      "topic_id": 4,
+      "q": "T04-Q02 [MCQ] Which of the following best describes a key feature of 'History of African & Western Art Music'? A) Core principle B) Unrelated distractor C) Opposite concept D) Outdated rule. (1 mark)",
+      "marking_guide": "Correct Answer: A — identifies the core principle of the topic (1 mark)."
+    },
+    {
+      "topic_id": 4,
+      "q": "T04-Q03 [Short Answer] State three important characteristics or components of 'History of African & Western Art Music'. (3 marks)",
+      "marking_guide": "Any 3 valid characteristics/components stated clearly (3 x 1 = 3 marks)."
+    },
+    {
+      "topic_id": 4,
+      "q": "T04-Q04 [Comparison] Distinguish between two closely related concepts within 'History of African & Western Art Music'. (4 marks)",
+      "marking_guide": "Clear contrast on meaning, function, or application (2 marks each side = 4 marks)."
+    },
+    {
+      "topic_id": 4,
+      "q": "T04-Q05 [Process] Outline step by step the main procedure or mechanism involved in 'History of African & Western Art Music'. (4 marks)",
+      "marking_guide": "Logical ordered steps with accurate terminology (4 marks)."
+    },
+    {
+      "topic_id": 4,
+      "q": "T04-Q06 [Ghanaian Context] Give one concrete example of how 'History of African & Western Art Music' applies in a Ghanaian school, home, farm, business, or public institution. (4 marks)",
+      "marking_guide": "Relevant Ghanaian example (2 marks) + clear link to topic concept (2 marks)."
+    },
+    {
+      "topic_id": 4,
+      "q": "T04-Q07 [Misconception Check] Identify one common student misconception about 'History of African & Western Art Music' and state the correct explanation. (4 marks)",
+      "marking_guide": "Misconception clearly stated (2 marks) + accurate correction (2 marks)."
+    },
+    {
+      "topic_id": 4,
+      "q": "T04-Q08 [Application] Explain two ways a student or professional in Ghana can use knowledge of 'History of African & Western Art Music' to solve a real-life problem. (6 marks)",
+      "marking_guide": "Two valid practical applications explained with reasoning (2 x 3 = 6 marks)."
+    },
+    {
+      "topic_id": 4,
+      "q": "T04-Q09 [Analysis / Essay] Discuss the importance and three challenges associated with 'History of African & Western Art Music', suggesting one practical solution for each challenge. (10 marks)",
+      "marking_guide": "Importance (2 marks) + 3 challenges explained (3 marks) + 3 matching solutions (3 marks) + clarity/structure (2 marks)."
+    },
+    {
+      "topic_id": 4,
+      "q": "T04-Q10 [Practical / Research] Design a brief classroom or community mini-project to demonstrate 'History of African & Western Art Music', listing materials needed, steps, and expected outcome. (6 marks)",
+      "marking_guide": "Materials (2 marks) + executable steps (2 marks) + clear expected outcome (2 marks)."
+    },
+    {
+      "topic_id": 5,
+      "q": "T05-Q01 [Recall] Define the central concept of 'Drama, Theatre Arts, Acting & Stage Production' in Music & Performing Arts. (2 marks)",
+      "marking_guide": "Accurate curriculum-aligned definition (2 marks)."
+    },
+    {
+      "topic_id": 5,
+      "q": "T05-Q02 [MCQ] Which of the following best describes a key feature of 'Drama, Theatre Arts, Acting & Stage Production'? A) Core principle B) Unrelated distractor C) Opposite concept D) Outdated rule. (1 mark)",
+      "marking_guide": "Correct Answer: A — identifies the core principle of the topic (1 mark)."
+    },
+    {
+      "topic_id": 5,
+      "q": "T05-Q03 [Short Answer] State three important characteristics or components of 'Drama, Theatre Arts, Acting & Stage Production'. (3 marks)",
+      "marking_guide": "Any 3 valid characteristics/components stated clearly (3 x 1 = 3 marks)."
+    },
+    {
+      "topic_id": 5,
+      "q": "T05-Q04 [Comparison] Distinguish between two closely related concepts within 'Drama, Theatre Arts, Acting & Stage Production'. (4 marks)",
+      "marking_guide": "Clear contrast on meaning, function, or application (2 marks each side = 4 marks)."
+    },
+    {
+      "topic_id": 5,
+      "q": "T05-Q05 [Process] Outline step by step the main procedure or mechanism involved in 'Drama, Theatre Arts, Acting & Stage Production'. (4 marks)",
+      "marking_guide": "Logical ordered steps with accurate terminology (4 marks)."
+    },
+    {
+      "topic_id": 5,
+      "q": "T05-Q06 [Ghanaian Context] Give one concrete example of how 'Drama, Theatre Arts, Acting & Stage Production' applies in a Ghanaian school, home, farm, business, or public institution. (4 marks)",
+      "marking_guide": "Relevant Ghanaian example (2 marks) + clear link to topic concept (2 marks)."
+    },
+    {
+      "topic_id": 5,
+      "q": "T05-Q07 [Misconception Check] Identify one common student misconception about 'Drama, Theatre Arts, Acting & Stage Production' and state the correct explanation. (4 marks)",
+      "marking_guide": "Misconception clearly stated (2 marks) + accurate correction (2 marks)."
+    },
+    {
+      "topic_id": 5,
+      "q": "T05-Q08 [Application] Explain two ways a student or professional in Ghana can use knowledge of 'Drama, Theatre Arts, Acting & Stage Production' to solve a real-life problem. (6 marks)",
+      "marking_guide": "Two valid practical applications explained with reasoning (2 x 3 = 6 marks)."
+    },
+    {
+      "topic_id": 5,
+      "q": "T05-Q09 [Analysis / Essay] Discuss the importance and three challenges associated with 'Drama, Theatre Arts, Acting & Stage Production', suggesting one practical solution for each challenge. (10 marks)",
+      "marking_guide": "Importance (2 marks) + 3 challenges explained (3 marks) + 3 matching solutions (3 marks) + clarity/structure (2 marks)."
+    },
+    {
+      "topic_id": 5,
+      "q": "T05-Q10 [Practical / Research] Design a brief classroom or community mini-project to demonstrate 'Drama, Theatre Arts, Acting & Stage Production', listing materials needed, steps, and expected outcome. (6 marks)",
+      "marking_guide": "Materials (2 marks) + executable steps (2 marks) + clear expected outcome (2 marks)."
+    },
+    {
+      "topic_id": 6,
+      "q": "T06-Q01 [Recall] Define the central concept of 'Aural Training, Composition & Performance Appreciation' in Music & Performing Arts. (2 marks)",
+      "marking_guide": "Accurate curriculum-aligned definition (2 marks)."
+    },
+    {
+      "topic_id": 6,
+      "q": "T06-Q02 [MCQ] Which of the following best describes a key feature of 'Aural Training, Composition & Performance Appreciation'? A) Core principle B) Unrelated distractor C) Opposite concept D) Outdated rule. (1 mark)",
+      "marking_guide": "Correct Answer: A — identifies the core principle of the topic (1 mark)."
+    },
+    {
+      "topic_id": 6,
+      "q": "T06-Q03 [Short Answer] State three important characteristics or components of 'Aural Training, Composition & Performance Appreciation'. (3 marks)",
+      "marking_guide": "Any 3 valid characteristics/components stated clearly (3 x 1 = 3 marks)."
+    },
+    {
+      "topic_id": 6,
+      "q": "T06-Q04 [Comparison] Distinguish between two closely related concepts within 'Aural Training, Composition & Performance Appreciation'. (4 marks)",
+      "marking_guide": "Clear contrast on meaning, function, or application (2 marks each side = 4 marks)."
+    },
+    {
+      "topic_id": 6,
+      "q": "T06-Q05 [Process] Outline step by step the main procedure or mechanism involved in 'Aural Training, Composition & Performance Appreciation'. (4 marks)",
+      "marking_guide": "Logical ordered steps with accurate terminology (4 marks)."
+    },
+    {
+      "topic_id": 6,
+      "q": "T06-Q06 [Ghanaian Context] Give one concrete example of how 'Aural Training, Composition & Performance Appreciation' applies in a Ghanaian school, home, farm, business, or public institution. (4 marks)",
+      "marking_guide": "Relevant Ghanaian example (2 marks) + clear link to topic concept (2 marks)."
+    },
+    {
+      "topic_id": 6,
+      "q": "T06-Q07 [Misconception Check] Identify one common student misconception about 'Aural Training, Composition & Performance Appreciation' and state the correct explanation. (4 marks)",
+      "marking_guide": "Misconception clearly stated (2 marks) + accurate correction (2 marks)."
+    },
+    {
+      "topic_id": 6,
+      "q": "T06-Q08 [Application] Explain two ways a student or professional in Ghana can use knowledge of 'Aural Training, Composition & Performance Appreciation' to solve a real-life problem. (6 marks)",
+      "marking_guide": "Two valid practical applications explained with reasoning (2 x 3 = 6 marks)."
+    },
+    {
+      "topic_id": 6,
+      "q": "T06-Q09 [Analysis / Essay] Discuss the importance and three challenges associated with 'Aural Training, Composition & Performance Appreciation', suggesting one practical solution for each challenge. (10 marks)",
+      "marking_guide": "Importance (2 marks) + 3 challenges explained (3 marks) + 3 matching solutions (3 marks) + clarity/structure (2 marks)."
+    },
+    {
+      "topic_id": 6,
+      "q": "T06-Q10 [Practical / Research] Design a brief classroom or community mini-project to demonstrate 'Aural Training, Composition & Performance Appreciation', listing materials needed, steps, and expected outcome. (6 marks)",
+      "marking_guide": "Materials (2 marks) + executable steps (2 marks) + clear expected outcome (2 marks)."
+    }
+  ],
+  "exercises_per_topic": 10
+}

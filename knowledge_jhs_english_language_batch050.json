@@ -1,0 +1,89 @@
+{
+  "batch_id": "batch050",
+  "subject": "English Language",
+  "level": "JHS 1-3 (Basic 7-9)",
+  "curriculum": "Ghana NaCCA CCP / WAEC BECE",
+  "master_command_compliant": true,
+  "updated_at": "2026-12-28T05:39:02.917307+00:00",
+  "sources": [
+    "https://nacca.gov.gh/wp-content/uploads/2022/10/Career-Technology.pdf",
+    "https://nacca.gov.gh/wp-content/uploads/2022/10/Creative-Arts-and-Designs.pdf",
+    "https://labouredu.com/blog/common-core-programme-ccp-jhs-subjects-assessment-guide",
+    "https://glearn.now/guides/bece-core-subjects",
+    "https://ghstudents.com/waec-bece-syllabus/"
+  ],
+  "topics": [
+    {
+      "id": 1,
+      "level": "JHS 1-3 (B7-B9)",
+      "title": "Oral Language (Listening, Speaking, Pronunciation & Debate)"
+    },
+    {
+      "id": 2,
+      "level": "JHS 1-3 (B7-B9)",
+      "title": "Reading Comprehension, Inference & Summary Writing"
+    },
+    {
+      "id": 3,
+      "level": "JHS 1-3 (B7-B9)",
+      "title": "Grammar Usage (Tenses, Conditionals, Question Tags, Active & Passive Voice)"
+    },
+    {
+      "id": 4,
+      "level": "JHS 1-3 (B7-B9)",
+      "title": "Vocabulary, Idioms & Figures of Speech"
+    },
+    {
+      "id": 5,
+      "level": "JHS 1-3 (B7-B9)",
+      "title": "Composition (Narrative, Descriptive, Argumentative & Expository Essays)"
+    },
+    {
+      "id": 6,
+      "level": "JHS 1-3 (B7-B9)",
+      "title": "Letter Writing (Informal, Semi-Formal & Formal Letters)"
+    },
+    {
+      "id": 7,
+      "level": "JHS 1-3 (B7-B9)",
+      "title": "Literature Appreciation (Plot, Character, Theme & Poetic Devices)"
+    }
+  ],
+  "practice_questions": [
+    {
+      "topic_id": 1,
+      "q": "Topic 01 (Oral Language (Listening, Speaking, Pronunciation & Debate)): Define the concept, list three key features, and give two Ghanaian examples.",
+      "marking_guide": "Accurate definition (2 marks) + 3 valid features (3 marks) + 2 relevant Ghanaian examples (4 marks). Total: 9 marks."
+    },
+    {
+      "topic_id": 2,
+      "q": "Topic 02 (Reading Comprehension, Inference & Summary Writing): Define the concept, list three key features, and give two Ghanaian examples.",
+      "marking_guide": "Accurate definition (2 marks) + 3 valid features (3 marks) + 2 relevant Ghanaian examples (4 marks). Total: 9 marks."
+    },
+    {
+      "topic_id": 3,
+      "q": "Topic 03 (Grammar Usage (Tenses, Conditionals, Question Tags, Active & Passive Voice)): Define the concept, list three key features, and give two Ghanaian examples.",
+      "marking_guide": "Accurate definition (2 marks) + 3 valid features (3 marks) + 2 relevant Ghanaian examples (4 marks). Total: 9 marks."
+    },
+    {
+      "topic_id": 4,
+      "q": "Topic 04 (Vocabulary, Idioms & Figures of Speech): Define the concept, list three key features, and give two Ghanaian examples.",
+      "marking_guide": "Accurate definition (2 marks) + 3 valid features (3 marks) + 2 relevant Ghanaian examples (4 marks). Total: 9 marks."
+    },
+    {
+      "topic_id": 5,
+      "q": "Topic 05 (Composition (Narrative, Descriptive, Argumentative & Expository Essays)): Define the concept, list three key features, and give two Ghanaian examples.",
+      "marking_guide": "Accurate definition (2 marks) + 3 valid features (3 marks) + 2 relevant Ghanaian examples (4 marks). Total: 9 marks."
+    },
+    {
+      "topic_id": 6,
+      "q": "Topic 06 (Letter Writing (Informal, Semi-Formal & Formal Letters)): Define the concept, list three key features, and give two Ghanaian examples.",
+      "marking_guide": "Accurate definition (2 marks) + 3 valid features (3 marks) + 2 relevant Ghanaian examples (4 marks). Total: 9 marks."
+    },
+    {
+      "topic_id": 7,
+      "q": "Topic 07 (Literature Appreciation (Plot, Character, Theme & Poetic Devices)): Define the concept, list three key features, and give two Ghanaian examples.",
+      "marking_guide": "Accurate definition (2 marks) + 3 valid features (3 marks) + 2 relevant Ghanaian examples (4 marks). Total: 9 marks."
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "batch_id": "batch055",
+  "subject": "Creative Arts and Design (CAD)",
+  "level": "JHS 1-3 (Basic 7-9)",
+  "curriculum": "Ghana NaCCA CCP / WAEC BECE",
+  "master_command_compliant": true,
+  "updated_at": "2026-12-28T05:39:02.917307+00:00",
+  "sources": [
+    "https://nacca.gov.gh/wp-content/uploads/2022/10/Career-Technology.pdf",
+    "https://nacca.gov.gh/wp-content/uploads/2022/10/Creative-Arts-and-Designs.pdf",
+    "https://labouredu.com/blog/common-core-programme-ccp-jhs-subjects-assessment-guide",
+    "https://glearn.now/guides/bece-core-subjects",
+    "https://ghstudents.com/waec-bece-syllabus/"
+  ],
+  "topics": [
+    {
+      "id": 1,
+      "level": "JHS 1-3 (B7-B9)",
+      "title": "Elements & Principles of Design"
+    },
+    {
+      "id": 2,
+      "level": "JHS 1-3 (B7-B9)",
+      "title": "Creativity, Innovation & the Design Process"
+    },
+    {
+      "id": 3,
+      "level": "JHS 1-3 (B7-B9)",
+      "title": "Drawing, Painting & Printmaking Techniques"
+    },
+    {
+      "id": 4,
+      "level": "JHS 1-3 (B7-B9)",
+      "title": "Craftsmanship (Weaving, Pottery, Basketry & Modelling)"
+    },
+    {
+      "id": 5,
+      "level": "JHS 1-3 (B7-B9)",
+      "title": "Performing Arts (Music, Rhythm, Ghanaian Dance & Drama)"
+    },
+    {
+      "id": 6,
+      "level": "JHS 1-3 (B7-B9)",
+      "title": "Art Appreciation, Criticism & Exhibitions"
+    }
+  ],
+  "practice_questions": [
+    {
+      "topic_id": 1,
+      "q": "Topic 01 (Elements & Principles of Design): Define the concept, list three key features, and give two Ghanaian examples.",
+      "marking_guide": "Accurate definition (2 marks) + 3 valid features (3 marks) + 2 relevant Ghanaian examples (4 marks). Total: 9 marks."
+    },
+    {
+      "topic_id": 2,
+      "q": "Topic 02 (Creativity, Innovation & the Design Process): Define the concept, list three key features, and give two Ghanaian examples.",
+      "marking_guide": "Accurate definition (2 marks) + 3 valid features (3 marks) + 2 relevant Ghanaian examples (4 marks). Total: 9 marks."
+    },
+    {
+      "topic_id": 3,
+      "q": "Topic 03 (Drawing, Painting & Printmaking Techniques): Define the concept, list three key features, and give two Ghanaian examples.",
+      "marking_guide": "Accurate definition (2 marks) + 3 valid features (3 marks) + 2 relevant Ghanaian examples (4 marks). Total: 9 marks."
+    },
+    {
+      "topic_id": 4,
+      "q": "Topic 04 (Craftsmanship (Weaving, Pottery, Basketry & Modelling)): Define the concept, list three key features, and give two Ghanaian examples.",
+      "marking_guide": "Accurate definition (2 marks) + 3 valid features (3 marks) + 2 relevant Ghanaian examples (4 marks). Total: 9 marks."
+    },
+    {
+      "topic_id": 5,
+      "q": "Topic 05 (Performing Arts (Music, Rhythm, Ghanaian Dance & Drama)): Define the concept, list three key features, and give two Ghanaian examples.",
+      "marking_guide": "Accurate definition (2 marks) + 3 valid features (3 marks) + 2 relevant Ghanaian examples (4 marks). Total: 9 marks."
+    },
+    {
+      "topic_id": 6,
+      "q": "Topic 06 (Art Appreciation, Criticism & Exhibitions): Define the concept, list three key features, and give two Ghanaian examples.",
+      "marking_guide": "Accurate definition (2 marks) + 3 valid features (3 marks) + 2 relevant Ghanaian examples (4 marks). Total: 9 marks."
+    }
+  ]
+}

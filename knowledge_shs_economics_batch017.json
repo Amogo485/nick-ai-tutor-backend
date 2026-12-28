@@ -1,0 +1,78 @@
+{
+  "batch_id": "batch017",
+  "title": "SHS 1–3 Economics — Complete Online-Verified Notes",
+  "subject": "Economics",
+  "level": "SHS 1-3",
+  "country": "Ghana",
+  "curriculum_reference": "NaCCA / GES SHS Economics Curriculum & WAEC WASSCE Economics Syllabus",
+  "online_verified": true,
+  "sources": [
+    "https://curriculumresources.edu.gh/wp-content/uploads/2024/11/Economics-Curriculum-Curriculum.pdf",
+    "https://mingycomputersgh.wordpress.com/wp-content/uploads/2015/03/econs-preamble-edited-2-v-final.pdf",
+    "https://www.bog.gov.gh/wp-content/uploads/2026/08/Monetary-Policy-Report-July-2026.pdf"
+  ],
+  "prepared_for": "SMART TEACHER AND STUDENT ASSISTANCE (Nick AI Tutor Knowledge Base)",
+  "visual_references": [
+    {
+      "title": "Production Possibility Frontier (PPF)",
+      "ref": "image_agent_tag_2715387276549349124"
+    },
+    {
+      "title": "Supply & Demand Equilibrium",
+      "ref": "image_agent_tag_2715387276549347895"
+    },
+    {
+      "title": "Five Degrees of Price Elasticity of Demand",
+      "ref": "image_agent_tag_2715387276549345929"
+    },
+    {
+      "title": "Circular Flow of Income (Open Economy)",
+      "ref": "image_agent_tag_2715387276549347349"
+    }
+  ],
+  "topic_checklist": [
+    "1. Basic Economic Concepts: Scarcity, Choice, Scale of Preference, Opportunity Cost & PPF",
+    "2. Tools of Economic Analysis (Tables, Graphs, Charts, Mean, Median, Mode)",
+    "3. Theory of Production, Factors of Production, Division of Labour & Industrial Location",
+    "4. Demand, Supply, Market Equilibrium & Algebraic Price Determination",
+    "5. Elasticity of Demand & Supply (PED, YED, XED, PES)",
+    "6. Consumer Behaviour (Utility & Law of Diminishing Marginal Utility)",
+    "7. Costs, Revenue, Profit & Market Structures (Perfect Competition, Monopoly, Monopolistic, Oligopoly)",
+    "8. National Income Accounting & Circular Flow of Income (GDP, GNP, NNP)",
+    "9. Money, Banking, Bank of Ghana Monetary Policy, Inflation & Unemployment",
+    "10. Public Finance (Taxation, Budget, Public Debt), International Trade, Exchange Rates & Economic Development"
+  ],
+  "core_content": {
+    "microeconomics": {
+      "central_problem": "Scarcity forces rational choice using a scale of preference; the next best forgone alternative is the opportunity cost. Points on the PPF are efficient, inside are inefficient/unemployed resources, and outside are unattainable with current resources/technology.",
+      "factors_of_production": "Land (Rent), Labour (Wages/Salaries), Capital (Interest), Entrepreneurship (Profit).",
+      "demand_supply_equilibrium": "Equilibrium occurs where Qd = Qs. Worked example: Qd = 100 - 2P and Qs = 20 + 2P => 100 - 2P = 20 + 2P => 4P = 80 => P* = 20, Q* = 60.",
+      "elasticity": "PED = (%ΔQd) / (%ΔP). |PED| > 1 elastic, |PED| = 1 unitary, |PED| < 1 inelastic, 0 perfectly inelastic, ∞ perfectly elastic.",
+      "market_structures": "Perfect Competition (many firms, homogeneous goods, price taker), Monopoly (single seller, barriers to entry, price maker), Monopolistic Competition (many firms, differentiated goods), Oligopoly (few dominant firms, interdependence)."
+    },
+    "macroeconomics": {
+      "national_income": "GDP = C + I + G + (X - M). Circular flow leakages: S + T + M. Injections: I + G + X. Equilibrium when S + T + M = I + G + X.",
+      "bank_of_ghana_2026_snapshot": "According to the Bank of Ghana Monetary Policy Report (July/August 2026), headline inflation was 5.3% in June 2026 (up from 3.7% in May) and the MPC maintained the Monetary Policy Rate at 14.0%. Monetary policy tools include the Policy Rate, Open Market Operations (OMO), Cash Reserve Ratio (CRR), and moral suasion.",
+      "public_finance_and_trade": "Direct taxes (income tax, corporate tax) vs. Indirect taxes (VAT, excise duty, tariffs). Budgets: Balanced, Surplus, Deficit. International trade is driven by comparative advantage; Ghana's key exports include gold, cocoa, and crude oil."
+    }
+  },
+  "exam_questions_and_marking_guide": [
+    {
+      "type": "Calculation",
+      "question": "Given Qd = 120 - 3P and Qs = 40 + P, calculate (a) equilibrium price and (b) equilibrium quantity. (6 marks)",
+      "solution": "Set Qd = Qs: 120 - 3P = 40 + P => 80 = 4P => P* = 20 (3 marks). Substitute P = 20 into Qs: Q* = 40 + 20 = 60 units (3 marks)."
+    },
+    {
+      "type": "MCQ",
+      "question": "Which of the following is an INJECTION into the circular flow of income?",
+      "options": [
+        "A. Savings",
+        "B. Taxation",
+        "C. Imports",
+        "D. Government spending"
+      ],
+      "answer": "D",
+      "explanation": "Injections are Investment (I), Government spending (G), and Exports (X)."
+    }
+  ]
+}

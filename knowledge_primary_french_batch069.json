@@ -1,0 +1,60 @@
+{
+  "batch_id": "batch069",
+  "subject": "French",
+  "level": "Primary (B4-B6)",
+  "curriculum": "Ghana NaCCA Standards-Based Curriculum (SBC)",
+  "master_command_compliant": true,
+  "updated_at": "2026-12-28T05:40:09.860354+00:00",
+  "sources": [
+    "https://nacca.gov.gh/wp-content/uploads/2019/04/ENGLISH-LOWER-PRIMARY-B1-B3.pdf",
+    "https://nacca.gov.gh/wp-content/uploads/2019/04/MATHS-LOWER-PRIMARY-B1-B3.pdf",
+    "https://nacca.gov.gh/wp-content/uploads/2019/04/SCIENCE-UPPER-PRIMARY-B4-B6.pdf",
+    "https://nacca.gov.gh/wp-content/uploads/2019/04/HISTORY-B1-B6.pdf",
+    "https://nacca.gov.gh/wp-content/uploads/2019/04/RELIGIOUS-AND-MORAL-EDUCATION-B1-B6.pdf",
+    "https://mingycomputersgh.wordpress.com/gesnacca-new-curriculum-for-2019/"
+  ],
+  "topics": [
+    {
+      "id": 1,
+      "level": "Primary (B4-B6)",
+      "title": "Greetings & Introducing Oneself (Bonjour, Comment ça va?)"
+    },
+    {
+      "id": 2,
+      "level": "Primary (B4-B6)",
+      "title": "Numbers, Colours, Days, Months & Classroom Objects"
+    },
+    {
+      "id": 3,
+      "level": "Primary (B4-B6)",
+      "title": "Family, Friends, Food & Likes/Dislikes"
+    },
+    {
+      "id": 4,
+      "level": "Primary (B4-B6)",
+      "title": "Simple Sentences with être, avoir & -ER Verbs"
+    }
+  ],
+  "practice_questions": [
+    {
+      "topic_id": 1,
+      "q": "Topic 01 (Greetings & Introducing Oneself (Bonjour, Comment ça va?)): Explain the idea simply and give two examples from your home or school.",
+      "marking_guide": "Clear simple explanation (2 marks) + 2 relevant home/school examples (4 marks). Total: 6 marks."
+    },
+    {
+      "topic_id": 2,
+      "q": "Topic 02 (Numbers, Colours, Days, Months & Classroom Objects): Explain the idea simply and give two examples from your home or school.",
+      "marking_guide": "Clear simple explanation (2 marks) + 2 relevant home/school examples (4 marks). Total: 6 marks."
+    },
+    {
+      "topic_id": 3,
+      "q": "Topic 03 (Family, Friends, Food & Likes/Dislikes): Explain the idea simply and give two examples from your home or school.",
+      "marking_guide": "Clear simple explanation (2 marks) + 2 relevant home/school examples (4 marks). Total: 6 marks."
+    },
+    {
+      "topic_id": 4,
+      "q": "Topic 04 (Simple Sentences with être, avoir & -ER Verbs): Explain the idea simply and give two examples from your home or school.",
+      "marking_guide": "Clear simple explanation (2 marks) + 2 relevant home/school examples (4 marks). Total: 6 marks."
+    }
+  ]
+}

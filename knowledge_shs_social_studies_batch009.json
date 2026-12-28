@@ -1,0 +1,159 @@
+{
+  "batch_id": "BATCH_009",
+  "title": "SHS 1–3 Complete Social Studies Notes & Practice Bank (Expanded)",
+  "subject": "Social Studies",
+  "level": "SHS 1–3",
+  "country": "Ghana",
+  "curriculum_reference": "Ghana NaCCA / WAEC WASSCE Social Studies Syllabus Alignment",
+  "verification_status": "supplementary_learning_material",
+  "prepared_for": "Smart Teacher and Student Assistance – Nick AI Tutor (By Sir Nick)",
+  "forms": [
+    {
+      "form": "SHS 1",
+      "topics": [
+        {
+          "topic_number": 1,
+          "title": "A Geographical & Historical Sketch of Africa",
+          "details": "Africa is the world's second-largest continent, crossed by the Equator and lying in all four hemispheres. Major water bodies include the Mediterranean Sea (north), Atlantic Ocean (west), Indian Ocean (east/south-east), and Red Sea. Key physical features: Atlas Mountains, Ethiopian Highlands, Mount Kilimanjaro; rivers (Nile, Congo, Niger, Zambezi, Senegal, Volta); lakes (Victoria, Tanganyika, Malawi, Chad); deserts (Sahara, Kalahari, Namib); Congo Basin rainforest and Great Rift Valley. Geography shaped settlement patterns, river-valley farming, trade routes (e.g., trans-Saharan trade), and hydroelectric power (e.g., Akosombo Dam on the Volta).",
+          "practice_questions": [
+            {
+              "q": "Explain two ways rivers like the Volta and Nile support economic development in Africa.",
+              "a": "They provide water for irrigation and domestic use, support inland fishing and transport, and generate hydroelectric power (such as Ghana's Akosombo Dam)."
+            }
+          ]
+        },
+        {
+          "topic_number": 2,
+          "title": "Self-Identity & Personal Development",
+          "details": "Self-identity is how an individual understands their unique strengths, values, abilities, personality, and potential. Key concepts: self-esteem (confidence in one's worth), self-actualization (Maslow's highest stage — realizing one's full potential), and responsible decision-making. Factors affecting self-identity: family upbringing, peer influence, education, culture, media, and personal goals.",
+          "practice_questions": [
+            {
+              "q": "State three steps a student can take to build positive self-esteem.",
+              "a": "Setting realistic goals, surrounding oneself with supportive peers/mentors, and recognizing personal strengths while learning from mistakes."
+            }
+          ]
+        },
+        {
+          "topic_number": 3,
+          "title": "Socialization & Agents of Socialization",
+          "details": "Socialization is the lifelong process by which individuals learn the norms, values, language, beliefs, and behaviors expected by society. Primary agents: the family (first teacher of language, respect, and basic norms). Secondary agents: school, religious bodies, peer groups, mass media, and the workplace.",
+          "practice_questions": [
+            {
+              "q": "Why is the family considered the primary agent of socialization?",
+              "a": "It is the first social group a child interacts with and shapes foundational language, values, morals, and habits before entering school or wider society."
+            }
+          ]
+        },
+        {
+          "topic_number": 4,
+          "title": "Ghanaian Culture, National Identity & Symbols",
+          "details": "Culture includes both material elements (kente, stools, drums, traditional architecture) and non-material elements (languages, festivals, proverbs, chieftaincy, hospitality). National symbols unite citizens across ethnic groups: the National Flag (red for blood of forebears, gold for mineral wealth, green for rich forests, black star for African emancipation), Coat of Arms, National Anthem, and Pledge.",
+          "practice_questions": [
+            {
+              "q": "Distinguish between material and non-material culture with two examples each.",
+              "a": "Material culture consists of physical objects (e.g., kente cloth, talking drums). Non-material culture consists of beliefs and customs (e.g., language, festivals)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "SHS 2",
+      "topics": [
+        {
+          "topic_number": 1,
+          "title": "The Environment, Climate Change & Sustainability",
+          "details": "The environment comprises biotic (living) and abiotic (non-living) components. Major challenges in Ghana: illegal mining (galamsey) polluting rivers, deforestation, plastic waste, air pollution, and climate change (erratic rainfall, heatwaves, flooding). Solutions: afforestation, proper waste management, renewable energy (solar/wind), strict enforcement of environmental laws, and climate-smart agriculture (drought-resistant crops, crop rotation, mulching, and water harvesting).",
+          "practice_questions": [
+            {
+              "q": "State three negative effects of illegal mining (galamsey) on Ghanaian communities.",
+              "a": "Pollution of water bodies (e.g., Pra, Ankobra, Birim), destruction of farmlands and forests, and health risks from heavy metals like mercury."
+            }
+          ]
+        },
+        {
+          "topic_number": 2,
+          "title": "The Family, Marriage & Responsible Parenthood",
+          "details": "Types of family: nuclear (parents and children) and extended (grandparents, aunts, uncles, cousins). Functions: procreation, socialization, economic support, protection, and emotional care. Forms of marriage in Ghana: customary, ordinance (civil), and Islamic. Responsible parenthood involves providing basic needs (food, shelter, education, healthcare), moral guidance, love, and discipline.",
+          "practice_questions": [
+            {
+              "q": "Explain two differences between a nuclear family and an extended family.",
+              "a": "A nuclear family consists only of parents and their children (smaller, often more financially independent), whereas an extended family includes wider relatives (offers broader social support and shared caregiving)."
+            }
+          ]
+        },
+        {
+          "topic_number": 3,
+          "title": "Governance, Democracy & Separation of Powers",
+          "details": "Under Ghana's 1992 Constitution, power is separated among three arms of government to prevent abuse through checks and balances: (1) Executive (President, Cabinet, Ministries — implements laws), (2) Legislature (Parliament — makes laws, approves budgets, exercises oversight), and (3) Judiciary (Courts — interprets laws and administers justice independently). Key democratic features: rule of law, free and fair elections, multi-party system, free press, and fundamental human rights.",
+          "practice_questions": [
+            {
+              "q": "How does the doctrine of separation of powers protect citizens in a democracy?",
+              "a": "It prevents any single arm of government from having absolute power by enabling each branch to check and balance the others."
+            }
+          ]
+        },
+        {
+          "topic_number": 4,
+          "title": "Rights, Responsibilities & Rule of Law",
+          "details": "Fundamental human rights include the right to life, personal liberty, education, freedom of speech, freedom of religion, and fair trial. Corresponding civic responsibilities include obeying laws, paying taxes, voting in elections, protecting public property, and defending the Constitution. Rule of law means everyone — including leaders — is subject to the law equally.",
+          "practice_questions": [
+            {
+              "q": "State two rights and two responsibilities of a Ghanaian citizen.",
+              "a": "Rights: right to education and freedom of speech. Responsibilities: paying taxes and obeying the laws of Ghana."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "SHS 3",
+      "topics": [
+        {
+          "topic_number": 1,
+          "title": "Socio-Economic Development & Entrepreneurship",
+          "details": "Development improves living standards through education, healthcare, infrastructure, industrialization, and equitable income distribution. Entrepreneurship drives job creation, innovation, and local value addition (e.g., processing cocoa into chocolate instead of exporting raw beans). Characteristics of successful entrepreneurs: vision, resilience, risk-taking, financial literacy, and adaptability.",
+          "practice_questions": [
+            {
+              "q": "Why is value addition to raw materials important for Ghana's economy?",
+              "a": "It creates local jobs, increases export earnings, reduces dependence on imported finished goods, and strengthens industrial growth."
+            }
+          ]
+        },
+        {
+          "topic_number": 2,
+          "title": "Population Growth & Resource Management",
+          "details": "Rapid population growth affects housing, healthcare, education, employment, and natural resources. Factors influencing population: birth rate, death rate, and migration. Ghana manages population growth through family planning education, girls' education, rural development (to curb rural-urban migration), and investing in skills training.",
+          "practice_questions": [
+            {
+              "q": "State two causes of rural-urban migration in Ghana and one effect on cities.",
+              "a": "Causes: search for better jobs and access to higher education/healthcare. Effect: pressure on urban housing, sanitation, and transport systems."
+            }
+          ]
+        },
+        {
+          "topic_number": 3,
+          "title": "Science, Technology & Sustainable Development",
+          "details": "Science and technology accelerate progress in agriculture (improved seeds, precision farming), medicine (diagnostics, vaccines), communication (mobile money, e-learning), and renewable energy. Sustainable development meets present needs without compromising future generations' ability to meet theirs, balanced across three pillars: Economic Growth, Social Inclusion, and Environmental Protection.",
+          "practice_questions": [
+            {
+              "q": "Name the three pillars of sustainable development.",
+              "a": "Economic growth, social inclusion (equity), and environmental protection."
+            }
+          ]
+        },
+        {
+          "topic_number": 4,
+          "title": "International Relations, ECOWAS, AU & UN",
+          "details": "Ghana cooperates with global and regional bodies for peace, trade, and development: (1) ECOWAS (Economic Community of West African States — free movement, regional trade, peacekeeping), (2) African Union (AU — continental unity, AfCFTA free trade, conflict resolution), and (3) United Nations (UN — global peace and security, SDGs, humanitarian aid via agencies like WHO, UNICEF, and UNESCO).",
+          "practice_questions": [
+            {
+              "q": "State two benefits Ghana derives from membership in ECOWAS.",
+              "a": "Access to a larger regional market for trade and visa-free movement of citizens across member states."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

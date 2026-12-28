@@ -1,0 +1,250 @@
+{
+  "batch_id": "BATCH_014",
+  "title": "SHS 1–3 Complete Visual Arts (General Knowledge in Art) Notes & Practice Bank",
+  "subject": "Visual Arts",
+  "level": "SHS 1–3",
+  "country": "Ghana",
+  "curriculum_reference": "Ghana NaCCA / WAEC WASSCE Visual Arts (General Knowledge in Art) Syllabus Alignment",
+  "verification_status": "Updated with online-verified Topic 8 (Art History) & GKA elective structure",
+  "prepared_for": "Smart Teacher and Student Assistance – Nick AI Tutor (By Sir Nick)",
+  "topic_checklist": [
+    "1. Meaning, Scope & Importance of Visual Arts in Ghana",
+    "2. Elements of Design (Line, Shape, Form, Texture, Value, Colour, Space)",
+    "3. Principles of Design (Balance, Rhythm, Unity, Variety, Emphasis, Proportion, Harmony)",
+    "4. Colour Theory & The Colour Wheel",
+    "5. Drawing, Shading Techniques & Perspective (1-Point & 2-Point)",
+    "6. Ghanaian Traditional Art Forms (Kente, Adinkra, Pottery, Wood Carving, Beadmaking, Leatherwork, Metalwork)",
+    "7. Two-Dimensional & Three-Dimensional Art (Painting, Graphic Design, Textiles, Sculpture, Ceramics)",
+    "8. Art History (Prehistoric, Egyptian, West African & Contemporary Ghanaian Art)",
+    "9. Art Appreciation, Criticism & Exhibition/Curating",
+    "10. Art Entrepreneurship, Costing, Packaging & Intellectual Property"
+  ],
+  "forms": [
+    {
+      "form": "SHS 1",
+      "topics": [
+        {
+          "title": "Elements & Principles of Design",
+          "key_points": [
+            "Elements of Design (building blocks): Line, Shape (2D), Form (3D), Value (light/dark), Texture (surface feel), Colour, and Space.",
+            "Principles of Design (how elements are arranged): Balance (symmetrical/asymmetrical/radial), Contrast, Emphasis (focal point), Rhythm/Movement, Pattern, Proportion/Scale, Unity, and Harmony."
+          ],
+          "practice_questions": [
+            {
+              "q": "Distinguish between shape and form in Visual Arts.",
+              "a": "Shape is two-dimensional (length and width only, e.g., a circle), whereas form is three-dimensional (length, width, and depth, e.g., a sphere)."
+            }
+          ]
+        },
+        {
+          "title": "Colour Theory & The Colour Wheel",
+          "key_points": [
+            "Primary colours: Red, Yellow, Blue (cannot be mixed from other pigments).",
+            "Secondary colours: Orange (R+Y), Green (Y+B), Violet/Purple (R+B).",
+            "Tertiary colours: mixing a primary with an adjacent secondary (e.g., red-orange, blue-green).",
+            "Colour schemes: Complementary (opposite on wheel — high contrast), Analogous (side-by-side — harmony), Monochromatic (tints/shades of one hue), Warm (red/orange/yellow) vs. Cool (blue/green/violet)."
+          ],
+          "practice_questions": [
+            {
+              "q": "What is the complementary colour of blue on the traditional pigment colour wheel?",
+              "a": "Orange."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "SHS 2",
+      "topics": [
+        {
+          "title": "Drawing, Shading & Perspective",
+          "key_points": [
+            "Shading techniques: Hatching (parallel lines), Cross-hatching (intersecting lines), Stippling (dots), Blending/Smudging.",
+            "Linear perspective uses a Horizon Line (eye level) and Vanishing Point(s) so parallel lines appear to converge in the distance.",
+            "1-point perspective has one vanishing point (looking straight down a road); 2-point perspective has two vanishing points (viewing a building from a corner)."
+          ],
+          "practice_questions": [
+            {
+              "q": "What is the horizon line in perspective drawing?",
+              "a": "The horizontal line representing the viewer's eye level where the sky appears to meet the ground and vanishing points lie."
+            }
+          ]
+        },
+        {
+          "title": "Ghanaian Traditional Art & Adinkra Symbolism",
+          "key_points": [
+            "Kente weaving (Bonwire, Ashanti; Agotime, Volta): hand-woven silk/cotton strips symbolizing status, proverbs, and heritage.",
+            "Adinkra stamping (Ntonso, Ashanti): stamped symbols expressing philosophical meanings — e.g., Gye Nyame (supremacy of God), Sankofa (learn from the past), Dwennimmen (humility and strength).",
+            "Other crafts: Akan goldweights & brass casting, wood carving (stools, Akuaba dolls), Krobo recycled glass beads, pottery/ceramics, leatherwork (Bolgatanga)."
+          ],
+          "practice_questions": [
+            {
+              "q": "State the meaning of the Adinkra symbols 'Sankofa' and 'Gye Nyame'.",
+              "a": "Sankofa means 'go back and retrieve it' (learn from the past). Gye Nyame means 'except God' (supremacy of God)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "SHS 3",
+      "topics": [
+        {
+          "title": "2D/3D Media, Art History & Criticism",
+          "key_points": [
+            "2D Arts: Drawing, Painting (watercolour, acrylic, oil), Graphic Design (typography, posters, packaging), Textiles.",
+            "3D Arts: Sculpture (carving = subtractive; modelling = additive; casting), Ceramics, Jewellery, Basketry.",
+            "Four steps of art criticism (Feldman's model): 1. Description (what you see), 2. Analysis (elements/principles), 3. Interpretation (meaning/mood), 4. Judgment (merit/effectiveness)."
+          ],
+          "practice_questions": [
+            {
+              "q": "List the four stages of art criticism in order.",
+              "a": "Description, Analysis, Interpretation, and Judgment."
+            }
+          ]
+        },
+        {
+          "title": "Art Entrepreneurship, Costing & Intellectual Property",
+          "key_points": [
+            "Pricing formula: Cost of materials + Labour + Overhead + Profit margin.",
+            "Packaging, branding, exhibition display, and online portfolios help Ghanaian artists reach local and export markets.",
+            "Copyright and intellectual property protect original designs, logos, and artworks from unauthorized copying."
+          ],
+          "practice_questions": [
+            {
+              "q": "Why is copyright important for Ghanaian graphic designers and textile artists?",
+              "a": "It legally protects their original designs from unauthorized copying/piracy and ensures they earn income from their creative work."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "topic_8_art_history_expanded": {
+    "topic_number": 8,
+    "title": "Art History: Prehistoric, Ancient Egyptian, West African (Nok, Ife, Benin) & Ghanaian Traditions",
+    "online_verified": true,
+    "sources": [
+      "https://ghstudents.com/wp-content/uploads/2019/03/final-gka-syllabus.pdf",
+      "https://en.wikipedia.org/wiki/Nok_culture"
+    ],
+    "visual_references": [
+      {
+        "title": "Lascaux Prehistoric Cave Painting",
+        "ref": "image_agent_tag_16176752983858307449"
+      },
+      {
+        "title": "Ancient Egyptian Tomb Painting",
+        "ref": "image_agent_tag_16176752983858310115"
+      },
+      {
+        "title": "Nok Terracotta Sculpture",
+        "ref": "image_agent_tag_16176752983858310018"
+      },
+      {
+        "title": "Benin Bronze Plaque",
+        "ref": "image_agent_tag_16176752983858309606"
+      }
+    ],
+    "gka_curriculum_context": {
+      "compulsory_core": "General Knowledge in Art (GKA)",
+      "elective_groups": {
+        "Group_A_2D_Visual": [
+          "Graphic Design",
+          "Picture Making",
+          "Textiles"
+        ],
+        "Group_B_3D_Craft": [
+          "Basketry",
+          "Ceramics",
+          "Jewellery",
+          "Leatherwork",
+          "Sculpture"
+        ]
+      },
+      "rule": "SHS Visual Arts students take GKA (compulsory) plus two electives: one from Group A and one from Group B."
+    },
+    "sections": {
+      "introduction": "Art history traces how human societies use visual forms to express beliefs, record events, reinforce leadership, and solve practical problems. Under the Ghana SHS GKA syllabus, students study major world and African traditions—from Prehistoric cave art and Ancient Egypt to West African Nok, Ife, and Benin cultures and Ghana's own rich heritage.",
+      "learning_objectives": [
+        "Classify Prehistoric art into Paleolithic, Mesolithic, and Neolithic periods with examples.",
+        "Explain the religious, social, and compositional features of Ancient Egyptian art (hierarchy of scale, twisted perspective/frontality).",
+        "Compare the materials, techniques, and stylistic characteristics of Nok, Ife, and Benin artworks.",
+        "Appreciate Ghanaian indigenous traditions (Kente, Adinkra, Akuaba, goldweights, Asafo flags) and their continuity in contemporary art."
+      ],
+      "prehistoric_art": {
+        "Paleolithic": "Old Stone Age (c. 30,000–10,000 BCE). Hunter-gatherers created cave paintings (e.g., Lascaux, France; Altamira, Spain) using natural pigments (ochre, charcoal, iron oxide) mixed with animal fat or water. Purpose: hunting magic, ritual, storytelling.",
+        "Mesolithic": "Middle Stone Age. More schematic, smaller rock-shelter scenes showing dynamic human figures hunting, dancing, and herding.",
+        "Neolithic": "New Stone Age. Shift to farming and settled life; rise of pottery, weaving, and megalithic architecture (e.g., Stonehenge)."
+      },
+      "ancient_egyptian_art": {
+        "purpose": "Eternity and the afterlife (Ka). Tomb paintings, reliefs, and sculptures served funerary and religious functions rather than pure decoration.",
+        "characteristics": [
+          "Canon of proportions and composite/twisted perspective (head and legs in profile, eye and torso frontal).",
+          "Hierarchy of scale: pharaohs and gods depicted much larger than servants.",
+          "Flat, unmodulated colour fills with crisp dark outlines.",
+          "Integration of hieroglyphic writing with imagery."
+        ]
+      },
+      "west_african_classical_traditions": {
+        "Nok_Culture": {
+          "location_date": "Central Nigeria, c. 500 BCE – 200 CE.",
+          "medium_technique": "Hollow terracotta (baked clay) figures modeled and finished with subtractive carving.",
+          "style": "Triangular or pierced eyes, emphasized eyebrows and eyelids, stylized elaborate hairstyles and ornaments.",
+          "significance": "Earliest known large-scale sculptural tradition and early iron metallurgy in sub-Saharan Africa."
+        },
+        "Ife_Art": {
+          "location_date": "Southwest Nigeria (Yoruba), c. 1050 – 1400 CE.",
+          "medium_technique": "Terracotta, stone, and copper-alloy heads cast via lost-wax casting (cire perdue).",
+          "style": "Life-like, serene naturalism with delicate facial striations and royal regalia.",
+          "significance": "Demonstrates an independent, sophisticated African classical tradition predating sustained European colonial contact."
+        },
+        "Benin_Kingdom": {
+          "location_date": "Edo State, Nigeria (court art of the Oba).",
+          "medium_technique": "Brass/bronze casting by specialized royal guilds (cire perdue), plus ivory carving.",
+          "style": "Commemorative queen-mother/Oba heads, rectangular palace wall plaques depicting court rituals, warriors, and Portuguese traders.",
+          "significance": "Preserves royal history, social hierarchy, and diplomatic encounters in durable metal records."
+        }
+      },
+      "ghanaian_indigenous_and_contemporary": {
+        "indigenous": [
+          "Kente weaving (Bonwire, Ashanti; Agotime/Kpetoe, Ewe): strip-woven royal cloth with symbolic colours and patterns.",
+          "Adinkra stamping (Ntonso): calabash stamps with badie dye conveying proverbs (e.g., Gye Nyame, Sankofa).",
+          "Asante goldweights (abrammuo): lost-wax brass weights for measuring gold dust, encoding proverbs.",
+          "Akuaba dolls: stylized wooden fertility figures with broad flat disc heads.",
+          "Asafo flags (Fante): appliquéd military company banners with vivid narratives."
+        ],
+        "contemporary": "Modern Ghanaian artists blend indigenous motifs, recycled materials, and global styles—exemplified by institutions such as KNUST College of Art and Built Environment and internationally recognized Ghanaian artists."
+      },
+      "common_misconceptions": [
+        {
+          "misconception": "West African bronze casting was learned from Europeans.",
+          "correction": "Ife and Igbo-Ukwu lost-wax casting traditions flourished centuries before sustained European contact."
+        },
+        {
+          "misconception": "Egyptian artists did not know how to draw in perspective.",
+          "correction": "They intentionally used composite perspective (frontality) to show every body part in its most recognizable angle for eternity."
+        }
+      ],
+      "exam_questions_and_marking_guide": [
+        {
+          "type": "MCQ",
+          "question": "Which characteristic is MOST typical of Nok terracotta heads?",
+          "options": [
+            "A. Smooth spherical eyes with no brows",
+            "B. Triangular or pierced eyes with emphasized eyebrows",
+            "C. Flat two-dimensional profiles",
+            "D. Glazed porcelain finishes"
+          ],
+          "answer": "B",
+          "explanation": "Nok terracotta sculptures are famous for triangular/pierced eyes, arched brows, and stylized hairstyles."
+        },
+        {
+          "type": "Essay/Structured",
+          "question": "Compare Ife and Benin court art in terms of (a) material and technique, (b) style, and (c) social function. (12 marks)",
+          "marking_guide": "Material/technique (4 marks): Both used lost-wax casting (cire perdue) in copper alloys/brass, plus terracotta in Ife and ivory in Benin. Style (4 marks): Ife is highly naturalistic and serene; Benin is more stylized, bold, and monumental. Social function (4 marks): Both honoured rulers, ancestors, and royal court rituals; Benin plaques also documented palace history and diplomacy."
+        }
+      ]
+    }
+  }
+}

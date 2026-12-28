@@ -1,0 +1,129 @@
+{
+  "batch_id": "BATCH_008",
+  "title": "SHS 1–3 Complete English Language Notes & Practice Bank (Expanded)",
+  "subject": "English Language",
+  "level": "SHS 1–3",
+  "country": "Ghana",
+  "curriculum_reference": "Ghana NaCCA / WAEC WASSCE English Language Syllabus Alignment",
+  "verification_status": "supplementary_learning_material",
+  "prepared_for": "Smart Teacher and Student Assistance – Nick AI Tutor (By Sir Nick)",
+  "forms": [
+    {
+      "form": "SHS 1",
+      "topics": [
+        {
+          "topic_number": 1,
+          "title": "Parts of Speech (Nouns, Pronouns, Verbs, Adjectives & Adverbs)",
+          "key_concepts": [
+            "Nouns: proper (Kofi, Tamale), common (town, book), collective (team, choir), abstract (honesty), countable (chairs), uncountable (information, water — never 'informations').",
+            "Pronouns: subject (I, he, she, we, they) vs. object (me, him, her, us, them).",
+            "Adjectives modify nouns (a tall tree); adverbs modify verbs, adjectives, or other adverbs (He ran quickly)."
+          ],
+          "practice_questions": [
+            {"q": "Correct the sentence: 'Him and me are friends.'", "a": "He and I are friends."},
+            {"q": "Fill in the blank: 'She sings ___ (beautiful).'", "a": "beautifully"}
+          ]
+        },
+        {
+          "topic_number": 2,
+          "title": "Verb Tenses & Aspect",
+          "key_concepts": [
+            "Simple present (habit): She reads daily. Present continuous (now): She is reading.",
+            "Present perfect (past linked to now): She has read the book.",
+            "Past perfect (earlier of two past actions): The bus had left before we arrived."
+          ],
+          "practice_questions": [
+            {"q": "Fill in: 'By the time he arrived, we ___ (eat).'", "a": "had eaten"}
+          ]
+        },
+        {
+          "topic_number": 3,
+          "title": "Subject-Verb Agreement (Concord) & Prepositions",
+          "key_concepts": [
+            "Singular subjects take singular verbs; plural subjects take plural verbs.",
+            "Indefinite pronouns (each, every, everyone, nobody, neither) take singular verbs.",
+            "Fixed preposition pairs: good at, afraid of, interested in, depend on, congratulate on."
+          ],
+          "practice_questions": [
+            {"q": "Choose the correct verb: 'Each of the students ___ (has/have) a textbook.'", "a": "has"}
+          ]
+        }
+      ]
+    },
+    {
+      "form": "SHS 2",
+      "topics": [
+        {
+          "topic_number": 1,
+          "title": "Clauses, Phrases & Sentence Types",
+          "key_concepts": [
+            "Simple sentence: one independent clause. Compound: two independent clauses joined by FANBOYS. Complex: one independent + at least one dependent clause.",
+            "Avoid double conjunctions: never write 'Although he tried, but he failed.'"
+          ],
+          "practice_questions": [
+            {"q": "Correct: 'Although it rained heavily, but the match continued.'", "a": "Although it rained heavily, the match continued."}
+          ]
+        },
+        {
+          "topic_number": 2,
+          "title": "Active/Passive Voice & Direct/Indirect Speech",
+          "key_concepts": [
+            "Passive voice: Object + be + past participle (+ by Subject). E.g., 'Ama wrote the essay' → 'The essay was written by Ama.'",
+            "Reported speech shifts tense back (present → past, past → past perfect) and adjusts pronouns and time words (now → then, tomorrow → the next day)."
+          ],
+          "practice_questions": [
+            {"q": "Change to passive: 'The teacher praised the students.'", "a": "The students were praised by the teacher."}
+          ]
+        },
+        {
+          "topic_number": 3,
+          "title": "Formal Letters, Informal Letters, Articles & Essays",
+          "key_concepts": [
+            "Formal letter: two addresses, date, formal salutation ('Dear Sir/Madam'), clear subject heading, polite objective tone, 'Yours faithfully' + signature + full name.",
+            "Essay structure: Introduction (hook + thesis), Body Paragraphs (topic sentence + evidence + explanation), Conclusion (summary + final thought)."
+          ],
+          "practice_questions": [
+            {"q": "How do you close a formal letter addressed to 'Dear Sir'?", "a": "Yours faithfully, followed by your signature and full name."}
+          ]
+        }
+      ]
+    },
+    {
+      "form": "SHS 3",
+      "topics": [
+        {
+          "topic_number": 1,
+          "title": "Comprehension & Summary Writing",
+          "key_concepts": [
+            "Comprehension: answer in your own words where required; identify tone, mood, and grammatical function of underlined expressions.",
+            "Summary writing: extract only main points, omit examples/illustrations/repetitions, write in clear complete sentences, and stick strictly to the required number of points."
+          ],
+          "practice_questions": [
+            {"q": "Name two things you must leave out when writing a WASSCE summary answer.", "a": "Examples/illustrations and repetitions/unnecessary details."}
+          ]
+        },
+        {
+          "topic_number": 2,
+          "title": "Figures of Speech & Literary Devices",
+          "key_concepts": [
+            "Simile (uses 'like'/'as'), Metaphor (direct comparison), Personification (human qualities to non-human things), Hyperbole (exaggeration), Irony (opposite of what is meant), Oxymoron (two opposite words together, e.g., 'bittersweet')."
+          ],
+          "practice_questions": [
+            {"q": "Identify the figure of speech: 'The wind whispered secrets through the trees.'", "a": "Personification."}
+          ]
+        },
+        {
+          "topic_number": 3,
+          "title": "Oral English (Vowels, Consonants, Stress & Intonation)",
+          "key_concepts": [
+            "Word stress: shifting stress can change meaning/class (e.g., REcord = noun, reCORD = verb).",
+            "Intonation: falling tone for statements and wh-questions; rising tone for yes/no questions and lists."
+          ],
+          "practice_questions": [
+            {"q": "Which syllable is stressed in the verb 'reCORD'?", "a": "The second syllable: reCORD."}
+          ]
+        }
+      ]
+    }
+  ]
+}

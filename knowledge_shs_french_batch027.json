@@ -1,0 +1,63 @@
+{
+  "batch_id": "batch027",
+  "subject": "French",
+  "level": "SHS 1-3",
+  "curriculum": "Ghana NaCCA / GES / WAEC WASSCE",
+  "verified_online": true,
+  "verified_at": "2026-12-28T05:13:33.263369+00:00",
+  "sources": [
+    "https://nacca.gov.gh/wp-content/uploads/2025/04/French-Curriculum.pdf",
+    "https://curriculumresources.edu.gh/wp-content/uploads/2024/09/French-YEAR-1-BOOK-2.pdf"
+  ],
+  "visual_references": {
+    "french_moods_and_tenses": "image_agent_tag_16097290738136250433"
+  },
+  "topics": [
+    {
+      "id": 1,
+      "level": "SHS 1",
+      "title": "Découvrir l'environnement et la vie sociale (Health, Environment & Daily Conversations)"
+    },
+    {
+      "id": 2,
+      "level": "SHS 1",
+      "title": "Situer les évènements dans le temps (Présent de l'indicatif & Routine Actions)"
+    },
+    {
+      "id": 3,
+      "level": "SHS 1",
+      "title": "S'exprimer sur ses loisirs et passe-temps (Leisure, Hobbies & Pastimes)"
+    },
+    {
+      "id": 4,
+      "level": "SHS 1",
+      "title": "Parler des relations entre son pays et les autres (Historical Events & International Relations)"
+    },
+    {
+      "id": 5,
+      "level": "SHS 1",
+      "title": "Parler des genres et des éléments de la littérature (Introduction to French Literature)"
+    },
+    {
+      "id": 6,
+      "level": "SHS 1",
+      "title": "Parler des moyens de déplacement et de médias (Transport, Itinerary & Media)"
+    },
+    {
+      "id": 7,
+      "level": "SHS 2-3",
+      "title": "Grammar Mastery: Moods & Tenses (Présent, Passé Composé, Imparfait, Futur Simple, Conditionnel, Subjonctif)"
+    },
+    {
+      "id": 8,
+      "level": "SHS 2-3",
+      "title": "Oral Comprehension, Role-Play & Essay Writing (WASSCE French Skills)"
+    }
+  ],
+  "practice_questions": [
+    {
+      "q": "Conjugate 'être' (to be) and 'avoir' (to have) in the présent de l'indicatif.",
+      "marking_guide": "être: je suis, tu es, il/elle est, nous sommes, vous êtes, ils/elles sont. avoir: j'ai, tu as, il/elle a, nous avons, vous avez, ils/elles ont. (6 marks)"
+    }
+  ]
+}

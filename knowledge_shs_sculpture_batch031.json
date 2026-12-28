@@ -1,0 +1,63 @@
+{
+  "batch_id": "batch031",
+  "subject": "Sculpture",
+  "level": "SHS 1-3",
+  "curriculum": "Ghana NaCCA / GES / WAEC WASSCE",
+  "verified_online": true,
+  "verified_at": "2026-12-28T05:16:02.371907+00:00",
+  "sources": [
+    "https://www.scribd.com/document/765443084/Sculpture-Final-Syllabus",
+    "https://larnedu.com/wp-content/uploads/2015/03/WASSCE-WAEC-Sculpture-Syllabus.pdf"
+  ],
+  "visual_references": {
+    "sculpture_techniques": "image_agent_tag_10233974215459684988"
+  },
+  "topics": [
+    {
+      "id": 1,
+      "level": "SHS 1",
+      "title": "Sculpture as a Vocation (Types: Relief, In-the-Round, Mobiles, Stabiles & Installations)"
+    },
+    {
+      "id": 2,
+      "level": "SHS 1",
+      "title": "Materials, Tools, Equipment, Maintenance & Safety Precautions"
+    },
+    {
+      "id": 3,
+      "level": "SHS 1",
+      "title": "Basic Drawing, Idea Development & Preliminary Design"
+    },
+    {
+      "id": 4,
+      "level": "SHS 2",
+      "title": "Sculptural Techniques: Carving (Subtractive), Modelling (Additive), Casting (incl. Lost-Wax) & Assemblage/Construction"
+    },
+    {
+      "id": 5,
+      "level": "SHS 2",
+      "title": "Lettering in Sculpture, Decoration, Finishing & Quality Control"
+    },
+    {
+      "id": 6,
+      "level": "SHS 2",
+      "title": "Packaging, Handling & the Ideal Sculpture Studio"
+    },
+    {
+      "id": 7,
+      "level": "SHS 3",
+      "title": "Advanced Product Design, Costing, Pricing, Marketing & Export Market"
+    },
+    {
+      "id": 8,
+      "level": "SHS 3",
+      "title": "Portfolio, Business Plan, Exhibition, Appreciation, Museums & Galleries"
+    }
+  ],
+  "practice_questions": [
+    {
+      "q": "Compare relief sculpture and sculpture in-the-round, giving one example of each.",
+      "marking_guide": "Relief sculpture projects from a flat background and is viewed primarily from the front (e.g., wall plaque). Sculpture in-the-round is freestanding and can be viewed from all 360-degree angles (e.g., a bust or statue). (4 marks)"
+    }
+  ]
+}

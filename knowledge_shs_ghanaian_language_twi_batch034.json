@@ -1,0 +1,100 @@
+{
+  "batch_id": "batch034",
+  "subject": "Ghanaian Language (Asante Twi)",
+  "language": "Asante Twi (with brief English helper labels)",
+  "level": "SHS 1-3",
+  "curriculum": "Ghana NaCCA / GES / WAEC WASSCE",
+  "verified_online": true,
+  "master_command_compliant": true,
+  "updated_at": "2026-12-28T05:28:06.343678+00:00",
+  "sources": [
+    "https://curriculumresources.edu.gh/wp-content/uploads/2026/03/GHANAIAN-LANGUAGE-Curriculum-11.pdf",
+    "https://curriculumresources.edu.gh/wp-content/uploads/2025/01/Ghanaian-Language.pdf",
+    "https://mingycomputersgh.wordpress.com/wp-content/uploads/2015/03/ghanaian-lang-15-10-10.pdf",
+    "https://www.scribd.com/document/892150859/WASSCE-WAEC-Ghanaian-Languages-Syllabus"
+  ],
+  "topics": [
+    {
+      "id": 1,
+      "level": "SHS 1",
+      "title": "Fɔnɔlɔgyi I: Kasa Akwaa, Asante Twi Nkyerɛwee (Akyerɛwde) ne Nnyigyei",
+      "content": "Asante Twi wɔ akyerɛwde 22: a, b, d, e, ɛ, f, g, h, i, k, l, m, n, o, ɔ, p, r, s, t, u, w, y. Nnyigyei abien ka bom ma yɛnya nnyigyei foforɔ te sɛ: dw, gy, hy, kw, ky, ny, tw. Kasa akwaa (organs of speech) bi ne ano (lips), tɛkyerɛma (tongue), se (teeth), ne dɔdwɔ (palate)."
+    },
+    {
+      "id": 2,
+      "level": "SHS 1",
+      "title": "Fɔnɔlɔgyi II: Ɛnne Nnyigyei (Vowel Harmony), Hwene mu Nnyigyei ne Nne So (Tone)",
+      "content": "Asante Twi ɛnne (vowels) yɛ 7: a, e, ɛ, i, o, ɔ, u. Wɔakyekyɛ mu abien: Ɛnne a wɔfrɛ no +ATR (e, i, o, u) ne -ATR (a, ɛ, ɔ). Nnyigyei bi wɔ hɔ a mframa fa hwene ne ano nyinaa mu pue (nasalized vowels), te sɛ 'nsa' (drink/hand) vs. 'da' (sleep)."
+    },
+    {
+      "id": 3,
+      "level": "SHS 1",
+      "title": "Fɔnɔlɔgyi III: Nkyerɛwmu Nnyigyei (Consonants), Assimilation ne Coalescence",
+      "content": "Sɛ nnyigyei abien hyia a, wɔtumi sesa wɔn ho wɔn ho. Yɛde nnyigyei yi yɛ dwuma wɔ asɛmfua mfitiase, mfinimfini, ne awiei."
+    },
+    {
+      "id": 4,
+      "level": "SHS 2",
+      "title": "Akenkan ne Ntease ne Nkyerɛase (Comprehension & Translation)",
+      "content": "Akenkan ne ntease hwehwɛ sɛ osuani no kenkan asɛm no yiye na obua nsɛmmisa no wɔ n'ankasa nsɛm mu. Nkyerɛase (Translation) mu no, wɔde Borɔfo asɛm (150-200 words) bɛma na wakyerɛ ase akɔ Asante Twi mu a ɛmmɔ ne ntease ho."
+    },
+    {
+      "id": 5,
+      "level": "SHS 2",
+      "title": "Kasa Mmara (Grammar & Syntax: Edin, Edinnsiananmu, Adeyɛ ne Nsɛm-abien-yɛ)",
+      "content": "Asante Twi kasa mmara mu nsɛm titiriw ne: Edin (Nouns, sɛnea 'abofra'), Edinnsiananmu (Pronouns: me, wo, ɔno, yɛn, mo, wɔn), Adeyɛ (Verbs: kɔ, di, sua, twerɛ), ne Nsɛm-abien-yɛ (Serial Verb Construction: 'Kofi kɔɔ gua kɔtɔɔ borɔdeɛ')."
+    },
+    {
+      "id": 6,
+      "level": "SHS 2",
+      "title": "Akyerɛw / Susukyerɛw (Composition Writing: Abakɔsɛm, Nkyerɛmu, Krataa ne Ɔkasa)",
+      "content": "WASSCE Paper 1 Section A hwehwɛ sɛ wotwerɛ susukyerɛw (essay) a ɛyɛ nsɛmfua 450-500. Ɛsɛ sɛ wunya nnianim (introduction), asɛm no ankasa (body paragraphs), ne awiei (conclusion) a emu da hɔ na ɛwɔ mmɛ ne kasakoa pa."
+    },
+    {
+      "id": 7,
+      "level": "SHS 2",
+      "title": "Anokasadwini (Oral Literature: Mmɛ, Adwom, Aborɔ ne Anansesɛm)",
+      "content": "Anokasadwini yɛ kasadwini a wɔmfa ntwerɛ nanso wɔde ano na ɛka. Nhwɛso ne: Mmɛ (Proverbs: 'Sɛ wo werɛ fi na wosan kɔfa a, yɛnkyi'), Adwom/Dirges, Aborɔ/Riddles, ne Anansesɛm (Folktales)."
+    },
+    {
+      "id": 8,
+      "level": "SHS 3",
+      "title": "Amammere ne Asetena Mu Nhyehyɛe I (Awade, Abadan, Ayie ne Agyapade Di)",
+      "content": "Akanfoɔ wɔ amammere a ɛhyɛ asetena mu den: Abadan/Dintoɔ (naming ceremony — nnanson akyi), Awade (marriage — tiri nsa), Ayie (funeral rites), ne Agyapade di (matrilineal inheritance)."
+    },
+    {
+      "id": 9,
+      "level": "SHS 3",
+      "title": "Amammere II (Akyiwade, Ntam, Ahennie ne Adinkra Nsɛnkyerɛnne)",
+      "content": "Ahennie (chieftaincy) ne ɔman mpanyimfoɔ na wɔdi atɛn wɔ fie. Adinkra nsɛnkyerɛnne kura nyansa: 'Gye Nyame' (Onyankopɔn tumi), 'Sankɔfa' (sua tete nsɛm), 'Funtunfunefu-Denkyemfunefu' (baakoyɛ wɔ nsonoe mu)."
+    },
+    {
+      "id": 10,
+      "level": "SHS 3",
+      "title": "Kasadwini a Wɔatwerɛ (Written Literature: Prose, Drama, Poetry)",
+      "content": "WASSCE Paper 2 sɔ osuani no nimdeɛ wɔ nwoma a wɔapaw (set books: Prose, Drama, Poetry) ne Akan amammere mu. Twerɛ mmuaeɛ a ɛfa nhwɛso (evidence) fi nwoma no mu."
+    }
+  ],
+  "practice_questions": [
+    {
+      "q": "Kyerɛ nsonsonoeɛ a ɛda 'ɛ' ne 'e' ntam wɔ Asante Twi mu, na ma nhwɛso baako-baako. (4 marks)",
+      "marking_guide": "Mmuaeɛ: 'e' yɛ +ATR (sɛnea ɛwɔ 'fie' [house]) na 'ɛ' yɛ -ATR (sɛnea ɛwɔ 'fɛ' [beauty]). Sɛ wosesa akyerɛwde yi a, asɛmfua no ntease sesa."
+    },
+    {
+      "q": "Kyerɛ ase kɔ Asante Twi mu (Translate into Asante Twi): 'Good education helps young people build a better future for Ghana.' (4 marks)",
+      "marking_guide": "Mmuaeɛ: 'Adesua pa boa mmabunu ma wɔsiesie daakye pa ma Ghana.'"
+    },
+    {
+      "q": "Kyerɛ mmɛ yi mu nteaseɛ: 'Sɛ wo werɛ fi na wosan kɔfa a, yɛnkyi.' (4 marks)",
+      "marking_guide": "Mmuaeɛ: Ɛkyerɛ sɛ ɛnyɛ bɔne sɛ wobɛsan akɔsua anaa woakɔfa biribi pa a wagyaw wɔ akyi (Sankɔfa nyansa)."
+    },
+    {
+      "q": "Fa Serial Verb Construction (adeyɛ abien anaa deɛ ɛboro saa) twerɛ Asante Twi asɛm baako. (2 marks)",
+      "marking_guide": "Mmuaeɛ: 'Ama kɔɔ dwam kɔtɔɔ nneɛma baa fie.' (adeyɛ: kɔɔ, kɔtɔɔ, baa)."
+    },
+    {
+      "q": "Kyerɛ Adinkra nsɛnkyerɛnne yi mu baasa nteaseɛ: Gye Nyame, Sankɔfa, Obi Nka Bi. (6 marks)",
+      "marking_guide": "Mmuaeɛ: Gye Nyame = Onyankopɔn tumi/ɔsoro hene; Sankɔfa = sua tete nsɛm na fa yɛ adwuma; Obi Nka Bi = asomdwoe ne baakoyɛ (peace and harmony)."
+    }
+  ]
+}

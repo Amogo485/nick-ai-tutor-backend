@@ -1,0 +1,143 @@
+{
+  "batch_number": "005",
+  "country": "Ghana",
+  "education_level": "Senior High School",
+  "class": "SHS 3",
+  "examination": "WASSCE",
+  "curriculum_reference": "NaCCA / WAEC",
+  "subject": "Core Mathematics",
+  "content_label": "verified_educational_resource",
+  "topics_count": 26,
+  "topics": [
+    {
+      "topic_number": 1,
+      "title": "Differentiation",
+      "status": "saved"
+    },
+    {
+      "topic_number": 2,
+      "title": "Stationary Points",
+      "status": "saved"
+    },
+    {
+      "topic_number": 3,
+      "title": "Integration",
+      "status": "saved"
+    },
+    {
+      "topic_number": 4,
+      "title": "Advanced Quadratic Functions",
+      "status": "saved"
+    },
+    {
+      "topic_number": 5,
+      "title": "Polynomials",
+      "status": "saved"
+    },
+    {
+      "topic_number": 6,
+      "title": "Advanced Trigonometry",
+      "status": "saved"
+    },
+    {
+      "topic_number": 7,
+      "title": "Trigonometric Equations",
+      "status": "saved"
+    },
+    {
+      "topic_number": 8,
+      "title": "Circle Geometry",
+      "status": "saved"
+    },
+    {
+      "topic_number": 9,
+      "title": "Coordinate Geometry",
+      "status": "saved"
+    },
+    {
+      "topic_number": 10,
+      "title": "Vectors and Transformations",
+      "status": "saved"
+    },
+    {
+      "topic_number": 11,
+      "title": "Matrices",
+      "status": "saved"
+    },
+    {
+      "topic_number": 12,
+      "title": "Statistics and Data Analysis",
+      "status": "saved"
+    },
+    {
+      "topic_number": 13,
+      "title": "Advanced Probability",
+      "status": "saved"
+    },
+    {
+      "topic_number": 14,
+      "title": "Bearings, Distances and Heights",
+      "status": "saved"
+    },
+    {
+      "topic_number": 15,
+      "title": "Spherical Geometry",
+      "status": "saved"
+    },
+    {
+      "topic_number": 16,
+      "title": "Advanced Mensuration",
+      "status": "saved"
+    },
+    {
+      "topic_number": 17,
+      "title": "Financial Mathematics",
+      "status": "saved"
+    },
+    {
+      "topic_number": 18,
+      "title": "Sequences and Series",
+      "status": "saved"
+    },
+    {
+      "topic_number": 19,
+      "title": "Linear Programming",
+      "status": "saved"
+    },
+    {
+      "topic_number": 20,
+      "title": "Sets and Venn Diagrams",
+      "status": "saved"
+    },
+    {
+      "topic_number": 21,
+      "title": "Logarithms and Indices",
+      "status": "saved"
+    },
+    {
+      "topic_number": 22,
+      "title": "Surds",
+      "status": "saved"
+    },
+    {
+      "topic_number": 23,
+      "title": "Functions and Graphs",
+      "status": "saved"
+    },
+    {
+      "topic_number": 24,
+      "title": "Examination Techniques",
+      "status": "saved"
+    },
+    {
+      "topic_number": 25,
+      "title": "WASSCE-Style Mock Examination",
+      "status": "saved"
+    },
+    {
+      "topic_number": 26,
+      "title": "AI Mathematics Teaching Behaviour",
+      "status": "saved"
+    }
+  ]
+}

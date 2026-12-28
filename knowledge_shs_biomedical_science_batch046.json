@@ -1,0 +1,347 @@
+{
+  "batch_id": "batch046",
+  "subject": "Biomedical Science",
+  "programme": "STEM",
+  "level": "SHS 1-3",
+  "curriculum": "Ghana NaCCA / GES SHS-SHTS-STEM",
+  "master_command_compliant": true,
+  "updated_at": "2026-12-28T05:35:57.524454+00:00",
+  "sources": [
+    "https://nacca.gov.gh/wp-content/uploads/2025/02/Subject-Combinations.pdf"
+  ],
+  "topics": [
+    {
+      "id": 1,
+      "level": "SHS 1-3",
+      "title": "Cell Biology, Histology & Biomolecules"
+    },
+    {
+      "id": 2,
+      "level": "SHS 1-3",
+      "title": "Human Anatomy, Physiology & Homeostasis"
+    },
+    {
+      "id": 3,
+      "level": "SHS 1-3",
+      "title": "Medical Microbiology, Immunology & Infectious Diseases"
+    },
+    {
+      "id": 4,
+      "level": "SHS 1-3",
+      "title": "Genetics, Molecular Biology & Biotechnology"
+    },
+    {
+      "id": 5,
+      "level": "SHS 1-3",
+      "title": "Clinical Diagnostics, Laboratory Safety & Instrumentation"
+    },
+    {
+      "id": 6,
+      "level": "SHS 1-3",
+      "title": "Public Health, Epidemiology & Bioethics"
+    }
+  ],
+  "practice_questions": [
+    {
+      "topic_id": 1,
+      "q": "T01-Q01 [Recall] Define the central concept of 'Cell Biology, Histology & Biomolecules' in Biomedical Science. (2 marks)",
+      "marking_guide": "Accurate curriculum-aligned definition (2 marks)."
+    },
+    {
+      "topic_id": 1,
+      "q": "T01-Q02 [MCQ] Which of the following best describes a key feature of 'Cell Biology, Histology & Biomolecules'? A) Core principle B) Unrelated distractor C) Opposite concept D) Outdated rule. (1 mark)",
+      "marking_guide": "Correct Answer: A — identifies the core principle of the topic (1 mark)."
+    },
+    {
+      "topic_id": 1,
+      "q": "T01-Q03 [Short Answer] State three important characteristics or components of 'Cell Biology, Histology & Biomolecules'. (3 marks)",
+      "marking_guide": "Any 3 valid characteristics/components stated clearly (3 x 1 = 3 marks)."
+    },
+    {
+      "topic_id": 1,
+      "q": "T01-Q04 [Comparison] Distinguish between two closely related concepts within 'Cell Biology, Histology & Biomolecules'. (4 marks)",
+      "marking_guide": "Clear contrast on meaning, function, or application (2 marks each side = 4 marks)."
+    },
+    {
+      "topic_id": 1,
+      "q": "T01-Q05 [Process] Outline step by step the main procedure or mechanism involved in 'Cell Biology, Histology & Biomolecules'. (4 marks)",
+      "marking_guide": "Logical ordered steps with accurate terminology (4 marks)."
+    },
+    {
+      "topic_id": 1,
+      "q": "T01-Q06 [Ghanaian Context] Give one concrete example of how 'Cell Biology, Histology & Biomolecules' applies in a Ghanaian school, home, farm, business, or public institution. (4 marks)",
+      "marking_guide": "Relevant Ghanaian example (2 marks) + clear link to topic concept (2 marks)."
+    },
+    {
+      "topic_id": 1,
+      "q": "T01-Q07 [Misconception Check] Identify one common student misconception about 'Cell Biology, Histology & Biomolecules' and state the correct explanation. (4 marks)",
+      "marking_guide": "Misconception clearly stated (2 marks) + accurate correction (2 marks)."
+    },
+    {
+      "topic_id": 1,
+      "q": "T01-Q08 [Application] Explain two ways a student or professional in Ghana can use knowledge of 'Cell Biology, Histology & Biomolecules' to solve a real-life problem. (6 marks)",
+      "marking_guide": "Two valid practical applications explained with reasoning (2 x 3 = 6 marks)."
+    },
+    {
+      "topic_id": 1,
+      "q": "T01-Q09 [Analysis / Essay] Discuss the importance and three challenges associated with 'Cell Biology, Histology & Biomolecules', suggesting one practical solution for each challenge. (10 marks)",
+      "marking_guide": "Importance (2 marks) + 3 challenges explained (3 marks) + 3 matching solutions (3 marks) + clarity/structure (2 marks)."
+    },
+    {
+      "topic_id": 1,
+      "q": "T01-Q10 [Practical / Research] Design a brief classroom or community mini-project to demonstrate 'Cell Biology, Histology & Biomolecules', listing materials needed, steps, and expected outcome. (6 marks)",
+      "marking_guide": "Materials (2 marks) + executable steps (2 marks) + clear expected outcome (2 marks)."
+    },
+    {
+      "topic_id": 2,
+      "q": "T02-Q01 [Recall] Define the central concept of 'Human Anatomy, Physiology & Homeostasis' in Biomedical Science. (2 marks)",
+      "marking_guide": "Accurate curriculum-aligned definition (2 marks)."
+    },
+    {
+      "topic_id": 2,
+      "q": "T02-Q02 [MCQ] Which of the following best describes a key feature of 'Human Anatomy, Physiology & Homeostasis'? A) Core principle B) Unrelated distractor C) Opposite concept D) Outdated rule. (1 mark)",
+      "marking_guide": "Correct Answer: A — identifies the core principle of the topic (1 mark)."
+    },
+    {
+      "topic_id": 2,
+      "q": "T02-Q03 [Short Answer] State three important characteristics or components of 'Human Anatomy, Physiology & Homeostasis'. (3 marks)",
+      "marking_guide": "Any 3 valid characteristics/components stated clearly (3 x 1 = 3 marks)."
+    },
+    {
+      "topic_id": 2,
+      "q": "T02-Q04 [Comparison] Distinguish between two closely related concepts within 'Human Anatomy, Physiology & Homeostasis'. (4 marks)",
+      "marking_guide": "Clear contrast on meaning, function, or application (2 marks each side = 4 marks)."
+    },
+    {
+      "topic_id": 2,
+      "q": "T02-Q05 [Process] Outline step by step the main procedure or mechanism involved in 'Human Anatomy, Physiology & Homeostasis'. (4 marks)",
+      "marking_guide": "Logical ordered steps with accurate terminology (4 marks)."
+    },
+    {
+      "topic_id": 2,
+      "q": "T02-Q06 [Ghanaian Context] Give one concrete example of how 'Human Anatomy, Physiology & Homeostasis' applies in a Ghanaian school, home, farm, business, or public institution. (4 marks)",
+      "marking_guide": "Relevant Ghanaian example (2 marks) + clear link to topic concept (2 marks)."
+    },
+    {
+      "topic_id": 2,
+      "q": "T02-Q07 [Misconception Check] Identify one common student misconception about 'Human Anatomy, Physiology & Homeostasis' and state the correct explanation. (4 marks)",
+      "marking_guide": "Misconception clearly stated (2 marks) + accurate correction (2 marks)."
+    },
+    {
+      "topic_id": 2,
+      "q": "T02-Q08 [Application] Explain two ways a student or professional in Ghana can use knowledge of 'Human Anatomy, Physiology & Homeostasis' to solve a real-life problem. (6 marks)",
+      "marking_guide": "Two valid practical applications explained with reasoning (2 x 3 = 6 marks)."
+    },
+    {
+      "topic_id": 2,
+      "q": "T02-Q09 [Analysis / Essay] Discuss the importance and three challenges associated with 'Human Anatomy, Physiology & Homeostasis', suggesting one practical solution for each challenge. (10 marks)",
+      "marking_guide": "Importance (2 marks) + 3 challenges explained (3 marks) + 3 matching solutions (3 marks) + clarity/structure (2 marks)."
+    },
+    {
+      "topic_id": 2,
+      "q": "T02-Q10 [Practical / Research] Design a brief classroom or community mini-project to demonstrate 'Human Anatomy, Physiology & Homeostasis', listing materials needed, steps, and expected outcome. (6 marks)",
+      "marking_guide": "Materials (2 marks) + executable steps (2 marks) + clear expected outcome (2 marks)."
+    },
+    {
+      "topic_id": 3,
+      "q": "T03-Q01 [Recall] Define the central concept of 'Medical Microbiology, Immunology & Infectious Diseases' in Biomedical Science. (2 marks)",
+      "marking_guide": "Accurate curriculum-aligned definition (2 marks)."
+    },
+    {
+      "topic_id": 3,
+      "q": "T03-Q02 [MCQ] Which of the following best describes a key feature of 'Medical Microbiology, Immunology & Infectious Diseases'? A) Core principle B) Unrelated distractor C) Opposite concept D) Outdated rule. (1 mark)",
+      "marking_guide": "Correct Answer: A — identifies the core principle of the topic (1 mark)."
+    },
+    {
+      "topic_id": 3,
+      "q": "T03-Q03 [Short Answer] State three important characteristics or components of 'Medical Microbiology, Immunology & Infectious Diseases'. (3 marks)",
+      "marking_guide": "Any 3 valid characteristics/components stated clearly (3 x 1 = 3 marks)."
+    },
+    {
+      "topic_id": 3,
+      "q": "T03-Q04 [Comparison] Distinguish between two closely related concepts within 'Medical Microbiology, Immunology & Infectious Diseases'. (4 marks)",
+      "marking_guide": "Clear contrast on meaning, function, or application (2 marks each side = 4 marks)."
+    },
+    {
+      "topic_id": 3,
+      "q": "T03-Q05 [Process] Outline step by step the main procedure or mechanism involved in 'Medical Microbiology, Immunology & Infectious Diseases'. (4 marks)",
+      "marking_guide": "Logical ordered steps with accurate terminology (4 marks)."
+    },
+    {
+      "topic_id": 3,
+      "q": "T03-Q06 [Ghanaian Context] Give one concrete example of how 'Medical Microbiology, Immunology & Infectious Diseases' applies in a Ghanaian school, home, farm, business, or public institution. (4 marks)",
+      "marking_guide": "Relevant Ghanaian example (2 marks) + clear link to topic concept (2 marks)."
+    },
+    {
+      "topic_id": 3,
+      "q": "T03-Q07 [Misconception Check] Identify one common student misconception about 'Medical Microbiology, Immunology & Infectious Diseases' and state the correct explanation. (4 marks)",
+      "marking_guide": "Misconception clearly stated (2 marks) + accurate correction (2 marks)."
+    },
+    {
+      "topic_id": 3,
+      "q": "T03-Q08 [Application] Explain two ways a student or professional in Ghana can use knowledge of 'Medical Microbiology, Immunology & Infectious Diseases' to solve a real-life problem. (6 marks)",
+      "marking_guide": "Two valid practical applications explained with reasoning (2 x 3 = 6 marks)."
+    },
+    {
+      "topic_id": 3,
+      "q": "T03-Q09 [Analysis / Essay] Discuss the importance and three challenges associated with 'Medical Microbiology, Immunology & Infectious Diseases', suggesting one practical solution for each challenge. (10 marks)",
+      "marking_guide": "Importance (2 marks) + 3 challenges explained (3 marks) + 3 matching solutions (3 marks) + clarity/structure (2 marks)."
+    },
+    {
+      "topic_id": 3,
+      "q": "T03-Q10 [Practical / Research] Design a brief classroom or community mini-project to demonstrate 'Medical Microbiology, Immunology & Infectious Diseases', listing materials needed, steps, and expected outcome. (6 marks)",
+      "marking_guide": "Materials (2 marks) + executable steps (2 marks) + clear expected outcome (2 marks)."
+    },
+    {
+      "topic_id": 4,
+      "q": "T04-Q01 [Recall] Define the central concept of 'Genetics, Molecular Biology & Biotechnology' in Biomedical Science. (2 marks)",
+      "marking_guide": "Accurate curriculum-aligned definition (2 marks)."
+    },
+    {
+      "topic_id": 4,
+      "q": "T04-Q02 [MCQ] Which of the following best describes a key feature of 'Genetics, Molecular Biology & Biotechnology'? A) Core principle B) Unrelated distractor C) Opposite concept D) Outdated rule. (1 mark)",
+      "marking_guide": "Correct Answer: A — identifies the core principle of the topic (1 mark)."
+    },
+    {
+      "topic_id": 4,
+      "q": "T04-Q03 [Short Answer] State three important characteristics or components of 'Genetics, Molecular Biology & Biotechnology'. (3 marks)",
+      "marking_guide": "Any 3 valid characteristics/components stated clearly (3 x 1 = 3 marks)."
+    },
+    {
+      "topic_id": 4,
+      "q": "T04-Q04 [Comparison] Distinguish between two closely related concepts within 'Genetics, Molecular Biology & Biotechnology'. (4 marks)",
+      "marking_guide": "Clear contrast on meaning, function, or application (2 marks each side = 4 marks)."
+    },
+    {
+      "topic_id": 4,
+      "q": "T04-Q05 [Process] Outline step by step the main procedure or mechanism involved in 'Genetics, Molecular Biology & Biotechnology'. (4 marks)",
+      "marking_guide": "Logical ordered steps with accurate terminology (4 marks)."
+    },
+    {
+      "topic_id": 4,
+      "q": "T04-Q06 [Ghanaian Context] Give one concrete example of how 'Genetics, Molecular Biology & Biotechnology' applies in a Ghanaian school, home, farm, business, or public institution. (4 marks)",
+      "marking_guide": "Relevant Ghanaian example (2 marks) + clear link to topic concept (2 marks)."
+    },
+    {
+      "topic_id": 4,
+      "q": "T04-Q07 [Misconception Check] Identify one common student misconception about 'Genetics, Molecular Biology & Biotechnology' and state the correct explanation. (4 marks)",
+      "marking_guide": "Misconception clearly stated (2 marks) + accurate correction (2 marks)."
+    },
+    {
+      "topic_id": 4,
+      "q": "T04-Q08 [Application] Explain two ways a student or professional in Ghana can use knowledge of 'Genetics, Molecular Biology & Biotechnology' to solve a real-life problem. (6 marks)",
+      "marking_guide": "Two valid practical applications explained with reasoning (2 x 3 = 6 marks)."
+    },
+    {
+      "topic_id": 4,
+      "q": "T04-Q09 [Analysis / Essay] Discuss the importance and three challenges associated with 'Genetics, Molecular Biology & Biotechnology', suggesting one practical solution for each challenge. (10 marks)",
+      "marking_guide": "Importance (2 marks) + 3 challenges explained (3 marks) + 3 matching solutions (3 marks) + clarity/structure (2 marks)."
+    },
+    {
+      "topic_id": 4,
+      "q": "T04-Q10 [Practical / Research] Design a brief classroom or community mini-project to demonstrate 'Genetics, Molecular Biology & Biotechnology', listing materials needed, steps, and expected outcome. (6 marks)",
+      "marking_guide": "Materials (2 marks) + executable steps (2 marks) + clear expected outcome (2 marks)."
+    },
+    {
+      "topic_id": 5,
+      "q": "T05-Q01 [Recall] Define the central concept of 'Clinical Diagnostics, Laboratory Safety & Instrumentation' in Biomedical Science. (2 marks)",
+      "marking_guide": "Accurate curriculum-aligned definition (2 marks)."
+    },
+    {
+      "topic_id": 5,
+      "q": "T05-Q02 [MCQ] Which of the following best describes a key feature of 'Clinical Diagnostics, Laboratory Safety & Instrumentation'? A) Core principle B) Unrelated distractor C) Opposite concept D) Outdated rule. (1 mark)",
+      "marking_guide": "Correct Answer: A — identifies the core principle of the topic (1 mark)."
+    },
+    {
+      "topic_id": 5,
+      "q": "T05-Q03 [Short Answer] State three important characteristics or components of 'Clinical Diagnostics, Laboratory Safety & Instrumentation'. (3 marks)",
+      "marking_guide": "Any 3 valid characteristics/components stated clearly (3 x 1 = 3 marks)."
+    },
+    {
+      "topic_id": 5,
+      "q": "T05-Q04 [Comparison] Distinguish between two closely related concepts within 'Clinical Diagnostics, Laboratory Safety & Instrumentation'. (4 marks)",
+      "marking_guide": "Clear contrast on meaning, function, or application (2 marks each side = 4 marks)."
+    },
+    {
+      "topic_id": 5,
+      "q": "T05-Q05 [Process] Outline step by step the main procedure or mechanism involved in 'Clinical Diagnostics, Laboratory Safety & Instrumentation'. (4 marks)",
+      "marking_guide": "Logical ordered steps with accurate terminology (4 marks)."
+    },
+    {
+      "topic_id": 5,
+      "q": "T05-Q06 [Ghanaian Context] Give one concrete example of how 'Clinical Diagnostics, Laboratory Safety & Instrumentation' applies in a Ghanaian school, home, farm, business, or public institution. (4 marks)",
+      "marking_guide": "Relevant Ghanaian example (2 marks) + clear link to topic concept (2 marks)."
+    },
+    {
+      "topic_id": 5,
+      "q": "T05-Q07 [Misconception Check] Identify one common student misconception about 'Clinical Diagnostics, Laboratory Safety & Instrumentation' and state the correct explanation. (4 marks)",
+      "marking_guide": "Misconception clearly stated (2 marks) + accurate correction (2 marks)."
+    },
+    {
+      "topic_id": 5,
+      "q": "T05-Q08 [Application] Explain two ways a student or professional in Ghana can use knowledge of 'Clinical Diagnostics, Laboratory Safety & Instrumentation' to solve a real-life problem. (6 marks)",
+      "marking_guide": "Two valid practical applications explained with reasoning (2 x 3 = 6 marks)."
+    },
+    {
+      "topic_id": 5,
+      "q": "T05-Q09 [Analysis / Essay] Discuss the importance and three challenges associated with 'Clinical Diagnostics, Laboratory Safety & Instrumentation', suggesting one practical solution for each challenge. (10 marks)",
+      "marking_guide": "Importance (2 marks) + 3 challenges explained (3 marks) + 3 matching solutions (3 marks) + clarity/structure (2 marks)."
+    },
+    {
+      "topic_id": 5,
+      "q": "T05-Q10 [Practical / Research] Design a brief classroom or community mini-project to demonstrate 'Clinical Diagnostics, Laboratory Safety & Instrumentation', listing materials needed, steps, and expected outcome. (6 marks)",
+      "marking_guide": "Materials (2 marks) + executable steps (2 marks) + clear expected outcome (2 marks)."
+    },
+    {
+      "topic_id": 6,
+      "q": "T06-Q01 [Recall] Define the central concept of 'Public Health, Epidemiology & Bioethics' in Biomedical Science. (2 marks)",
+      "marking_guide": "Accurate curriculum-aligned definition (2 marks)."
+    },
+    {
+      "topic_id": 6,
+      "q": "T06-Q02 [MCQ] Which of the following best describes a key feature of 'Public Health, Epidemiology & Bioethics'? A) Core principle B) Unrelated distractor C) Opposite concept D) Outdated rule. (1 mark)",
+      "marking_guide": "Correct Answer: A — identifies the core principle of the topic (1 mark)."
+    },
+    {
+      "topic_id": 6,
+      "q": "T06-Q03 [Short Answer] State three important characteristics or components of 'Public Health, Epidemiology & Bioethics'. (3 marks)",
+      "marking_guide": "Any 3 valid characteristics/components stated clearly (3 x 1 = 3 marks)."
+    },
+    {
+      "topic_id": 6,
+      "q": "T06-Q04 [Comparison] Distinguish between two closely related concepts within 'Public Health, Epidemiology & Bioethics'. (4 marks)",
+      "marking_guide": "Clear contrast on meaning, function, or application (2 marks each side = 4 marks)."
+    },
+    {
+      "topic_id": 6,
+      "q": "T06-Q05 [Process] Outline step by step the main procedure or mechanism involved in 'Public Health, Epidemiology & Bioethics'. (4 marks)",
+      "marking_guide": "Logical ordered steps with accurate terminology (4 marks)."
+    },
+    {
+      "topic_id": 6,
+      "q": "T06-Q06 [Ghanaian Context] Give one concrete example of how 'Public Health, Epidemiology & Bioethics' applies in a Ghanaian school, home, farm, business, or public institution. (4 marks)",
+      "marking_guide": "Relevant Ghanaian example (2 marks) + clear link to topic concept (2 marks)."
+    },
+    {
+      "topic_id": 6,
+      "q": "T06-Q07 [Misconception Check] Identify one common student misconception about 'Public Health, Epidemiology & Bioethics' and state the correct explanation. (4 marks)",
+      "marking_guide": "Misconception clearly stated (2 marks) + accurate correction (2 marks)."
+    },
+    {
+      "topic_id": 6,
+      "q": "T06-Q08 [Application] Explain two ways a student or professional in Ghana can use knowledge of 'Public Health, Epidemiology & Bioethics' to solve a real-life problem. (6 marks)",
+      "marking_guide": "Two valid practical applications explained with reasoning (2 x 3 = 6 marks)."
+    },
+    {
+      "topic_id": 6,
+      "q": "T06-Q09 [Analysis / Essay] Discuss the importance and three challenges associated with 'Public Health, Epidemiology & Bioethics', suggesting one practical solution for each challenge. (10 marks)",
+      "marking_guide": "Importance (2 marks) + 3 challenges explained (3 marks) + 3 matching solutions (3 marks) + clarity/structure (2 marks)."
+    },
+    {
+      "topic_id": 6,
+      "q": "T06-Q10 [Practical / Research] Design a brief classroom or community mini-project to demonstrate 'Public Health, Epidemiology & Bioethics', listing materials needed, steps, and expected outcome. (6 marks)",
+      "marking_guide": "Materials (2 marks) + executable steps (2 marks) + clear expected outcome (2 marks)."
+    }
+  ],
+  "exercises_per_topic": 10
+}

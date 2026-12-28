@@ -1,0 +1,33 @@
+{
+  "batch_number": "010",
+  "country": "Ghana",
+  "education_level": "Senior High School",
+  "class": "SHS 1–3",
+  "subject": "Integrated Science",
+  "curriculum_reference": "Ghana NaCCA / WASSCE Integrated Science (expanded study notes)",
+  "content_label": "supplementary_learning_material",
+  "total_practice_questions": 30,
+  "forms": {
+    "SHS 1": {
+      "topics": [
+        "Cells, Tissues, Organs & Microscopy",
+        "The Human Digestive System & Enzymes"
+      ],
+      "practice_questions_count": 10
+    },
+    "SHS 2": {
+      "topics": [
+        "The Human Heart & Double Circulatory System",
+        "Electricity, Ohm's Law & Circuit Analysis"
+      ],
+      "practice_questions_count": 10
+    },
+    "SHS 3": {
+      "topics": [
+        "Reproduction in Flowering Plants",
+        "Acids, Bases, Salts & Introductory Genetics"
+      ],
+      "practice_questions_count": 10
+    }
+  }
+}

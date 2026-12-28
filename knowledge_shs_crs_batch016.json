@@ -1,0 +1,101 @@
+{
+  "batch_id": "batch016",
+  "title": "SHS 1–3 Christian Religious Studies (CRS) — Complete Online-Verified Notes",
+  "subject": "Christian Religious Studies (CRS)",
+  "level": "SHS 1-3",
+  "country": "Ghana",
+  "curriculum_reference": "NaCCA / GES SHS CRS Syllabus & WAEC WASSCE CRS Syllabus (Ghana)",
+  "online_verified": true,
+  "sources": [
+    "https://curriculumresources.edu.gh/wp-content/uploads/2025/07/Christian-Religious-Studies-Curriculum.pdf",
+    "https://waecsyllabus.com/christian-religious-studies/",
+    "https://www.scribd.com/document/731871698/WASSCE-WAEC-Christian-Religious-Studies-Syllabus"
+  ],
+  "prepared_for": "SMART TEACHER AND STUDENT ASSISTANCE (Nick AI Tutor Knowledge Base)",
+  "visual_references": [
+    {
+      "title": "Ancient Israel & Palestine Map",
+      "ref": "image_agent_tag_4451322854467866180"
+    },
+    {
+      "title": "Moses & the Ten Commandments at Sinai",
+      "ref": "image_agent_tag_4451322854467862746"
+    },
+    {
+      "title": "Dead Sea Scrolls Manuscript",
+      "ref": "image_agent_tag_4451322854467865918"
+    },
+    {
+      "title": "Paul's Missionary Journeys Map",
+      "ref": "image_agent_tag_4451322854467865325"
+    }
+  ],
+  "exam_scheme": {
+    "Paper_1": "50 multiple-choice objective questions (60 minutes, 40 marks).",
+    "Paper_2": "Essay paper — Sections A (OT, 4 Qs), B (Synoptic Gospels, 4 Qs), C (Acts, James & 1 Peter, 2 Qs). Answer 4 questions (at least 1 from each section, 4th from A or B) for 60 marks.",
+    "note": "May not be taken with Islamic Religious Studies. Standard text: Revised Standard Version (RSV)."
+  },
+  "topic_checklist": [
+    "1. Section A (OT): Creation, the Fall & Cain and Abel (Gen 1–4)",
+    "2. Section A (OT): God's Covenant — Abraham, Israel (Sinai) & the New Covenant",
+    "3. Section A (OT): Leadership Roles — Joseph, Moses, Joshua, Deborah & Gideon",
+    "4. Section A (OT): Parental Responsibility, Obedience & Monarchy (Eli, Samuel, Saul, David, Solomon)",
+    "5. Section A (OT): Supremacy of God, Greed, Apostasy & Reform (Elijah, Ahab, Gehazi, Manasseh, Josiah)",
+    "6. Section A (OT): Concern for One's Nation, Faith & Prophecy (Ezra, Nehemiah, Daniel, Amos, Hosea, Isaiah, Jeremiah, Ezekiel)",
+    "7. Section B (Synoptic Gospels): Birth, Baptism, Temptation, Miracles & Parables of Jesus",
+    "8. Section B (Synoptic Gospels): Religious Sects, Conflicts, Great Confession, Passion & Resurrection",
+    "9. Section C (Acts of the Apostles): Ascension, Pentecost, Early Church, Stephen, Saul's Conversion & Missionary Journeys",
+    "10. Section C (Epistles): Themes from James (Faith & Works, Impartiality, Prayer) & 1 Peter (Good Citizenship, Suffering, Christian Living)"
+  ],
+  "sections": {
+    "Section_A_Old_Testament": {
+      "creation_and_fall": "Gen 1–2:4a (priestly orderly creation in 6 days, rest on 7th) vs. Gen 2:4b–25 (Yahwist anthropomorphic creation of Adam & Eve in Eden). The Fall (Gen 3) shows disobedience breaking fellowship with God, bringing shame, pain, hard labour, and expulsion. Cain & Abel (Gen 4) highlights jealousy, anger management, and moral responsibility.",
+      "covenants": "Abraham (Gen 12, 17, 21): land, nationhood, blessing, circumcision. Israel at Sinai (Exod 19–20, 24): conditional covenant sealed by blood and the Ten Commandments (Decalogue). New Covenant (Jer 31:31–34; Ezek 36:24–28): law written on hearts, personal knowledge of God, forgiveness of sins.",
+      "leadership": "Joseph (Gen 37, 41, 45: integrity, forgiveness, administrative wisdom), Moses (Exod 1–14, 32: humility, intercession, courage), Joshua (Num 27, Josh 1: obedience, courage), Deborah (Judg 4: decisive female leadership), Gideon (Judg 6–8: faith over numbers).",
+      "monarchy_and_parenting": "Eli & Samuel (1 Sam 2–4, 7–8) show consequences of failing to discipline children. Saul (1 Sam 13, 15, 31) lost kingship through impatience and selective obedience. David (1 Sam 26; 2 Sam 11–12) demonstrated submission to God's will, genuine repentance, and forgiveness. Solomon (1 Kings 3, 8, 11) exhibited wisdom but fell into idolatry/forced labour, leading to Rehoboam's split (1 Kings 12).",
+      "prophets_and_exile": "Elijah vs. Baal at Mt. Carmel (1 Kings 18) proved God's supremacy. Ahab & Naboth (1 Kings 21) and Gehazi (2 Kings 5) warn against greed. Josiah reformed worship (2 Kings 22–23) unlike Manasseh (2 Kings 21). Nehemiah & Ezra rebuilt walls and faith after exile. Amos stressed social justice; Hosea stressed God's steadfast love."
+    },
+    "Section_B_Synoptic_Gospels": {
+      "definition": "Matthew (Jesus as Messiah/King for Jews), Mark (Jesus as Suffering Servant for Romans, shortest/fastest), and Luke (Jesus as Universal Saviour/Ideal Man for Gentiles). They share similar structure and wording (the Synoptic Problem).",
+      "institutions_and_sects": "Temple (central sacrifice in Jerusalem), Synagogue (local teaching/prayer), Sanhedrin (supreme Jewish council). Sects: Pharisees (strict oral & written Law, resurrection), Sadducees (priestly aristocracy, only Torah, no resurrection), Scribes (experts/teachers of the Law), Zealots (political revolutionaries).",
+      "ministry_and_passion": "Baptism & Temptation (Matt 3–4; Luke 3–4), Nature/Healing Miracles (Stilling the Storm, Feeding 5,000), Parables of the Kingdom (Sower, Mustard Seed), Great Confession & Transfiguration, Sabbath/Sinner conflicts, Gethsemane, Peter's Denial, Trials before Sanhedrin & Pilate, Crucifixion, Burial & Resurrection."
+    },
+    "Section_C_Acts_and_Epistles": {
+      "acts_of_the_apostles": "Ascension & Matthias replacing Judas (Acts 1). Pentecost & birth of the Church (Acts 2). Seven Deacons & Stephen's martyrdom (Acts 6–7). Conversion of Saul (Acts 9), Cornelius & Gentile mission (Acts 10–11). Paul's First Missionary Journey (Acts 13–14) & Council of Jerusalem resolving circumcision (Acts 15). Paul's further journeys to Rome.",
+      "james": "Faith without works is dead (James 2:14–26); impartiality against favouring the rich (James 2:1–13); effective persistent prayer (James 1:2–8; 5:13–18).",
+      "first_peter": "Good citizenship & obeying lawful authorities (1 Pet 2:13–17); holy living among non-Christians (1 Pet 2:1–25); humble leadership & interpersonal relationships (1 Pet 5:1–11)."
+    }
+  },
+  "ghanaian_application": "CRS lessons directly apply to Ghanaian public life: rejecting corruption/greed (like Ahab/Gehazi), promoting impartial justice (James 2), good citizenship (1 Peter 2: paying taxes, obeying laws, peaceful elections), and responsible parenting and leadership.",
+  "exam_questions_and_marking_guide": [
+    {
+      "type": "MCQ",
+      "question": "Which prophet is most closely associated with social justice and defending the poor?",
+      "options": [
+        "A. Hosea",
+        "B. Amos",
+        "C. Jonah",
+        "D. Nahum"
+      ],
+      "answer": "B",
+      "explanation": "Amos condemned oppression of the poor, bribery, and empty religious rituals in Israel (Amos 2, 4, 5)."
+    },
+    {
+      "type": "MCQ",
+      "question": "In the Synoptic Gospels, which Gospel portrays Jesus primarily as the Universal Saviour and compassionate friend of the marginalized?",
+      "options": [
+        "A. Matthew",
+        "B. Mark",
+        "C. Luke",
+        "D. John"
+      ],
+      "answer": "C",
+      "explanation": "Luke emphasizes Jesus' compassion for Gentiles, women, the poor, and outcasts."
+    },
+    {
+      "type": "Essay",
+      "question": "Describe the Council of Jerusalem (Acts 15) and state three lessons modern Ghanaian churches can learn from it. (15 marks)",
+      "marking_guide": "Background & debate over circumcision for Gentiles (5 marks). Decision by Peter, Paul, Barnabas & James — Gentiles freed from circumcision, advised to abstain from idol food, blood, strangled animals & unchastity (4 marks). Three modern lessons (6 marks): resolving disputes through dialogue, unity in diversity, respecting consensus leadership."
+    }
+  ]
+}

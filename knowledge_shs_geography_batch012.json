@@ -1,0 +1,207 @@
+{
+  "batch_id": "BATCH_012",
+  "title": "SHS 1\u20133 Complete Geography Notes & Practice Bank",
+  "subject": "Geography",
+  "level": "SHS 1\u20133",
+  "country": "Ghana",
+  "curriculum_reference": "Ghana NaCCA / WAEC WASSCE Geography Syllabus Alignment",
+  "verification_status": "supplementary_learning_material",
+  "prepared_for": "Smart Teacher and Student Assistance \u2013 Nick AI Tutor (By Sir Nick)",
+  "forms": [
+    {
+      "form": "SHS 1",
+      "topics": [
+        {
+          "topic_number": 1,
+          "title": "Elements of Map Reading & Scale",
+          "key_concepts": [
+            "Map essentials: Title, Key/Legend, Scale, North Arrow (Compass), Grid/Coordinates, and Border.",
+            "Types of scale: Statement (1 cm to 1 km), Representative Fraction / Ratio (1:50,000), and Linear scale bar.",
+            "Contour lines join points of equal elevation above sea level. Closely spaced contours = steep slope; widely spaced = gentle slope; concentric circles = hill/knoll; V-shape pointing uphill = valley."
+          ],
+          "worked_example": "On a 1:50,000 map, 1 cm represents 50,000 cm = 500 m = 0.5 km. A road measuring 6 cm on the map is 6 \u00d7 0.5 km = 3 km on the ground.",
+          "practice_questions": [
+            {
+              "q": "On a 1:100,000 map, what is the actual ground distance for a map length of 4 cm?",
+              "a": "4 \u00d7 100,000 cm = 400,000 cm = 4 km."
+            }
+          ]
+        },
+        {
+          "topic_number": 2,
+          "title": "The Solar System, Earth's Shape, Rotation & Revolution",
+          "key_concepts": [
+            "Rotation (24 hours, west to east): causes day and night, apparent movement of the sun, deflection of winds/currents (Coriolis effect), and time zones (15\u00b0 longitude = 1 hour).",
+            "Revolution (365\u00bc days around the Sun with 23.5\u00b0 axial tilt): causes seasons and varying lengths of day and night."
+          ],
+          "worked_example": "Accra is at 0\u00b0 longitude (GMT). A city at 30\u00b0E is 30 \u00f7 15 = 2 hours ahead of Accra.",
+          "practice_questions": [
+            {
+              "q": "If it is 12:00 noon at Greenwich (0\u00b0), what time is it at 45\u00b0W?",
+              "a": "45\u00b0 \u00f7 15\u00b0 = 3 hours behind GMT \u21d2 9:00 a.m."
+            }
+          ]
+        },
+        {
+          "topic_number": 3,
+          "title": "Rocks & The Rock Cycle",
+          "key_concepts": [
+            "Igneous rocks: formed from cooling magma/lava (e.g., granite = intrusive, basalt = extrusive).",
+            "Sedimentary rocks: formed from compacted sediments/fossils (e.g., sandstone, limestone, shale).",
+            "Metamorphic rocks: formed when heat and pressure alter existing rocks (e.g., limestone \u2192 marble, shale \u2192 slate)."
+          ],
+          "practice_questions": [
+            {
+              "q": "Name one example each of igneous, sedimentary, and metamorphic rock.",
+              "a": "Igneous: granite (or basalt). Sedimentary: sandstone (or limestone). Metamorphic: marble (or slate)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "SHS 2",
+      "topics": [
+        {
+          "topic_number": 1,
+          "title": "Weathering, Mass Wasting & River Landforms",
+          "key_concepts": [
+            "Weathering breaks rock in situ: physical/mechanical (freeze-thaw, exfoliation), chemical (carbonation, oxidation), and biological (plant roots).",
+            "River courses: Upper (vertical erosion, V-shaped valleys, waterfalls), Middle (meanders, river cliffs, slip-off slopes), Lower (floodplains, oxbow lakes, levees, deltas)."
+          ],
+          "practice_questions": [
+            {
+              "q": "How is an oxbow lake formed?",
+              "a": "A river meander narrows over time due to erosion on the outer banks; during a flood the river cuts across the narrow neck and deposits silt, isolating the curved loop as an oxbow lake."
+            }
+          ]
+        },
+        {
+          "topic_number": 2,
+          "title": "Weather, Climate & Vegetation Zones of Ghana",
+          "key_concepts": [
+            "Weather is short-term atmospheric conditions; climate is the average weather over 30+ years.",
+            "Elements & instruments: Temperature (thermometer), Rainfall (rain gauge), Pressure (barometer), Humidity (hygrometer), Wind speed (anemometer), Wind direction (wind vane).",
+            "Major vegetation zones of Ghana: Coastal scrub & grassland, Tropical rainforest (south-west), Semi-deciduous forest, Guinea savanna (largest \u2014 northern Ghana), and Sudan savanna (far north-east)."
+          ],
+          "practice_questions": [
+            {
+              "q": "Which vegetation zone covers the largest area of Ghana?",
+              "a": "Guinea savanna."
+            }
+          ]
+        },
+        {
+          "topic_number": 3,
+          "title": "Population, Settlement & Urbanization",
+          "key_concepts": [
+            "Settlement patterns: Nucleated/clustered (around water, markets, junctions), Linear (along roads/rivers), and Dispersed (scattered farmsteads).",
+            "Urbanization: rising share of population living in towns/cities driven by rural-urban migration and natural increase."
+          ],
+          "practice_questions": [
+            {
+              "q": "State two factors that favour a nucleated settlement pattern.",
+              "a": "Availability of a reliable water source and fertile farmland (or defence/security)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "SHS 3",
+      "topics": [
+        {
+          "topic_number": 1,
+          "title": "Regional Geography of Ghana (Relief, Drainage & Economy)",
+          "key_concepts": [
+            "Major relief features: Kwahu Scarp, Akwapim-Togo Ranges (Mount Afadja \u2014 highest peak), Gambaga Escarpment, and coastal plains.",
+            "Drainage: Volta River System (White, Black, and Oti tributaries forming Lake Volta), Pra, Ankobra, Tano, and Densu.",
+            "Key economic sectors: Agriculture (cocoa, maize, cassava, oil palm, timber), Mining (gold, bauxite, manganese, diamonds), Offshore oil & gas, and Services."
+          ],
+          "practice_questions": [
+            {
+              "q": "Name the three main tributaries that feed Ghana's Volta River system.",
+              "a": "White Volta, Black Volta, and Oti River."
+            }
+          ]
+        },
+        {
+          "topic_number": 2,
+          "title": "West Africa, Transport & Trade",
+          "key_concepts": [
+            "ECOWAS promotes regional trade, transport corridors (e.g., Lagos\u2013Abidjan corridor), and free movement.",
+            "Transport modes: Road (flexible, door-to-door), Rail (bulky freight inland), Sea/Ports (Tema, Takoradi \u2014 international trade), Air (fast, high-value/perishable goods)."
+          ],
+          "practice_questions": [
+            {
+              "q": "Name Ghana's two major deep-sea ports.",
+              "a": "Tema Port and Takoradi Port."
+            }
+          ]
+        },
+        {
+          "topic_number": 3,
+          "title": "Geographic Information Systems (GIS) & Environmental Conservation",
+          "key_concepts": [
+            "GIS captures, stores, analyzes, and displays spatial data in layers (elevation, roads, land use, rivers) for urban planning, disaster management, and agriculture.",
+            "Conservation methods: afforestation, sustainable mining enforcement, mangrove restoration, and protected national parks (e.g., Mole, Kakum)."
+          ],
+          "practice_questions": [
+            {
+              "q": "Give two practical uses of GIS in Ghana.",
+              "a": "Urban flood-risk mapping/drainage planning and monitoring deforestation or illegal mining."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "part2_complete_topics": [
+    {
+      "topic": "Statistical Mapping, Cross-Sections, Gradients & Fieldwork",
+      "key_points": [
+        "Dot maps, choropleth maps, proportional circles/symbols, bar/pie/line graphs.",
+        "Gradient = Vertical Interval (VI) / Horizontal Equivalent (HE) in the same unit (1:n).",
+        "Cross-sections plot contour intersections along a straight line A-B."
+      ]
+    },
+    {
+      "topic": "Internal Structure of the Earth",
+      "key_points": [
+        "Crust (continental sial / oceanic sima), Mantle (semi-solid, convection currents), Outer Core (liquid Fe-Ni, magnetic field), Inner Core (solid Fe-Ni)."
+      ]
+    },
+    {
+      "topic": "Plate Tectonics, Folding, Faulting, Earthquakes & Volcanoes",
+      "key_points": [
+        "Divergent (rift valleys, mid-ocean ridges), Convergent (fold mountains, trenches, volcanoes), Transform (earthquakes).",
+        "Folding: anticlines/synclines. Faulting: horsts/grabens."
+      ]
+    },
+    {
+      "topic": "Soil Formation, Soil Profiles & Conservation",
+      "key_points": [
+        "CLORPT factors: Climate, Organisms, Relief, Parent material, Time.",
+        "Horizons: O (organic), A (topsoil), E (leached), B (subsoil), C (parent material), R (bedrock).",
+        "Conservation: contour ploughing, terracing, mulching, strip cropping, afforestation."
+      ]
+    },
+    {
+      "topic": "Coastal Landforms (Erosion & Deposition)",
+      "key_points": [
+        "Erosional sequence: Sea Cave -> Sea Arch -> Sea Stack -> Stump.",
+        "Depositional: beach, spit, bar, lagoon (Korle, Keta), tombolo."
+      ]
+    },
+    {
+      "topic": "Karst, Arid/Desert, World Climates, Economic Geography & African Case Studies",
+      "key_points": [
+        "Karst: sinkholes, caves, stalactites, stalagmites.",
+        "Deserts: yardangs, mushroom rocks, deflation hollows, barchan/seif dunes.",
+        "World climates: Equatorial, Tropical Continental/Savanna, Hot Desert, Mediterranean, Temperate.",
+        "Economic: agriculture, industrial location, energy (hydro, thermal, solar, wind), tourism.",
+        "Case studies: Nile Valley, Niger Delta, East African Rift Valley."
+      ]
+    }
+  ]
+}

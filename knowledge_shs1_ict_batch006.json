@@ -1,0 +1,77 @@
+{
+  "batch_number": "006",
+  "country": "Ghana",
+  "education_level": "Senior High School",
+  "class": "SHS 1",
+  "curriculum_reference": "NaCCA / WASSCE",
+  "subject": "Information and Communications Technology (ICT)",
+  "content_label": "verified_educational_resource",
+  "topics_count": 13,
+  "topics": [
+    {
+      "topic_number": 1,
+      "title": "Introduction to Information and Communications Technology",
+      "status": "complete"
+    },
+    {
+      "topic_number": 2,
+      "title": "History and Development of Computers",
+      "status": "complete"
+    },
+    {
+      "topic_number": 3,
+      "title": "Types and Classification of Computers",
+      "status": "complete"
+    },
+    {
+      "topic_number": 4,
+      "title": "Computer Hardware",
+      "status": "complete"
+    },
+    {
+      "topic_number": 5,
+      "title": "Input Devices",
+      "status": "complete"
+    },
+    {
+      "topic_number": 6,
+      "title": "Output Devices",
+      "status": "complete"
+    },
+    {
+      "topic_number": 7,
+      "title": "The Central Processing Unit and the Computer Processing Cycle",
+      "status": "complete"
+    },
+    {
+      "topic_number": 8,
+      "title": "Computer Memory and Storage Devices",
+      "status": "complete"
+    },
+    {
+      "topic_number": 9,
+      "title": "Data Processing and the Information Processing Cycle",
+      "status": "complete"
+    },
+    {
+      "topic_number": 10,
+      "title": "Number Systems and Data Representation",
+      "status": "complete"
+    },
+    {
+      "topic_number": 11,
+      "title": "Computer Software",
+      "status": "complete"
+    },
+    {
+      "topic_number": 12,
+      "title": "File Management and Computer Operations",
+      "status": "complete"
+    },
+    {
+      "topic_number": 13,
+      "title": "Word Processing",
+      "status": "truncated_at_13.2_preparing_meeting"
+    }
+  ]
+}

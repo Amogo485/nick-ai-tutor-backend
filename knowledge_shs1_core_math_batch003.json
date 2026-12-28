@@ -1,0 +1,86 @@
+{
+  "batch_id": "003",
+  "country": "Ghana",
+  "curriculum": "SHS / WASSCE & NaCCA-Oriented",
+  "class_or_grade": "SHS 1",
+  "subject": "Core Mathematics",
+  "content_label": "verified_educational_resource",
+  "topics_count": 15,
+  "topics": [
+    {
+      "topic_number": 1,
+      "title": "Sets",
+      "status": "saved"
+    },
+    {
+      "topic_number": 2,
+      "title": "Number Bases",
+      "status": "saved"
+    },
+    {
+      "topic_number": 3,
+      "title": "Fractions and Decimals",
+      "status": "saved"
+    },
+    {
+      "topic_number": 4,
+      "title": "Indices and Logarithms",
+      "status": "saved"
+    },
+    {
+      "topic_number": 5,
+      "title": "Surds",
+      "status": "saved"
+    },
+    {
+      "topic_number": 6,
+      "title": "Algebraic Expressions",
+      "status": "saved"
+    },
+    {
+      "topic_number": 7,
+      "title": "Linear Equations and Inequalities",
+      "status": "saved"
+    },
+    {
+      "topic_number": 8,
+      "title": "Simultaneous Equations",
+      "status": "saved"
+    },
+    {
+      "topic_number": 9,
+      "title": "Quadratic Equations",
+      "status": "saved"
+    },
+    {
+      "topic_number": 10,
+      "title": "Ratio, Rates and Proportion",
+      "status": "saved"
+    },
+    {
+      "topic_number": 11,
+      "title": "Financial Mathematics",
+      "status": "saved"
+    },
+    {
+      "topic_number": 12,
+      "title": "Plane Geometry",
+      "status": "saved"
+    },
+    {
+      "topic_number": 13,
+      "title": "Mensuration",
+      "status": "saved"
+    },
+    {
+      "topic_number": 14,
+      "title": "Statistics",
+      "status": "saved"
+    },
+    {
+      "topic_number": 15,
+      "title": "Probability",
+      "status": "saved"
+    }
+  ]
+}

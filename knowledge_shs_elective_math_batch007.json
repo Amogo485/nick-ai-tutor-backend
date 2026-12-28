@@ -1,0 +1,137 @@
+{
+  "batch_id": "BATCH_007",
+  "title": "SHS 1–3 Complete Elective Mathematics Notes & Practice Bank (Expanded)",
+  "subject": "Elective Mathematics",
+  "level": "SHS 1–3",
+  "country": "Ghana",
+  "curriculum_reference": "Ghana NaCCA / WAEC WASSCE Elective Mathematics Syllabus Alignment",
+  "verification_status": "supplementary_learning_material",
+  "prepared_for": "Smart Teacher and Student Assistance – Nick AI Tutor (By Sir Nick)",
+  "forms": [
+    {
+      "form": "SHS 1",
+      "topics": [
+        {
+          "topic_number": 1,
+          "title": "Sets, Surds, Indices & Logarithms",
+          "key_concepts": [
+            "Surds: exact irrational roots (e.g., √2, √3). Simplify by extracting the largest square factor: √48 = 4√3.",
+            "Rationalising denominators: multiply numerator and denominator by the conjugate (a + √b) ↔ (a - √b).",
+            "Laws of indices: a^m · a^n = a^(m+n), a^m / a^n = a^(m-n), (a^m)^n = a^(mn), a^0 = 1, a^(-n) = 1/a^n.",
+            "Laws of logarithms: log(xy) = log x + log y, log(x/y) = log x - log y, log(x^k) = k log x."
+          ],
+          "worked_example": "Rationalise 4/(√5 - 1): multiply top and bottom by (√5 + 1) → 4(√5 + 1)/(5 - 1) = √5 + 1.",
+          "practice_questions": [
+            {"q": "Simplify √98 + √32 - √18.", "a": "7√2 + 4√2 - 3√2 = 8√2."},
+            {"q": "Solve 9^x = 27.", "a": "3^(2x) = 3^3 ⇒ 2x = 3 ⇒ x = 3/2."}
+          ]
+        },
+        {
+          "topic_number": 2,
+          "title": "Quadratic Functions, Polynomials & Partial Fractions",
+          "key_concepts": [
+            "Quadratic equation ax^2 + bx + c = 0; discriminant Δ = b^2 - 4ac (Δ > 0 two real roots, Δ = 0 equal roots, Δ < 0 complex/no real roots).",
+            "Sum of roots α + β = -b/a; product of roots αβ = c/a.",
+            "Remainder Theorem: when f(x) is divided by (x - a), remainder is f(a). Factor Theorem: (x - a) is a factor iff f(a) = 0."
+          ],
+          "worked_example": "Find the remainder when f(x) = x^3 - 4x^2 + x + 6 is divided by (x - 2): f(2) = 8 - 16 + 2 + 6 = 0 ⇒ (x - 2) is a factor.",
+          "practice_questions": [
+            {"q": "For 2x^2 - 5x + 3 = 0, find the sum and product of the roots.", "a": "α + β = 5/2, αβ = 3/2."}
+          ]
+        },
+        {
+          "topic_number": 3,
+          "title": "Sequences & Series (AP & GP)",
+          "key_concepts": [
+            "Arithmetic Progression (AP): T_n = a + (n - 1)d, S_n = (n/2)[2a + (n - 1)d].",
+            "Geometric Progression (GP): T_n = ar^(n-1), S_n = a(1 - r^n)/(1 - r) for r ≠ 1, and sum to infinity S_∞ = a/(1 - r) for |r| < 1."
+          ],
+          "practice_questions": [
+            {"q": "Find the sum to infinity of the GP 12 + 6 + 3 + ...", "a": "a = 12, r = 1/2 ⇒ S_∞ = 12/(1 - 1/2) = 24."}
+          ]
+        }
+      ]
+    },
+    {
+      "form": "SHS 2",
+      "topics": [
+        {
+          "topic_number": 1,
+          "title": "Coordinate Geometry (Lines & Circles)",
+          "key_concepts": [
+            "Distance: √[(x2 - x1)^2 + (y2 - y1)^2]; Midpoint: ((x1+x2)/2, (y1+y2)/2); Gradient m = (y2 - y1)/(x2 - x1).",
+            "Parallel lines: m1 = m2. Perpendicular lines: m1 · m2 = -1.",
+            "Circle equation: (x - a)^2 + (y - b)^2 = r^2, centre (a, b) and radius r."
+          ],
+          "practice_questions": [
+            {"q": "Find the gradient of a line perpendicular to y = 3x - 4.", "a": "m1 = 3 ⇒ m2 = -1/3."}
+          ]
+        },
+        {
+          "topic_number": 2,
+          "title": "Trigonometry & Identities",
+          "key_concepts": [
+            "Pythagorean identities: sin^2θ + cos^2θ = 1, 1 + tan^2θ = sec^2θ, 1 + cot^2θ = csc^2θ.",
+            "Compound angles: sin(A ± B) = sin A cos B ± cos A sin B; cos(A ± B) = cos A cos B ∓ sin A sin B.",
+            "Double angles: sin 2A = 2 sin A cos A; cos 2A = cos^2A - sin^2A = 2 cos^2A - 1 = 1 - 2 sin^2A."
+          ],
+          "practice_questions": [
+            {"q": "If sin A = 3/5 and A is acute, find sin 2A.", "a": "cos A = 4/5 ⇒ sin 2A = 2(3/5)(4/5) = 24/25."}
+          ]
+        },
+        {
+          "topic_number": 3,
+          "title": "Vectors & Matrices",
+          "key_concepts": [
+            "Magnitude of a = (x, y) is |a| = √(x^2 + y^2). Dot product: a · b = x1x2 + y1y2 = |a||b|cosθ.",
+            "Two vectors are perpendicular iff a · b = 0.",
+            "For 2×2 matrix M = [[a, b], [c, d]], det(M) = ad - bc, and M^(-1) = (1/det) [[d, -b], [-c, a]]."
+          ],
+          "practice_questions": [
+            {"q": "Find the determinant of [[4, 3], [2, 5]].", "a": "(4)(5) - (3)(2) = 20 - 6 = 14."}
+          ]
+        }
+      ]
+    },
+    {
+      "form": "SHS 3",
+      "topics": [
+        {
+          "topic_number": 1,
+          "title": "Differentiation & Applications",
+          "key_concepts": [
+            "Power rule: d/dx(ax^n) = anx^(n-1). Product rule: (uv)' = u'v + uv'. Quotient rule: (u/v)' = (u'v - uv')/v^2. Chain rule: dy/dx = (dy/du)(du/dx).",
+            "Stationary points occur where dy/dx = 0. Second derivative test: d^2y/dx^2 > 0 (local minimum), d^2y/dx^2 < 0 (local maximum)."
+          ],
+          "worked_example": "Differentiate y = (2x + 1)^4 using chain rule: dy/dx = 4(2x + 1)^3 · 2 = 8(2x + 1)^3.",
+          "practice_questions": [
+            {"q": "Find the stationary point of y = x^2 - 6x + 5 and classify it.", "a": "dy/dx = 2x - 6 = 0 ⇒ x = 3, y = -4. d^2y/dx^2 = 2 > 0 ⇒ local minimum at (3, -4)."}
+          ]
+        },
+        {
+          "topic_number": 2,
+          "title": "Integration & Area Under a Curve",
+          "key_concepts": [
+            "Indefinite integral: ∫ x^n dx = x^(n+1)/(n+1) + C (for n ≠ -1).",
+            "Definite integral: ∫_a^b f(x) dx = F(b) - F(a), used to compute area under a curve and volumes of revolution."
+          ],
+          "practice_questions": [
+            {"q": "Evaluate ∫_0^2 3x^2 dx.", "a": "[x^3]_0^2 = 8 - 0 = 8."}
+          ]
+        },
+        {
+          "topic_number": 3,
+          "title": "Probability, Permutations, Combinations & Statistics",
+          "key_concepts": [
+            "Permutations (order matters): nPr = n!/(n - r)!. Combinations (order does not matter): nCr = n!/[r!(n - r)!].",
+            "Binomial expansion: (a + b)^n = Σ nCr · a^(n-r) b^r.",
+            "Normal distribution empirical rule: ~68% within ±1σ, ~95% within ±2σ, ~99.7% within ±3σ."
+          ],
+          "practice_questions": [
+            {"q": "In how many ways can 3 students be selected from a group of 6?", "a": "6C3 = 6!/(3!3!) = 20 ways."}
+          ]
+        }
+      ]
+    }
+  ]
+}

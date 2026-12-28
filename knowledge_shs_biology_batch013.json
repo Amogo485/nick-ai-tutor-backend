@@ -1,0 +1,204 @@
+{
+  "batch_id": "BATCH_013",
+  "title": "SHS 1\u20133 Complete Biology Notes & Practice Bank",
+  "subject": "Biology",
+  "level": "SHS 1\u20133",
+  "country": "Ghana",
+  "curriculum_reference": "Ghana NaCCA / WAEC WASSCE Biology Syllabus Alignment",
+  "verification_status": "supplementary_learning_material",
+  "prepared_for": "Smart Teacher and Student Assistance \u2013 Nick AI Tutor (By Sir Nick)",
+  "topic_checklist": [
+    "1. Introduction to Biology & Scientific Method",
+    "2. Cell Structure, Organelles & Microscopy (Plant vs Animal)",
+    "3. Diffusion, Osmosis & Active Transport",
+    "4. Classification of Living Things (5 Kingdoms) & Ecology Basics",
+    "5. Biological Molecules & Enzymes",
+    "6. Cell Division (Mitosis & Meiosis)",
+    "7. Nutrition in Plants (Photosynthesis) & Animals (Digestive System)",
+    "8. Respiration (Aerobic & Anaerobic) & Gaseous Exchange",
+    "9. Transport in Plants (Xylem/Phloem) & Animals (Human Heart & Blood)",
+    "10. Excretion, Homeostasis & Nervous/Hormonal Coordination",
+    "11. Reproduction in Plants & Humans",
+    "12. Genetics, Heredity (Mendel), DNA & Variation",
+    "13. Evolution, Adaptation & Disease/Immunity"
+  ],
+  "forms": [
+    {
+      "form": "SHS 1",
+      "topics": [
+        {
+          "title": "Introduction to Biology & Scientific Method",
+          "key_points": [
+            "Biology is the scientific study of living organisms and their interactions with the environment (Greek: bios = life, logos = study).",
+            "Main branches: Botany (plants), Zoology (animals), Microbiology (microorganisms), Ecology (environment), Genetics (heredity), Anatomy/Physiology (structure and function).",
+            "Characteristics of living things (MRS GREN): Movement, Respiration, Sensitivity, Growth, Reproduction, Excretion, Nutrition.",
+            "Levels of organization: Cell \u2192 Tissue \u2192 Organ \u2192 Organ System \u2192 Organism \u2192 Population \u2192 Community \u2192 Ecosystem \u2192 Biosphere.",
+            "Scientific Method: Observation \u2192 Question \u2192 Hypothesis \u2192 Experiment (independent, dependent, controlled variables + control group) \u2192 Data Analysis \u2192 Conclusion."
+          ],
+          "practice_questions": [
+            {
+              "q": "What do the letters in MRS GREN stand for?",
+              "a": "Movement, Respiration, Sensitivity, Growth, Reproduction, Excretion, Nutrition."
+            },
+            {
+              "q": "Order from simplest to most complex: Organ, Cell, Organism, Tissue.",
+              "a": "Cell \u2192 Tissue \u2192 Organ \u2192 Organism."
+            },
+            {
+              "q": "Why include a control group in an experiment?",
+              "a": "To serve as a baseline for comparison confirming the independent variable caused the effect."
+            }
+          ]
+        },
+        {
+          "title": "Cell Structure, Organelles & Transport",
+          "key_points": [
+            "Animal cells: nucleus, cytoplasm, cell membrane, mitochondria, ribosomes.",
+            "Plant cells add: rigid cellulose cell wall, chloroplasts (photosynthesis), and a large permanent central vacuole.",
+            "Diffusion: passive movement down a concentration gradient. Osmosis: diffusion of water across a partially permeable membrane. Active transport: movement against a gradient using ATP."
+          ],
+          "practice_questions": [
+            {
+              "q": "Name three structures present in plant cells but absent in animal cells.",
+              "a": "Cell wall, chloroplasts, and large central vacuole."
+            }
+          ]
+        },
+        {
+          "title": "Classification & Ecology",
+          "key_points": [
+            "Five kingdoms: Prokaryotae (Monera), Protoctista, Fungi, Plantae, Animalia.",
+            "Binomial nomenclature: Genus species (e.g., Homo sapiens).",
+            "Food chain: Producer \u2192 Primary consumer \u2192 Secondary consumer \u2192 Decomposer. Only ~10% of energy transfers between trophic levels."
+          ],
+          "practice_questions": [
+            {
+              "q": "What is the role of decomposers in an ecosystem?",
+              "a": "They break down dead organic matter and recycle nutrients back into the soil."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "SHS 2",
+      "topics": [
+        {
+          "title": "Enzymes & Cell Division (Mitosis vs Meiosis)",
+          "key_points": [
+            "Enzymes are biological catalysts (proteins) that lower activation energy; denatured by extreme heat or pH.",
+            "Mitosis: produces 2 genetically identical diploid cells (growth and repair). Phases: Prophase \u2192 Metaphase \u2192 Anaphase \u2192 Telophase.",
+            "Meiosis: produces 4 genetically distinct haploid gametes (sexual reproduction)."
+          ],
+          "practice_questions": [
+            {
+              "q": "State two differences between mitosis and meiosis.",
+              "a": "Mitosis yields 2 identical diploid cells (for growth/repair); meiosis yields 4 genetically varied haploid gametes (for reproduction)."
+            }
+          ]
+        },
+        {
+          "title": "Photosynthesis & Human Digestion",
+          "key_points": [
+            "Photosynthesis: 6CO2 + 6H2O \u2014(light/chlorophyll)\u2192 C6H12O6 + 6O2.",
+            "Digestive enzymes: Amylase (starch \u2192 maltose), Protease/Pepsin (protein \u2192 amino acids), Lipase (lipids \u2192 fatty acids + glycerol)."
+          ],
+          "practice_questions": [
+            {
+              "q": "Write the balanced chemical equation for photosynthesis.",
+              "a": "6CO2 + 6H2O \u2192 C6H12O6 + 6O2 (in the presence of light and chlorophyll)."
+            }
+          ]
+        },
+        {
+          "title": "Respiration & Transport (Heart, Xylem & Phloem)",
+          "key_points": [
+            "Aerobic respiration: C6H12O6 + 6O2 \u2192 6CO2 + 6H2O + ATP.",
+            "Plants: Xylem transports water and minerals upward; Phloem translocates sugars both ways.",
+            "Human heart: 4 chambers (RA, RV, LA, LV). Right side pumps deoxygenated blood to lungs; left side pumps oxygenated blood to the body (double circulation)."
+          ],
+          "practice_questions": [
+            {
+              "q": "Why is the wall of the left ventricle thicker than the right ventricle?",
+              "a": "It must pump oxygenated blood at high pressure all around the entire body, whereas the right ventricle only pumps to the nearby lungs."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "SHS 3",
+      "topics": [
+        {
+          "title": "Excretion, Homeostasis & Coordination",
+          "key_points": [
+            "Excretory organs: Kidneys (urea, excess water/salts via nephrons), Lungs (CO2), Skin (sweat).",
+            "Homeostasis maintains constant internal conditions (temperature, blood glucose via insulin/glucagon, water balance via ADH).",
+            "Nervous system (fast, electrical via neurons) vs Endocrine system (slower, chemical via hormones in blood)."
+          ],
+          "practice_questions": [
+            {
+              "q": "Which hormone lowers blood glucose levels?",
+              "a": "Insulin (secreted by the pancreas)."
+            }
+          ]
+        },
+        {
+          "title": "Genetics, DNA, Variation & Evolution",
+          "key_points": [
+            "DNA is a double helix carrying genes made of nucleotides (A\u2013T, C\u2013G base pairing).",
+            "Monohybrid cross (Tt \u00d7 Tt): Genotype ratio 1 TT : 2 Tt : 1 tt; Phenotype ratio 3 tall : 1 short.",
+            "Natural selection (Darwin): variation \u2192 competition \u2192 survival of best adapted \u2192 passing on favourable alleles."
+          ],
+          "practice_questions": [
+            {
+              "q": "In a cross between two heterozygous tall pea plants (Tt \u00d7 Tt), what percentage of offspring will be short (tt)?",
+              "a": "25% (1 out of 4)."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "expanded_deep_dive_modules": [
+    {
+      "title": "Biological Molecules & Standard Food Tests",
+      "key_points": [
+        "Starch test (Iodine solution): turns blue-black if positive.",
+        "Reducing sugar test (Benedict's solution + heat): blue \u2192 green \u2192 yellow \u2192 brick-red precipitate.",
+        "Protein test (Biuret reagent): turns violet/purple.",
+        "Lipid test (Ethanol emulsion): forms a milky white emulsion."
+      ]
+    },
+    {
+      "title": "The Nephron & Kidney Excretion",
+      "key_points": [
+        "Ultrafiltration occurs in the glomerulus/Bowman's capsule under high pressure.",
+        "Selective reabsorption reclaims all glucose, amino acids, and needed water/ions in the proximal convoluted tubule and loop of Henle.",
+        "ADH (antidiuretic hormone) controls water permeability in the collecting duct."
+      ]
+    },
+    {
+      "title": "Sexual Reproduction in Flowering Plants",
+      "key_points": [
+        "Male (stamen): anther (pollen) + filament.",
+        "Female (carpel/pistil): stigma (sticky pollen receiver), style, ovary (contains ovules).",
+        "Pollination (self/cross, wind/insect) \u2192 fertilization \u2192 ovule becomes seed, ovary becomes fruit."
+      ]
+    },
+    {
+      "title": "Carbon & Nitrogen Cycles",
+      "key_points": [
+        "Carbon cycle: photosynthesis removes CO2; respiration, decomposition, and combustion return CO2.",
+        "Nitrogen cycle: nitrogen fixation (Rhizobium in legume root nodules / lightning) \u2192 nitrification \u2192 assimilation \u2192 denitrification."
+      ]
+    },
+    {
+      "title": "DNA Replication, Protein Synthesis & Immunity",
+      "key_points": [
+        "DNA \u2192 transcription (mRNA in nucleus) \u2192 translation (ribosomes assemble amino acids into protein).",
+        "Active immunity: body produces its own antibodies (infection or vaccination). Passive immunity: ready-made antibodies received (e.g., breast milk, antivenom)."
+      ]
+    }
+  ]
+}

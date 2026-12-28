@@ -1,0 +1,233 @@
+{
+  "batch_id": "BATCH_011",
+  "title": "SHS 1–3 Complete ICT Study Notes & Practice Bank",
+  "subject": "Information and Communications Technology (ICT)",
+  "level": "SHS 1–3",
+  "country": "Ghana",
+  "curriculum_reference": "Ghana NaCCA / WAEC WASSCE ICT Syllabus Alignment",
+  "verification_status": "supplementary_learning_material",
+  "prepared_for": "Smart Teacher and Student Assistance – Nick AI Tutor (By Sir Nick)",
+  "forms": [
+    {
+      "form": "SHS 1",
+      "topics": [
+        {
+          "topic_number": 1,
+          "title": "Introduction to ICT & Computer Systems",
+          "key_concepts": [
+            "ICT (Information and Communications Technology) encompasses electronic tools used to collect, process, store, retrieve, and communicate information.",
+            "Core components of a computer system: Hardware (physical parts), Software (instructions/programs), Peopleware (users), Data, and Procedures.",
+            "The Information Processing Cycle: Input → Processing → Output → Storage → Communication."
+          ],
+          "worked_example": "When typing an essay in Microsoft Word, the keyboard provides Input, the CPU handles Processing, the monitor displays Output, and saving to a flash drive performs Storage.",
+          "practice_questions": [
+            {
+              "q": "List the four main stages of the Information Processing Cycle in order.",
+              "a": "Input, Processing, Output, and Storage."
+            },
+            {
+              "q": "Differentiate between data and information with one example each.",
+              "a": "Data is raw, unprocessed facts (e.g., 72, 65, 80). Information is processed data with meaning (e.g., 'The class average score is 72.3%')."
+            }
+          ]
+        },
+        {
+          "topic_number": 2,
+          "title": "Computer Hardware & Software",
+          "key_concepts": [
+            "Input devices: keyboard, mouse, scanner, microphone, webcam, barcode reader.",
+            "Processing unit (CPU): ALU (Arithmetic Logic Unit), CU (Control Unit), and Registers.",
+            "Memory: RAM (volatile, temporary) vs. ROM (non-volatile, permanent boot instructions).",
+            "Output devices: monitor, printer (inkjet, laser), speakers, projector.",
+            "Secondary storage: HDD, SSD, USB flash drive, optical discs (CD/DVD).",
+            "Software types: System Software (OS, device drivers, utility programs) and Application Software (word processors, spreadsheets, browsers)."
+          ],
+          "practice_questions": [
+            {
+              "q": "Why is RAM called volatile memory?",
+              "a": "Because its contents are erased when power to the computer is turned off."
+            },
+            {
+              "q": "State two functions of an Operating System.",
+              "a": "Managing hardware resources (CPU, memory, storage) and providing a user interface."
+            }
+          ]
+        },
+        {
+          "topic_number": 3,
+          "title": "Health, Safety, Ethics & Cyberbullying",
+          "key_concepts": [
+            "Ergonomics: correct sitting posture, monitor at eye level, wrists straight, regular breaks to prevent eye strain and RSI.",
+            "Computer ethics: respecting intellectual property, avoiding plagiarism and software piracy.",
+            "Cyberbullying: using digital platforms (social media, SMS, email) to harass, threaten, embarrass, or intimidate someone. Prevention includes privacy settings, blocking/reporting abusers, saving evidence, and telling a trusted adult."
+          ],
+          "practice_questions": [
+            {
+              "q": "Define cyberbullying and state two ways a student can respond safely if targeted.",
+              "a": "Cyberbullying is deliberate harassment or intimidation using digital technology. Responses: (1) Do not retaliate; save screenshots as evidence, (2) Block/report the account and inform a parent, teacher, or trusted adult."
+            }
+          ]
+        },
+        {
+          "topic_number": 4,
+          "title": "Word Processing & Presentation Software",
+          "key_concepts": [
+            "Word processing features: formatting text, paragraph alignment, headers/footers, page numbering, tables, mail merge, spelling and grammar check.",
+            "Presentation software (e.g., PowerPoint): slides, layouts, themes, transitions (between slides), animations (on objects), speaker notes."
+          ],
+          "practice_questions": [
+            {
+              "q": "What is the difference between a slide transition and an animation?",
+              "a": "A transition controls how one slide moves to the next, while an animation controls how individual elements (text, images) appear or move on a single slide."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "SHS 2",
+      "topics": [
+        {
+          "topic_number": 1,
+          "title": "Computer Networks & Topologies",
+          "key_concepts": [
+            "Network types: PAN (Personal), LAN (Local), MAN (Metropolitan), WAN (Wide).",
+            "Topologies: Bus (single backbone cable), Star (central switch/hub — most common in modern LANs), Ring (closed loop), Mesh (multiple redundant links).",
+            "Networking devices: Router (connects different networks), Switch (connects devices within a LAN using MAC addresses), Modem (modulates/demodulates signals), Access Point (Wi-Fi)."
+          ],
+          "practice_questions": [
+            {
+              "q": "State one advantage and one disadvantage of a Star topology.",
+              "a": "Advantage: If one cable fails, only that computer goes offline. Disadvantage: If the central switch/hub fails, the entire network goes down."
+            }
+          ]
+        },
+        {
+          "topic_number": 2,
+          "title": "The Internet, Protocols & Web Basics",
+          "key_concepts": [
+            "Key protocols: HTTP/HTTPS (web pages; HTTPS is encrypted), FTP (file transfer), SMTP/IMAP/POP3 (email), TCP/IP (packet routing and delivery).",
+            "URL structure: protocol://domain/path (e.g., https://example.edu.gh/notes).",
+            "Web browsers vs. Search engines: a browser (Chrome, Firefox) opens web pages; a search engine (Google, Bing) indexes and finds them."
+          ],
+          "practice_questions": [
+            {
+              "q": "Why should you prefer HTTPS over HTTP when logging into a website?",
+              "a": "HTTPS encrypts data sent between your browser and the server, protecting passwords and personal information from interception."
+            }
+          ]
+        },
+        {
+          "topic_number": 3,
+          "title": "Spreadsheets (Microsoft Excel / Google Sheets)",
+          "key_concepts": [
+            "Cell references: Relative (A1), Absolute ($A$1), Mixed ($A1 or A$1).",
+            "Core functions: =SUM(), =AVERAGE(), =MAX(), =MIN(), =COUNT(), =COUNTA(), =IF(condition, value_if_true, value_if_false).",
+            "Charts: Bar/Column (comparisons), Line (trends over time), Pie (parts of a whole)."
+          ],
+          "worked_example": "Formula to grade a score in cell B2 where 50 or above is Pass: =IF(B2>=50, \"Pass\", \"Fail\")",
+          "practice_questions": [
+            {
+              "q": "Write a formula to calculate the total of cells C2 through C10.",
+              "a": "=SUM(C2:C10)"
+            },
+            {
+              "q": "What is the purpose of an absolute cell reference like $B$1?",
+              "a": "It locks the column and row reference so it does not change when the formula is copied to other cells."
+            }
+          ]
+        },
+        {
+          "topic_number": 4,
+          "title": "Database Management Systems (DBMS)",
+          "key_concepts": [
+            "Hierarchy: Database → Table → Record (row) → Field (column) → Value.",
+            "Keys: Primary Key (uniquely identifies each record in a table) and Foreign Key (links a record in one table to a Primary Key in another table).",
+            "Relationships: One-to-One (1:1), One-to-Many (1:M), Many-to-Many (M:N).",
+            "Core objects: Tables (storage), Queries (search/filter), Forms (data entry), Reports (formatted output)."
+          ],
+          "practice_questions": [
+            {
+              "q": "Why can't a student's first name be used as a Primary Key in a school database?",
+              "a": "Because two or more students can share the same first name; a Primary Key must be unique and not null."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "SHS 3",
+      "topics": [
+        {
+          "topic_number": 1,
+          "title": "Problem Solving, Algorithms & Programming",
+          "key_concepts": [
+            "Algorithm: step-by-step finite instructions to solve a problem, expressed via Pseudocode or Flowcharts.",
+            "Standard flowchart symbols: Oval (Start/Stop), Parallelogram (Input/Output), Rectangle (Process), Diamond (Decision), Arrow (Flow direction).",
+            "Control structures: Sequence, Selection (IF...THEN...ELSE), and Iteration/Loops (FOR, WHILE).",
+            "Translators: Compiler (translates entire program at once), Interpreter (translates line by line)."
+          ],
+          "worked_example": "Pseudocode to check if a number is even or odd:\nSTART\nINPUT N\nIF N MOD 2 = 0 THEN\n  PRINT \"Even\"\nELSE\n  PRINT \"Odd\"\nEND IF\nEND",
+          "practice_questions": [
+            {
+              "q": "Which flowchart symbol is used to represent a decision?",
+              "a": "Diamond."
+            },
+            {
+              "q": "State one difference between a compiler and an interpreter.",
+              "a": "A compiler translates the entire source code into machine code before execution, whereas an interpreter translates and executes one line at a time."
+            }
+          ]
+        },
+        {
+          "topic_number": 2,
+          "title": "Web Design Basics (HTML & CSS)",
+          "key_concepts": [
+            "HTML (HyperText Markup Language) structures web content using tags like <html>, <head>, <body>, <h1>, <p>, <a>, <img>, <ul>, <table>.",
+            "CSS (Cascading Style Sheets) controls layout, colors, fonts, and spacing."
+          ],
+          "worked_example": "<a href=\"https://example.com\">Visit Site</a>",
+          "practice_questions": [
+            {
+              "q": "Which HTML tag is used to insert a hyperlink?",
+              "a": "The <a> (anchor) tag with the href attribute."
+            }
+          ]
+        },
+        {
+          "topic_number": 3,
+          "title": "Cybersecurity, Digital Threats & Protection",
+          "key_concepts": [
+            "Malware types: Virus, Worm, Trojan Horse, Ransomware, Spyware.",
+            "Social engineering: Phishing (fake emails/links), Vishing (voice), Smishing (SMS).",
+            "Defense measures: Strong unique passwords + 2FA, antivirus software, firewalls, regular backups (3-2-1 rule), software updates, encryption."
+          ],
+          "practice_questions": [
+            {
+              "q": "Explain the difference between a computer virus and a worm.",
+              "a": "A virus requires user action (like opening an infected file) to spread, whereas a worm self-replicates and spreads automatically across networks."
+            },
+            {
+              "q": "What is phishing?",
+              "a": "A fraudulent attempt to steal sensitive information (passwords, banking details) by disguising as a trustworthy organization in an email, message, or website."
+            }
+          ]
+        },
+        {
+          "topic_number": 4,
+          "title": "System Development Life Cycle (SDLC) & Emerging Tech",
+          "key_concepts": [
+            "SDLC stages: Planning/Investigation → Analysis → Design → Implementation/Coding → Testing → Deployment → Maintenance.",
+            "Emerging technologies: Artificial Intelligence (AI), Cloud Computing (SaaS, PaaS, IaaS), Internet of Things (IoT), Blockchain."
+          ],
+          "practice_questions": [
+            {
+              "q": "List the stages of the SDLC in logical order.",
+              "a": "Planning, Analysis, Design, Implementation, Testing, Deployment, and Maintenance."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

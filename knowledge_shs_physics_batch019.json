@@ -1,0 +1,96 @@
+{
+  "batch_id": "batch019",
+  "title": "SHS 1–3 Physics — Complete Online-Verified Notes",
+  "subject": "Physics",
+  "level": "SHS 1-3",
+  "country": "Ghana",
+  "curriculum_reference": "NaCCA / GES SHS Physics Curriculum (2024/2025) & WAEC WASSCE Physics Syllabus",
+  "online_verified": true,
+  "sources": [
+    "https://nacca.gov.gh/wp-content/uploads/2025/04/Physics-Curriculum.pdf",
+    "https://curriculumresources.edu.gh/wp-content/uploads/2024/09/Physics.pdf",
+    "https://mingycomputersgh.wordpress.com/wp-content/uploads/2015/03/elective-physics-syallbus-14-10-10.pdf"
+  ],
+  "prepared_for": "SMART TEACHER AND STUDENT ASSISTANCE (Nick AI Tutor Knowledge Base)",
+  "visual_references": [
+    {
+      "title": "Projectile Motion Trajectory Diagram",
+      "ref": "image_agent_tag_7847450788984624056"
+    },
+    {
+      "title": "Plane, Concave & Convex Mirrors Ray Diagram",
+      "ref": "image_agent_tag_7847450788984624612"
+    },
+    {
+      "title": "Electromagnetic Spectrum Diagram",
+      "ref": "image_agent_tag_7847450788984623537"
+    },
+    {
+      "title": "Ohm's Law Series & Parallel Circuits",
+      "ref": "image_agent_tag_7847450788984624093"
+    }
+  ],
+  "topic_checklist": [
+    "1. Measurement, Physical Quantities, Units, Errors, Scalars & Vectors",
+    "2. Kinematics: Rectilinear Motion, Graphs & Projectile Motion",
+    "3. Dynamics: Newton's Laws, Momentum, Work, Energy, Power & Friction",
+    "4. Circular Motion, Gravitation & Simple Harmonic Motion (SHM)",
+    "5. Properties of Matter: Density, Fluid Pressure, Pascal's Principle & Elasticity (Hooke's Law)",
+    "6. Thermal Physics: Temperature Scales, Thermometers, Expansion, Calorimetry & Gas Laws",
+    "7. Waves, Sound & Optics (Reflection, Refraction, Mirrors, Lenses & EM Spectrum)",
+    "8. Electrostatics, Capacitors & Direct Current (DC) Circuits (Ohm's Law, Internal Resistance)",
+    "9. Magnetism, Electromagnetism, Electromagnetic Induction & A.C. Theory",
+    "10. Atomic/Nuclear Physics & Electronics (Photoelectric Effect, Radioactivity, Diodes, BJTs & Logic Gates)"
+  ],
+  "key_formulas": {
+    "Kinematics": [
+      "v = u + at",
+      "s = ut + 0.5at^2",
+      "v^2 = u^2 + 2as"
+    ],
+    "Projectile": [
+      "H = (u^2 * sin^2(theta)) / (2g)",
+      "R = (u^2 * sin(2*theta)) / g",
+      "T = (2u * sin(theta)) / g"
+    ],
+    "Newton_and_Energy": [
+      "F = ma",
+      "p = mv",
+      "KE = 0.5mv^2",
+      "PE = mgh",
+      "P = W/t"
+    ],
+    "Optics": [
+      "1/f = 1/u + 1/v",
+      "m = v/u",
+      "n = sin(i)/sin(r)"
+    ],
+    "Electricity": [
+      "V = IR",
+      "R_series = R1 + R2",
+      "1/R_parallel = 1/R1 + 1/R2",
+      "E = I(R + r)",
+      "P = VI = I^2R = V^2/R"
+    ],
+    "Waves": [
+      "v = f * lambda",
+      "T = 1/f"
+    ],
+    "Modern": [
+      "E = hf = hc/lambda",
+      "hf = phi + KE_max"
+    ]
+  },
+  "worked_examples": [
+    {
+      "topic": "Projectile Motion",
+      "problem": "A ball is kicked at 20 m/s at 30° above the horizontal. Taking g = 10 m/s², find (a) maximum height and (b) horizontal range.",
+      "solution": "sin(30°) = 0.5, sin(60°) = 0.866. (a) H = (20² × 0.5²) / (2 × 10) = (400 × 0.25) / 20 = 5.0 m. (b) R = (20² × 0.866) / 10 = 34.6 m."
+    },
+    {
+      "topic": "DC Circuits",
+      "problem": "Two resistors of 6 Ω and 3 Ω are connected in parallel across a 12 V battery of negligible internal resistance. Find total resistance and total current.",
+      "solution": "1/R_p = 1/6 + 1/3 = 3/6 = 1/2 => R_p = 2 Ω. Total current I = V / R_p = 12 / 2 = 6 A."
+    }
+  ]
+}

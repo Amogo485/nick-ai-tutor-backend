@@ -1,0 +1,75 @@
+{
+  "batch_id": "batch030",
+  "subject": "Picture Making",
+  "level": "SHS 1-3",
+  "curriculum": "Ghana NaCCA / GES / WAEC WASSCE",
+  "verified_online": true,
+  "verified_at": "2026-12-28T05:16:02.371907+00:00",
+  "sources": [
+    "https://waecsyllabus.com/download/ssce/PICTURE%20MAKING.pdf",
+    "https://ghstudents.com/wp-content/uploads/2019/03/picturemaking-syllabus.pdf",
+    "https://aseiclass.com/catalog/picture_making_waec.php",
+    "https://www.scribd.com/document/902727167/Picture-Making"
+  ],
+  "visual_references": {
+    "color_wheel": "image_agent_tag_10233974215459684466"
+  },
+  "topics": [
+    {
+      "id": 1,
+      "level": "SHS 1",
+      "title": "Picture Making as a Vocation & Contemporary Ghanaian Artists (Kofi Antubam, Prof. Asihene, Dr. S.K. Amenuke)"
+    },
+    {
+      "id": 2,
+      "level": "SHS 1",
+      "title": "Basic Design, Visual Elements, Principles of Design & Composition"
+    },
+    {
+      "id": 3,
+      "level": "SHS 1",
+      "title": "Colour Theory, Psychology & Symbolism (Primary, Secondary, Tertiary, Tones)"
+    },
+    {
+      "id": 4,
+      "level": "SHS 1",
+      "title": "Drawing & Illustration (Still-Life, Landscape, Figure, Portraiture, Linear & Aerial Perspective)"
+    },
+    {
+      "id": 5,
+      "level": "SHS 2",
+      "title": "Painting Media & Techniques (Watercolour, Acrylic, Oil, Poster, Pastels & Mixed Media)"
+    },
+    {
+      "id": 6,
+      "level": "SHS 2",
+      "title": "Printmaking, Collage, Mosaic, Montage, Appliqué & Marquetry"
+    },
+    {
+      "id": 7,
+      "level": "SHS 2",
+      "title": "Mural Painting, Frieze, Fresco & Panel Work"
+    },
+    {
+      "id": 8,
+      "level": "SHS 2",
+      "title": "Body Art in Ghanaian Culture (e.g., Dipo, Coiffure, Body Painting)"
+    },
+    {
+      "id": 9,
+      "level": "SHS 3",
+      "title": "History of Painting (Cave Art, Ancient, Renaissance, Modern/Post-Modern & Indigenous Forms)"
+    },
+    {
+      "id": 10,
+      "level": "SHS 3",
+      "title": "Digital Painting, Portfolio, Costing/Pricing, Exhibitions, Galleries & Museums"
+    }
+  ],
+  "practice_questions": [
+    {
+      "q": "Distinguish between linear perspective and aerial (atmospheric) perspective in drawing.",
+      "marking_guide": "Linear perspective uses converging lines and vanishing points to make receding objects appear smaller. Aerial perspective uses lighter tones, reduced contrast, and softer edges for distant objects to mimic atmospheric depth. (4 marks)"
+    }
+  ]
+}

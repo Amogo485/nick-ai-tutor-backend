@@ -1,0 +1,74 @@
+{
+  "batch_id": "batch022",
+  "title": "SHS 1–3 History — Complete Online-Verified Notes",
+  "subject": "History",
+  "level": "SHS 1-3",
+  "country": "Ghana",
+  "curriculum_reference": "NaCCA / GES SHS History Curriculum (2024/2025) & WAEC WASSCE History Syllabus",
+  "online_verified": true,
+  "sources": [
+    "https://curriculumresources.edu.gh/wp-content/uploads/2024/11/History-Curriculum.pdf",
+    "https://curriculumresources.edu.gh/wp-content/uploads/2025/09/History-online.pdf",
+    "https://www.larnedu.com/wp-content/uploads/2015/03/WASSCE-WAEC-History-Syllabus.pdf"
+  ],
+  "prepared_for": "SMART TEACHER AND STUDENT ASSISTANCE (Nick AI Tutor Knowledge Base)",
+  "visual_references": [
+    {
+      "title": "Ancient Ghana, Mali & Songhai Empires Map",
+      "ref": "image_agent_tag_4723468070265997538"
+    },
+    {
+      "title": "Asante Golden Stool (Sika Dwa Kofi)",
+      "ref": "image_agent_tag_4723468070265995430"
+    },
+    {
+      "title": "Cape Coast Castle, Ghana",
+      "ref": "image_agent_tag_4723468070265995977"
+    },
+    {
+      "title": "Kwame Nkrumah Declaring Independence (1957)",
+      "ref": "image_agent_tag_4723468070265995510"
+    }
+  ],
+  "topic_checklist": [
+    "1. Meaning, Importance, Sources & Methods of African History (Primary vs. Secondary, Documentary vs. Non-Documentary)",
+    "2. African Pre-history & Early Civilizations (Ancient Egypt, Nubia, Nok, Ife, Igbo-Ukwu, Benin)",
+    "3. Western Sudanese Empires (Ancient Ghana, Mali, Songhai) & the Trans-Saharan Trade",
+    "4. Peopling of Ghana & Rise of States and Kingdoms (Guan, Akan, Asante, Mole-Dagbani, Ewe, Ga-Dangme)",
+    "5. Pre-Colonial Ghanaian Economy, Indigenous Science, Medicine, Arts & Technology",
+    "6. Spread of Islam & Christianity and Missionary Activities in West Africa / Ghana",
+    "7. European Contact, Forts & Castles, and the Trans-Atlantic Slave Trade",
+    "8. Scramble & Partition of Africa, British Colonial Rule & Guggisberg's Contributions (1919–1927)",
+    "9. Rise of Nationalism in Ghana (Fante Confederation, ARPS, UGCC, 1948 Riots, CPP, 1951–1956 Elections & Independence)",
+    "10. Post-Independence Ghana (Nkrumah Era, Military Interventions, 1969/1979/1992 Republics) & Global Organisations"
+  ],
+  "key_facts_and_timeline": [
+    "1471: Portuguese arrive on the Gold Coast; 1482: Elmina Castle (St. George's Castle) built.",
+    "1653: Cape Coast Castle established as a major trading post and later British colonial seat.",
+    "1844: Bond of 1844 signed between Fante chiefs and British Crown.",
+    "1868–1873: Fante Confederation; 1897: Aborigines' Rights Protection Society (ARPS).",
+    "1919–1927: Governor Gordon Guggisberg's Ten-Year Development Plan (Takoradi Harbour, Korle-Bu Hospital, Achimota College).",
+    "1947: Formation of UGCC; 28 Feb 1948: Christiansborg Crossroads shooting & 1948 Riots; 1949: CPP formed by Kwame Nkrumah.",
+    "6 March 1957: Ghana attains independence from Britain; 1 July 1960: Ghana becomes a Republic.",
+    "24 Feb 1966: Overthrow of Nkrumah/CPP by National Liberation Council (NLC); 7 Jan 1993: Fourth Republic inaugurated."
+  ],
+  "exam_questions_and_marking_guide": [
+    {
+      "type": "MCQ",
+      "question": "Which Governor launched the Ten-Year Development Plan that built Korle-Bu Hospital, Achimota College, and Takoradi Harbour?",
+      "options": [
+        "A. Sir Charles Arden-Clarke",
+        "B. Sir Gordon Guggisberg",
+        "C. Sir Alan Burns",
+        "D. Sir Hugh Clifford"
+      ],
+      "answer": "B",
+      "explanation": "Governor Gordon Guggisberg (1919–1927) oversaw major infrastructure, health, and education projects in the Gold Coast."
+    },
+    {
+      "type": "Essay",
+      "question": "Outline four factors that facilitated the rise of nationalism in the Gold Coast after World War II. (12 marks)",
+      "marking_guide": "3 marks each for any 4 well-explained factors: (1) Return of ex-servicemen who fought in WWII and saw colonial vulnerability, (2) Economic hardship, inflation & swollen shoot disease affecting cocoa farmers, (3) Influence of educated elites, newspapers & UGCC/CPP mobilization, (4) International pressure from the UN Charter & Atlantic Charter supporting self-determination."
+    }
+  ]
+}
