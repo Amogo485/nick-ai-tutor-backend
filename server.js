@@ -48,6 +48,32 @@ function getStatus(err) {
   return Number(err?.status || err?.response?.status || err?.error?.code || 0);
 }
 
+
+function formatLocalKnowledgeFallback(retrieval, question, requestType) {
+  if (!retrieval || !retrieval.found || !retrieval.matches.length) {
+    return null;
+  }
+  const lines = [
+    `Here is the relevant content directly from your saved Ghana Curriculum Knowledge Base (${retrieval.matches.length} matched topic${retrieval.matches.length === 1 ? '' : 's'}):`
+  ];
+  for (const m of retrieval.matches) {
+    lines.push(`\n### ${m.subject} (${m.level}) — ${m.title}`);
+    if (m.subtopic) lines.push(`**Strand / Subtopic:** ${m.subtopic}`);
+    if (m.notes_excerpt) lines.push(`\n${m.notes_excerpt}`);
+    if (m.homework) lines.push(`\n**Homework:** ${typeof m.homework === 'string' ? m.homework : JSON.stringify(m.homework)}`);
+    if (m.project_work) lines.push(`\n**Project Work:** ${typeof m.project_work === 'string' ? m.project_work : JSON.stringify(m.project_work)}`);
+    if (m.group_work) lines.push(`\n**Group Work:** ${typeof m.group_work === 'string' ? m.group_work : JSON.stringify(m.group_work)}`);
+    if (Array.isArray(m.visual_aid_references) && m.visual_aid_references.length > 0) {
+      lines.push(`\n**Visual Aids:**\n` + m.visual_aid_references.map((v) => `- ${v.title}: ${v.usage_tip || v.source_url}`).join('\n'));
+    }
+    if (m.expanded_teacher_script) {
+      lines.push(`\n**Teacher Script:** Warm-up: ${m.expanded_teacher_script.warm_up_hook || ''} | Practice: ${m.expanded_teacher_script.hands_on_practice || ''}`);
+    }
+  }
+  lines.push(`\n_(Served directly from your saved curriculum backend while Gemini models were temporarily unavailable.)_`);
+  return lines.join('\n');
+}
+
 function detectRequestType(text) {
   const t = String(text || '').toLowerCase();
   if (t.includes('lesson plan')) return 'lesson_plan';
@@ -207,8 +233,31 @@ app.post('/api/solve', upload.single('file'), async (req, res) => {
     }
   }
 
+  const localAnswer = formatLocalKnowledgeFallback(retrieval, question, requestType);
+  if (localAnswer) {
+    return res.json({
+      answer: localAnswer,
+      model: 'local_knowledge_base_fallback',
+      mode,
+      knowledge_retrieval: {
+        used: true,
+        fallback_used: true,
+        request_type: requestType,
+        total_batches_indexed: retrieval.total_batches || 0,
+        matched_batches: retrieval.matches.map((m) => m.batch_id),
+        matched_topics: retrieval.matches.map((m) => ({
+          batch_id: m.batch_id,
+          subject: m.subject,
+          level: m.level,
+          title: m.title
+        }))
+      },
+      gemini_attempts: attemptsLog
+    });
+  }
+
   return res.status(502).json({
-    error: 'All configured Gemini models failed to respond.',
+    error: 'All configured Gemini models failed to respond, and no local curriculum note matched this query.',
     attempts: attemptsLog
   });
 });

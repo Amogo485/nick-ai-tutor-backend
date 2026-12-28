@@ -1,0 +1,9 @@
+{
+  "name": "SMART TEACHER AND STUDENT ASSISTANCE",
+  "short_name": "Nick AI Tutor",
+  "description": "Learn, Teach & Excel \u2014 Online & Offline Ghana Curriculum Assistant",
+  "start_url": "./smart_teacher_student_assistant.html",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#2563eb"
+}
